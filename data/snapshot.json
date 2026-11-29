@@ -21,8 +21,8 @@
           "rank": 2,
           "title": "Дедмобиль",
           "certificate": "111130626",
-          "gross_rub": 69496309,
-          "viewers": 148732
+          "gross_rub": 69499409,
+          "viewers": 148743
         },
         {
           "rank": 3,
@@ -54,14 +54,14 @@
             "periodStart": "2026.11.19",
             "periodEnd": "2026.11.22"
           },
-          "checked_at": "2026-11-29T07:23:22+03:00",
-          "sha256": "34e4b00da90e47806fc7848aeae258772ff3913057524fab95e590a024f40ac2",
-          "bytes": 410549
+          "checked_at": "2026-11-29T13:23:23+03:00",
+          "sha256": "3ea22eb3419df994dc6ac060360206a09bd9ae2cc4497cbe0f3936f82e1d3263",
+          "bytes": 410562
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2837/",
           "form": null,
-          "checked_at": "2026-11-29T07:23:22+03:00",
+          "checked_at": "2026-11-29T13:23:23+03:00",
           "sha256": "9bf9d6bdad33742d889e73f7b0cc3835240329f74a4b74a589419212b30a1738",
           "bytes": 334197
         }
@@ -120,14 +120,14 @@
             "periodStart": "2026.11.12",
             "periodEnd": "2026.11.18"
           },
-          "checked_at": "2026-11-29T07:23:22+03:00",
-          "sha256": "b2f01123de028c2c2a95585a56d8ff28080120bde127e20926267dab0355395c",
-          "bytes": 413832
+          "checked_at": "2026-11-29T13:23:23+03:00",
+          "sha256": "a413681bcd75eb7177b38b74460a5ba262e9eb22eaeeed465725f67f43f38b7e",
+          "bytes": 413841
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2835/",
           "form": null,
-          "checked_at": "2026-11-29T07:23:22+03:00",
+          "checked_at": "2026-11-29T13:23:23+03:00",
           "sha256": "e9de5e27c4351d7c0e10c7a4f0ae7a230909b335f8536bdb53c0c3374081af4a",
           "bytes": 581344
         }
@@ -1409,8 +1409,8 @@
         "rank": 2,
         "title": "Дедмобиль",
         "certificate": "111130626",
-        "gross_rub": 69496309,
-        "viewers": 148732
+        "gross_rub": 69499409,
+        "viewers": 148743
       },
       {
         "rank": 3,
@@ -1442,14 +1442,14 @@
           "periodStart": "2026.11.19",
           "periodEnd": "2026.11.22"
         },
-        "checked_at": "2026-11-29T07:23:22+03:00",
-        "sha256": "34e4b00da90e47806fc7848aeae258772ff3913057524fab95e590a024f40ac2",
-        "bytes": 410549
+        "checked_at": "2026-11-29T13:23:23+03:00",
+        "sha256": "3ea22eb3419df994dc6ac060360206a09bd9ae2cc4497cbe0f3936f82e1d3263",
+        "bytes": 410562
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2837/",
         "form": null,
-        "checked_at": "2026-11-29T07:23:22+03:00",
+        "checked_at": "2026-11-29T13:23:23+03:00",
         "sha256": "9bf9d6bdad33742d889e73f7b0cc3835240329f74a4b74a589419212b30a1738",
         "bytes": 334197
       }
