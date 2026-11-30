@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-11-29",
+  "checked_date": "2026-11-30",
   "periods": {
     "weekend": {
       "kind": "weekend",
@@ -8,7 +8,7 @@
       "end": "2026-11-22",
       "source_url": "https://www.fond-kino.ru/documents/download/2837/",
       "report_url": "https://www.fond-kino.ru/documents/download/2837/",
-      "checked_date": "2026-11-29",
+      "checked_date": "2026-11-30",
       "records": [
         {
           "rank": 1,
@@ -54,14 +54,14 @@
             "periodStart": "2026.11.19",
             "periodEnd": "2026.11.22"
           },
-          "checked_at": "2026-11-29T19:23:21+03:00",
-          "sha256": "faae8e6e5054a0288d427c77c6d9051c3a30000234b60cdaff2b0e977ba336bb",
-          "bytes": 410567
+          "checked_at": "2026-11-30T07:23:24+03:00",
+          "sha256": "e698a79822c07b4a8a215c3493ff15b5e3a40ffa08140597fdcbee277c0822b3",
+          "bytes": 410568
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2837/",
           "form": null,
-          "checked_at": "2026-11-29T19:23:21+03:00",
+          "checked_at": "2026-11-30T07:23:24+03:00",
           "sha256": "9bf9d6bdad33742d889e73f7b0cc3835240329f74a4b74a589419212b30a1738",
           "bytes": 334197
         }
@@ -74,7 +74,7 @@
       "end": "2026-11-18",
       "source_url": "https://www.fond-kino.ru/documents/download/2835/",
       "report_url": "https://www.fond-kino.ru/documents/download/2835/",
-      "checked_date": "2026-11-29",
+      "checked_date": "2026-11-30",
       "records": [
         {
           "rank": 1,
@@ -120,14 +120,14 @@
             "periodStart": "2026.11.12",
             "periodEnd": "2026.11.18"
           },
-          "checked_at": "2026-11-29T19:23:21+03:00",
-          "sha256": "ef235e7331f2f81b75a765d996fc0c316a06f72decbee1e496f0ac676c0c570b",
-          "bytes": 413846
+          "checked_at": "2026-11-30T07:23:24+03:00",
+          "sha256": "590817644571212d9559afe4240fbb103571a0c4d9039090c3bb627801da185b",
+          "bytes": 413848
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2835/",
           "form": null,
-          "checked_at": "2026-11-29T19:23:21+03:00",
+          "checked_at": "2026-11-30T07:23:24+03:00",
           "sha256": "e9de5e27c4351d7c0e10c7a4f0ae7a230909b335f8536bdb53c0c3374081af4a",
           "bytes": 581344
         }
@@ -961,10 +961,10 @@
             "refresh_status": "saved_snapshot"
           },
           "filmru_users": {
-            "value": 7.2,
+            "value": 7.3,
             "scale": 10,
             "url": "https://www.film.ru/movies/pletyonyy-muzh",
-            "count": 51,
+            "count": 52,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-11-30",
@@ -1396,7 +1396,7 @@
     "end": "2026-11-22",
     "source_url": "https://www.fond-kino.ru/documents/download/2837/",
     "report_url": "https://www.fond-kino.ru/documents/download/2837/",
-    "checked_date": "2026-11-29",
+    "checked_date": "2026-11-30",
     "records": [
       {
         "rank": 1,
@@ -1442,14 +1442,14 @@
           "periodStart": "2026.11.19",
           "periodEnd": "2026.11.22"
         },
-        "checked_at": "2026-11-29T19:23:21+03:00",
-        "sha256": "faae8e6e5054a0288d427c77c6d9051c3a30000234b60cdaff2b0e977ba336bb",
-        "bytes": 410567
+        "checked_at": "2026-11-30T07:23:24+03:00",
+        "sha256": "e698a79822c07b4a8a215c3493ff15b5e3a40ffa08140597fdcbee277c0822b3",
+        "bytes": 410568
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2837/",
         "form": null,
-        "checked_at": "2026-11-29T19:23:21+03:00",
+        "checked_at": "2026-11-30T07:23:24+03:00",
         "sha256": "9bf9d6bdad33742d889e73f7b0cc3835240329f74a4b74a589419212b30a1738",
         "bytes": 334197
       }
