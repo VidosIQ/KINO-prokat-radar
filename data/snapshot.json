@@ -54,14 +54,14 @@
             "periodStart": "2026.11.19",
             "periodEnd": "2026.11.22"
           },
-          "checked_at": "2026-11-30T07:23:24+03:00",
-          "sha256": "e698a79822c07b4a8a215c3493ff15b5e3a40ffa08140597fdcbee277c0822b3",
-          "bytes": 410568
+          "checked_at": "2026-11-30T13:23:22+03:00",
+          "sha256": "15a3a066796c6c14a97930ad6fc9838a71d22816efb514f0de44d0e0c278d402",
+          "bytes": 410573
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2837/",
           "form": null,
-          "checked_at": "2026-11-30T07:23:24+03:00",
+          "checked_at": "2026-11-30T13:23:22+03:00",
           "sha256": "9bf9d6bdad33742d889e73f7b0cc3835240329f74a4b74a589419212b30a1738",
           "bytes": 334197
         }
@@ -80,15 +80,15 @@
           "rank": 1,
           "title": "Рождение империи",
           "certificate": "111243426",
-          "gross_rub": 201219307,
-          "viewers": 438959
+          "gross_rub": 201222157,
+          "viewers": 438966
         },
         {
           "rank": 2,
           "title": "Битва моторов",
           "certificate": "111225926",
-          "gross_rub": 84825355,
-          "viewers": 156531
+          "gross_rub": 84828355,
+          "viewers": 156536
         },
         {
           "rank": 3,
@@ -120,14 +120,14 @@
             "periodStart": "2026.11.12",
             "periodEnd": "2026.11.18"
           },
-          "checked_at": "2026-11-30T07:23:24+03:00",
-          "sha256": "590817644571212d9559afe4240fbb103571a0c4d9039090c3bb627801da185b",
+          "checked_at": "2026-11-30T13:23:22+03:00",
+          "sha256": "36bf3fce5adf49dec270e738af5cc90edaa45976470154a1501a2b429fc91f9f",
           "bytes": 413848
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2835/",
           "form": null,
-          "checked_at": "2026-11-30T07:23:24+03:00",
+          "checked_at": "2026-11-30T13:23:22+03:00",
           "sha256": "e9de5e27c4351d7c0e10c7a4f0ae7a230909b335f8536bdb53c0c3374081af4a",
           "bytes": 581344
         }
@@ -961,10 +961,10 @@
             "refresh_status": "saved_snapshot"
           },
           "filmru_users": {
-            "value": 7.3,
+            "value": 7.2,
             "scale": 10,
             "url": "https://www.film.ru/movies/pletyonyy-muzh",
-            "count": 52,
+            "count": 53,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-11-30",
@@ -1442,14 +1442,14 @@
           "periodStart": "2026.11.19",
           "periodEnd": "2026.11.22"
         },
-        "checked_at": "2026-11-30T07:23:24+03:00",
-        "sha256": "e698a79822c07b4a8a215c3493ff15b5e3a40ffa08140597fdcbee277c0822b3",
-        "bytes": 410568
+        "checked_at": "2026-11-30T13:23:22+03:00",
+        "sha256": "15a3a066796c6c14a97930ad6fc9838a71d22816efb514f0de44d0e0c278d402",
+        "bytes": 410573
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2837/",
         "form": null,
-        "checked_at": "2026-11-30T07:23:24+03:00",
+        "checked_at": "2026-11-30T13:23:22+03:00",
         "sha256": "9bf9d6bdad33742d889e73f7b0cc3835240329f74a4b74a589419212b30a1738",
         "bytes": 334197
       }
