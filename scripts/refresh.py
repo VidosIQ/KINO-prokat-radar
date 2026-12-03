@@ -67,9 +67,13 @@ def pdf_records(body, report, online):
         expected_end=datetime.strptime(report['end'],'%Y-%m-%d').strftime('%d.%m.%Y')
         if not re.search(re.escape(expected_start)+r'\s*[–-]\s*'+re.escape(expected_end),header):raise ValueError('PDF dates do not match published link')
         page=pdf.pages[1];table=page.find_tables()[0]; values=table.extract()
-        first=next(i for i,r in enumerate(values) if r[0]=='1')
-        cells=[c for c in table.rows[first].cells if c is not None]
-        if len(cells)!=17: raise ValueError('PDF layout changed')
+        # A multiline title may span several physical rows, leaving its cell
+        # None on the rank's baseline. Do not infer columns from rank 1 alone.
+        templates=[row for row,values_row in zip(table.rows,values)
+                   if values_row[0] in {str(i) for i in range(1,13)}
+                   and len([c for c in row.cells if c is not None])==17]
+        if not templates: raise ValueError('PDF layout changed: no complete data row')
+        cells=[c for c in templates[0].cells if c is not None]
         words=page.extract_words()
         ranks=[w for w in words if w['x1']<cells[0][2]+.2 and w['text'].isdigit() and table.bbox[1]<w['top']<table.bbox[3]]
         if [int(w['text']) for w in ranks]!=list(range(1,13)): raise ValueError('PDF rank layout changed')
@@ -86,7 +90,12 @@ def pdf_records(body, report, online):
             x0,_,x1,_=cells[2]
             certs=[v['text'] for v in words if x0<=(v['x0']+v['x1'])/2<x1 and low<=(v['top']+v['bottom'])/2<high and re.fullmatch(r'\d{9}',v['text'])]
             title=next((by_cert[c] for c in certs if c in by_cert),None)
-            if not title: title=value(1) or 'Название не сопоставлено'
+            if not title:
+                x0,_,x1,_=cells[1]
+                title_words=[v for v in words if x0<=(v['x0']+v['x1'])/2<x1
+                             and low<=(v['top']+v['bottom'])/2<high]
+                title=' '.join(v['text'] for v in sorted(title_words,key=lambda v:(v['top'],v['x0'])))
+                if not title: raise ValueError('PDF film title not found')
             rows.append(dict(title=title,certificates=certs,gross_rub=number(10),viewers=number(8),total_gross_rub=number(15),total_viewers=number(14),source_url=report['source_url'],source_rank=i+1))
         summary=next(x for x in page.extract_text().splitlines() if 'ИТОГО ТОП-12:' in x)
         parts=re.split(r'[+-]?[\d,]+%',summary.split('ИТОГО ТОП-12:')[1])
