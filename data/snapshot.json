@@ -14,8 +14,8 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 533173608,
-          "viewers": 852389
+          "gross_rub": 533848245,
+          "viewers": 853508
         },
         {
           "rank": 2,
@@ -28,8 +28,8 @@
           "rank": 3,
           "title": "Дедмобиль",
           "certificate": "111130626",
-          "gross_rub": 42855221,
-          "viewers": 96057
+          "gross_rub": 42855721,
+          "viewers": 96059
         },
         {
           "rank": 4,
@@ -54,14 +54,14 @@
             "periodStart": "2026.11.26",
             "periodEnd": "2026.11.29"
           },
-          "checked_at": "2026-12-04T13:23:24+03:00",
-          "sha256": "7571ae15304e5c46afb06c5e569d9bea968c326e2113654017ed659902908669",
-          "bytes": 407832
+          "checked_at": "2026-12-04T19:23:21+03:00",
+          "sha256": "ed0b1d5091f1760b3143f0048f37a1e080b10c36de0c4de702464bb957df5f58",
+          "bytes": 407839
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2838/",
           "form": null,
-          "checked_at": "2026-12-04T13:23:24+03:00",
+          "checked_at": "2026-12-04T19:23:21+03:00",
           "sha256": "54dc14d52bb1db696d6394582e30bedaabe112e03e7aac8a7e9e70bad1b8433a",
           "bytes": 318408
         }
@@ -69,47 +69,47 @@
     },
     "week": {
       "kind": "week",
-      "issue": 47,
-      "start": "2026-11-19",
-      "end": "2026-11-25",
-      "source_url": "https://www.fond-kino.ru/documents/download/2839/",
-      "report_url": "https://www.fond-kino.ru/documents/download/2839/",
+      "issue": 48,
+      "start": "2026-11-26",
+      "end": "2026-12-02",
+      "source_url": "https://www.fond-kino.ru/documents/download/2840/",
+      "report_url": "https://www.fond-kino.ru/documents/download/2840/",
       "checked_date": "2026-12-04",
       "records": [
         {
           "rank": 1,
-          "title": "Рождение империи",
-          "certificate": "111243426",
-          "gross_rub": 123451631,
-          "viewers": 257266
+          "title": "Голодные игры: Рассвет Жатвы",
+          "certificate": "121269926",
+          "gross_rub": 668681686,
+          "viewers": 1118871
         },
         {
           "rank": 2,
-          "title": "Дедмобиль",
-          "certificate": "111130626",
-          "gross_rub": 83394477,
-          "viewers": 187466
+          "title": "Рождение империи",
+          "certificate": "111243426",
+          "gross_rub": 60155806,
+          "viewers": 130384
         },
         {
           "rank": 3,
-          "title": "Рокки-это я (дубляж)",
-          "certificate": "121259526",
-          "gross_rub": 65103977,
-          "viewers": 114353
+          "title": "Дедмобиль",
+          "certificate": "111130626",
+          "gross_rub": 51998473,
+          "viewers": 122885
         },
         {
           "rank": 4,
-          "title": "Колотун и волшебное королевство",
-          "certificate": "111264126",
-          "gross_rub": 57192757,
-          "viewers": 139620
+          "title": "Александр I",
+          "certificate": "113055726",
+          "gross_rub": 51592388,
+          "viewers": 122436
         },
         {
           "rank": 5,
-          "title": "Битва моторов",
-          "certificate": "111225926",
-          "gross_rub": 56245258,
-          "viewers": 103570
+          "title": "Колотун и волшебное королевство",
+          "certificate": "111264126",
+          "gross_rub": 27449369,
+          "viewers": 73782
         }
       ],
       "coverage_count": 100,
@@ -117,19 +117,19 @@
         {
           "url": "https://ekinobilet.fond-kino.ru/ekb/top-films/",
           "form": {
-            "periodStart": "2026.11.19",
-            "periodEnd": "2026.11.25"
+            "periodStart": "2026.11.26",
+            "periodEnd": "2026.12.02"
           },
-          "checked_at": "2026-12-04T13:23:24+03:00",
-          "sha256": "af60bcff7ea0112da62cc2094d1fc0d0c4b697eea189b10afae088bd5735b250",
-          "bytes": 412223
+          "checked_at": "2026-12-04T19:23:21+03:00",
+          "sha256": "afb957a5a932c47fa1f1e14f65e047bb04e0e2268d3af2e3f29a146256787d47",
+          "bytes": 409545
         },
         {
-          "url": "https://www.fond-kino.ru/documents/download/2839/",
+          "url": "https://www.fond-kino.ru/documents/download/2840/",
           "form": null,
-          "checked_at": "2026-12-04T13:23:24+03:00",
-          "sha256": "7eec188625374605742d6c5fea380e20ff6868760a0bee29da731c6d91d41fe2",
-          "bytes": 584040
+          "checked_at": "2026-12-04T19:23:21+03:00",
+          "sha256": "f742fe1314d67d11559300b68a5c5368bdcbb389935f15375dd99a7ec10532c7",
+          "bytes": 567423
         }
       ]
     }
@@ -142,8 +142,8 @@
       {
         "rank": 1,
         "title": "ГОЛОДНЫЕ ИГРЫ: РАССВЕТ ЖАТВЫ The Hunger Games: Sunrise on the Reaping",
-        "gross_rub": 526763252,
-        "viewers": 843345,
+        "gross_rub": 533330718,
+        "viewers": 852568,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
@@ -286,6 +286,162 @@
     "last_attempt": "2026-12-04"
   },
   "pdf_reports": [
+    {
+      "kind": "week",
+      "issue": 48,
+      "start": "2026-11-26",
+      "end": "2026-12-02",
+      "source_url": "https://www.fond-kino.ru/documents/download/2840/",
+      "records": [
+        {
+          "title": "Голодные игры: Рассвет Жатвы",
+          "certificates": [
+            "121269926"
+          ],
+          "gross_rub": 667208834,
+          "viewers": 1115946,
+          "total_gross_rub": 667208834,
+          "total_viewers": 1115946,
+          "source_url": "https://www.fond-kino.ru/documents/download/2840/",
+          "source_rank": 1
+        },
+        {
+          "title": "Рождение империи",
+          "certificates": [
+            "111243426"
+          ],
+          "gross_rub": 60120996,
+          "viewers": 130299,
+          "total_gross_rub": 1029086893,
+          "total_viewers": 2167312,
+          "source_url": "https://www.fond-kino.ru/documents/download/2840/",
+          "source_rank": 2
+        },
+        {
+          "title": "Дедмобиль",
+          "certificates": [
+            "111130626"
+          ],
+          "gross_rub": 51967213,
+          "viewers": 122804,
+          "total_gross_rub": 136042302,
+          "total_viewers": 311642,
+          "source_url": "https://www.fond-kino.ru/documents/download/2840/",
+          "source_rank": 3
+        },
+        {
+          "title": "Александр I",
+          "certificates": [
+            "113055726"
+          ],
+          "gross_rub": 51585889,
+          "viewers": 122422,
+          "total_gross_rub": 51949049,
+          "total_viewers": 122937,
+          "source_url": "https://www.fond-kino.ru/documents/download/2840/",
+          "source_rank": 4
+        },
+        {
+          "title": "Колотун и волшебное королевство",
+          "certificates": [
+            "111264126"
+          ],
+          "gross_rub": 27441320,
+          "viewers": 73759,
+          "total_gross_rub": 84633297,
+          "total_viewers": 214047,
+          "source_url": "https://www.fond-kino.ru/documents/download/2840/",
+          "source_rank": 5
+        },
+        {
+          "title": "ДВОРНЯШКА",
+          "certificates": [
+            "124243626"
+          ],
+          "gross_rub": 25108173,
+          "viewers": 59834,
+          "total_gross_rub": 25156613,
+          "total_viewers": 59903,
+          "source_url": "https://www.fond-kino.ru/documents/download/2840/",
+          "source_rank": 6
+        },
+        {
+          "title": "Рокки-это я (дубляж)",
+          "certificates": [
+            "121259526",
+            "121256526"
+          ],
+          "gross_rub": 27026104,
+          "viewers": 48009,
+          "total_gross_rub": 94046395,
+          "total_viewers": 164815,
+          "source_url": "https://www.fond-kino.ru/documents/download/2840/",
+          "source_rank": 7
+        },
+        {
+          "title": "Битва моторов",
+          "certificates": [
+            "111225926"
+          ],
+          "gross_rub": 23051787,
+          "viewers": 44892,
+          "total_gross_rub": 1319694977,
+          "total_viewers": 2521666,
+          "source_url": "https://www.fond-kino.ru/documents/download/2840/",
+          "source_rank": 8
+        },
+        {
+          "title": "Испытание аулом 2. Ход конём",
+          "certificates": [
+            "111176626"
+          ],
+          "gross_rub": 15540616,
+          "viewers": 38676,
+          "total_gross_rub": 15804486,
+          "total_viewers": 39219,
+          "source_url": "https://www.fond-kino.ru/documents/download/2840/",
+          "source_rank": 9
+        },
+        {
+          "title": "Лиля",
+          "certificates": [
+            "111222926"
+          ],
+          "gross_rub": 18937722,
+          "viewers": 37626,
+          "total_gross_rub": 107748193,
+          "total_viewers": 218024,
+          "source_url": "https://www.fond-kino.ru/documents/download/2840/",
+          "source_rank": 10
+        },
+        {
+          "title": "Турбозавры. Суперфильм",
+          "certificates": [
+            "114244326"
+          ],
+          "gross_rub": 12508722,
+          "viewers": 34998,
+          "total_gross_rub": 49812490,
+          "total_viewers": 131412,
+          "source_url": "https://www.fond-kino.ru/documents/download/2840/",
+          "source_rank": 11
+        },
+        {
+          "title": "УВИДЕТЬ ВСЁ ",
+          "certificates": [
+            "122262426",
+            "122262226"
+          ],
+          "gross_rub": 20140097,
+          "viewers": 30142,
+          "total_gross_rub": 74660967,
+          "total_viewers": 108876,
+          "source_url": "https://www.fond-kino.ru/documents/download/2840/",
+          "source_rank": 12
+        }
+      ],
+      "detail_minus_published_total_rub": 0
+    },
     {
       "kind": "weekend",
       "issue": 48,
@@ -441,162 +597,6 @@
         }
       ],
       "detail_minus_published_total_rub": 0
-    },
-    {
-      "kind": "week",
-      "issue": 47,
-      "start": "2026-11-19",
-      "end": "2026-11-25",
-      "source_url": "https://www.fond-kino.ru/documents/download/2839/",
-      "records": [
-        {
-          "title": "Рождение империи",
-          "certificates": [
-            "111243426"
-          ],
-          "gross_rub": 123453051,
-          "viewers": 257268,
-          "total_gross_rub": 969017928,
-          "total_viewers": 2037235,
-          "source_url": "https://www.fond-kino.ru/documents/download/2839/",
-          "source_rank": 1
-        },
-        {
-          "title": "Дедмобиль",
-          "certificates": [
-            "111130626"
-          ],
-          "gross_rub": 83325427,
-          "viewers": 187381,
-          "total_gross_rub": 84007299,
-          "total_viewers": 188756,
-          "source_url": "https://www.fond-kino.ru/documents/download/2839/",
-          "source_rank": 2
-        },
-        {
-          "title": "Колотун и волшебное королевство",
-          "certificates": [
-            "111264126"
-          ],
-          "gross_rub": 57088286,
-          "viewers": 139458,
-          "total_gross_rub": 57088286,
-          "total_viewers": 140128,
-          "source_url": "https://www.fond-kino.ru/documents/download/2839/",
-          "source_rank": 3
-        },
-        {
-          "title": "Рокки-это я (дубляж)",
-          "certificates": [
-            "121259526",
-            "121256526"
-          ],
-          "gross_rub": 66162854,
-          "viewers": 115582,
-          "total_gross_rub": 67013025,
-          "total_viewers": 116789,
-          "source_url": "https://www.fond-kino.ru/documents/download/2839/",
-          "source_rank": 4
-        },
-        {
-          "title": "Битва моторов",
-          "certificates": [
-            "111225926"
-          ],
-          "gross_rub": 56247179,
-          "viewers": 103573,
-          "total_gross_rub": 1296641446,
-          "total_viewers": 2476807,
-          "source_url": "https://www.fond-kino.ru/documents/download/2839/",
-          "source_rank": 5
-        },
-        {
-          "title": "Турбозавры. Суперфильм",
-          "certificates": [
-            "114244326"
-          ],
-          "gross_rub": 36855692,
-          "viewers": 95584,
-          "total_gross_rub": 37248117,
-          "total_viewers": 96299,
-          "source_url": "https://www.fond-kino.ru/documents/download/2839/",
-          "source_rank": 6
-        },
-        {
-          "title": "Лиля",
-          "certificates": [
-            "111222926"
-          ],
-          "gross_rub": 38969024,
-          "viewers": 82068,
-          "total_gross_rub": 88771320,
-          "total_viewers": 180396,
-          "source_url": "https://www.fond-kino.ru/documents/download/2839/",
-          "source_rank": 7
-        },
-        {
-          "title": "УВИДЕТЬ ВСЁ ",
-          "certificates": [
-            "122262426",
-            "122262226"
-          ],
-          "gross_rub": 49430210,
-          "viewers": 73154,
-          "total_gross_rub": 54485050,
-          "total_viewers": 78702,
-          "source_url": "https://www.fond-kino.ru/documents/download/2839/",
-          "source_rank": 8
-        },
-        {
-          "title": "Приключения пингвиненка",
-          "certificates": [
-            "114254626"
-          ],
-          "gross_rub": 26399542,
-          "viewers": 69429,
-          "total_gross_rub": 78829448,
-          "total_viewers": 200005,
-          "source_url": "https://www.fond-kino.ru/documents/download/2839/",
-          "source_rank": 9
-        },
-        {
-          "title": "Плетёный муж",
-          "certificates": [
-            "121241726"
-          ],
-          "gross_rub": 30499182,
-          "viewers": 53125,
-          "total_gross_rub": 153480647,
-          "total_viewers": 266440,
-          "source_url": "https://www.fond-kino.ru/documents/download/2839/",
-          "source_rank": 10
-        },
-        {
-          "title": "Лучшее лето в жизни",
-          "certificates": [
-            "111259326"
-          ],
-          "gross_rub": 18853934,
-          "viewers": 49607,
-          "total_gross_rub": 59275378,
-          "total_viewers": 150239,
-          "source_url": "https://www.fond-kino.ru/documents/download/2839/",
-          "source_rank": 11
-        },
-        {
-          "title": "Сказка о потерянном времени",
-          "certificates": [
-            "111236226"
-          ],
-          "gross_rub": 17624592,
-          "viewers": 41797,
-          "total_gross_rub": 530774886,
-          "total_viewers": 1405343,
-          "source_url": "https://www.fond-kino.ru/documents/download/2839/",
-          "source_rank": 12
-        }
-      ],
-      "detail_minus_published_total_rub": 0
     }
   ],
   "comparison": [
@@ -728,7 +728,7 @@
             "checked_date": "2026-12-04",
             "evidence_file": "filmru-empire.html",
             "last_attempt": "2026-12-04",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/rozhdenie-imperii>"
           },
           "kritikanstvo": {
@@ -754,7 +754,7 @@
             "checked_date": "2026-12-04",
             "evidence_file": "filmru-empire.html",
             "last_attempt": "2026-12-04",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/rozhdenie-imperii>"
           },
           "megacritic": {
@@ -811,7 +811,7 @@
             "checked_date": "2026-12-04",
             "evidence_file": "filmru-motors.html",
             "last_attempt": "2026-12-04",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/bitva-motorov>"
           },
           "kritikanstvo": {
@@ -837,7 +837,7 @@
             "checked_date": "2026-12-04",
             "evidence_file": "filmru-motors.html",
             "last_attempt": "2026-12-04",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/bitva-motorov>"
           },
           "megacritic": {
@@ -894,7 +894,7 @@
             "checked_date": "2026-12-04",
             "evidence_file": "filmru-penguin.html",
             "last_attempt": "2026-12-04",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/priklyucheniya-pingvinenka>"
           },
           "kritikanstvo": {
@@ -920,7 +920,7 @@
             "checked_date": "2026-12-04",
             "evidence_file": "filmru-penguin.html",
             "last_attempt": "2026-12-04",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/priklyucheniya-pingvinenka>"
           },
           "megacritic": {
@@ -977,7 +977,7 @@
             "checked_date": "2026-12-04",
             "evidence_file": "filmru-wicker.html",
             "last_attempt": "2026-12-04",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/pletyonyy-muzh>"
           },
           "kritikanstvo": {
@@ -1003,7 +1003,7 @@
             "checked_date": "2026-12-04",
             "evidence_file": "filmru-wicker.html",
             "last_attempt": "2026-12-04",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/pletyonyy-muzh>"
           },
           "megacritic": {
@@ -1060,7 +1060,7 @@
             "checked_date": "2026-12-04",
             "evidence_file": "filmru-psycho.html",
             "last_attempt": "2026-12-04",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/psihopatka>"
           },
           "kritikanstvo": {
@@ -1086,7 +1086,7 @@
             "checked_date": "2026-12-04",
             "evidence_file": "filmru-psycho.html",
             "last_attempt": "2026-12-04",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/psihopatka>"
           },
           "megacritic": {
@@ -1521,8 +1521,8 @@
         "rank": 1,
         "title": "Голодные игры: Рассвет Жатвы",
         "certificate": "121269926",
-        "gross_rub": 533173608,
-        "viewers": 852389
+        "gross_rub": 533848245,
+        "viewers": 853508
       },
       {
         "rank": 2,
@@ -1535,8 +1535,8 @@
         "rank": 3,
         "title": "Дедмобиль",
         "certificate": "111130626",
-        "gross_rub": 42855221,
-        "viewers": 96057
+        "gross_rub": 42855721,
+        "viewers": 96059
       },
       {
         "rank": 4,
@@ -1561,14 +1561,14 @@
           "periodStart": "2026.11.26",
           "periodEnd": "2026.11.29"
         },
-        "checked_at": "2026-12-04T13:23:24+03:00",
-        "sha256": "7571ae15304e5c46afb06c5e569d9bea968c326e2113654017ed659902908669",
-        "bytes": 407832
+        "checked_at": "2026-12-04T19:23:21+03:00",
+        "sha256": "ed0b1d5091f1760b3143f0048f37a1e080b10c36de0c4de702464bb957df5f58",
+        "bytes": 407839
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2838/",
         "form": null,
-        "checked_at": "2026-12-04T13:23:24+03:00",
+        "checked_at": "2026-12-04T19:23:21+03:00",
         "sha256": "54dc14d52bb1db696d6394582e30bedaabe112e03e7aac8a7e9e70bad1b8433a",
         "bytes": 318408
       }
