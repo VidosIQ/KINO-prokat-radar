@@ -968,10 +968,10 @@
             "refresh_status": "saved_snapshot"
           },
           "filmru_users": {
-            "value": 7.2,
+            "value": 7.3,
             "scale": 10,
             "url": "https://www.film.ru/movies/pletyonyy-muzh",
-            "count": 55,
+            "count": 56,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-04",
