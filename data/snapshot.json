@@ -14,15 +14,15 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 533844095,
-          "viewers": 853503
+          "gross_rub": 533982005,
+          "viewers": 853658
         },
         {
           "rank": 2,
           "title": "Рождение империи",
           "certificate": "111243426",
-          "gross_rub": 46328901,
-          "viewers": 90703
+          "gross_rub": 46327701,
+          "viewers": 90700
         },
         {
           "rank": 3,
@@ -54,14 +54,14 @@
             "periodStart": "2026.11.26",
             "periodEnd": "2026.11.29"
           },
-          "checked_at": "2026-12-05T13:23:20+03:00",
-          "sha256": "13427af19ec5481c73fd099e988b23c154e546a0e65b86286fff6187b83ca4c7",
-          "bytes": 407862
+          "checked_at": "2026-12-05T19:23:20+03:00",
+          "sha256": "1e1b9e9bbc833c0630b2bded915e5fda92b1f5ce5583f47d3108e1bcf69eae89",
+          "bytes": 407905
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2838/",
           "form": null,
-          "checked_at": "2026-12-05T13:23:20+03:00",
+          "checked_at": "2026-12-05T19:23:20+03:00",
           "sha256": "54dc14d52bb1db696d6394582e30bedaabe112e03e7aac8a7e9e70bad1b8433a",
           "bytes": 318408
         }
@@ -80,15 +80,15 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 668677536,
-          "viewers": 1118866
+          "gross_rub": 668797736,
+          "viewers": 1118998
         },
         {
           "rank": 2,
           "title": "Рождение империи",
           "certificate": "111243426",
-          "gross_rub": 60155806,
-          "viewers": 130384
+          "gross_rub": 60154606,
+          "viewers": 130381
         },
         {
           "rank": 3,
@@ -120,14 +120,14 @@
             "periodStart": "2026.11.26",
             "periodEnd": "2026.12.02"
           },
-          "checked_at": "2026-12-05T13:23:20+03:00",
-          "sha256": "b3c77bb5d80f567a9a3f607ba36ec63c0b84145794543c1a3ca4b1ebc28fe577",
-          "bytes": 417890
+          "checked_at": "2026-12-05T19:23:20+03:00",
+          "sha256": "c572b2a70938674859ea3b83261bd8b9465d7ac42525c1402055b61b2121ba05",
+          "bytes": 417901
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2840/",
           "form": null,
-          "checked_at": "2026-12-05T13:23:20+03:00",
+          "checked_at": "2026-12-05T19:23:20+03:00",
           "sha256": "f742fe1314d67d11559300b68a5c5368bdcbb389935f15375dd99a7ec10532c7",
           "bytes": 567423
         }
@@ -722,7 +722,7 @@
             "value": 7.1,
             "scale": 10,
             "url": "https://www.film.ru/movies/rozhdenie-imperii",
-            "count": 76,
+            "count": 80,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-05",
@@ -1521,15 +1521,15 @@
         "rank": 1,
         "title": "Голодные игры: Рассвет Жатвы",
         "certificate": "121269926",
-        "gross_rub": 533844095,
-        "viewers": 853503
+        "gross_rub": 533982005,
+        "viewers": 853658
       },
       {
         "rank": 2,
         "title": "Рождение империи",
         "certificate": "111243426",
-        "gross_rub": 46328901,
-        "viewers": 90703
+        "gross_rub": 46327701,
+        "viewers": 90700
       },
       {
         "rank": 3,
@@ -1561,14 +1561,14 @@
           "periodStart": "2026.11.26",
           "periodEnd": "2026.11.29"
         },
-        "checked_at": "2026-12-05T13:23:20+03:00",
-        "sha256": "13427af19ec5481c73fd099e988b23c154e546a0e65b86286fff6187b83ca4c7",
-        "bytes": 407862
+        "checked_at": "2026-12-05T19:23:20+03:00",
+        "sha256": "1e1b9e9bbc833c0630b2bded915e5fda92b1f5ce5583f47d3108e1bcf69eae89",
+        "bytes": 407905
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2838/",
         "form": null,
-        "checked_at": "2026-12-05T13:23:20+03:00",
+        "checked_at": "2026-12-05T19:23:20+03:00",
         "sha256": "54dc14d52bb1db696d6394582e30bedaabe112e03e7aac8a7e9e70bad1b8433a",
         "bytes": 318408
       }
