@@ -14,8 +14,8 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 533847295,
-          "viewers": 853507
+          "gross_rub": 533844095,
+          "viewers": 853503
         },
         {
           "rank": 2,
@@ -54,14 +54,14 @@
             "periodStart": "2026.11.26",
             "periodEnd": "2026.11.29"
           },
-          "checked_at": "2026-12-05T07:23:20+03:00",
-          "sha256": "f80808fc36307ecf8805215689ff3f3f50220b62113bad675b5323f9563c766e",
-          "bytes": 407856
+          "checked_at": "2026-12-05T13:23:20+03:00",
+          "sha256": "13427af19ec5481c73fd099e988b23c154e546a0e65b86286fff6187b83ca4c7",
+          "bytes": 407862
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2838/",
           "form": null,
-          "checked_at": "2026-12-05T07:23:20+03:00",
+          "checked_at": "2026-12-05T13:23:20+03:00",
           "sha256": "54dc14d52bb1db696d6394582e30bedaabe112e03e7aac8a7e9e70bad1b8433a",
           "bytes": 318408
         }
@@ -80,8 +80,8 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 668680736,
-          "viewers": 1118870
+          "gross_rub": 668677536,
+          "viewers": 1118866
         },
         {
           "rank": 2,
@@ -94,8 +94,8 @@
           "rank": 3,
           "title": "Дедмобиль",
           "certificate": "111130626",
-          "gross_rub": 51996953,
-          "viewers": 122881
+          "gross_rub": 51995153,
+          "viewers": 122877
         },
         {
           "rank": 4,
@@ -120,14 +120,14 @@
             "periodStart": "2026.11.26",
             "periodEnd": "2026.12.02"
           },
-          "checked_at": "2026-12-05T07:23:20+03:00",
-          "sha256": "161bff78dea9149a1131effbb63d97b14a1304dd1ff1886002d2279a5eb83b0e",
-          "bytes": 417883
+          "checked_at": "2026-12-05T13:23:20+03:00",
+          "sha256": "b3c77bb5d80f567a9a3f607ba36ec63c0b84145794543c1a3ca4b1ebc28fe577",
+          "bytes": 417890
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2840/",
           "form": null,
-          "checked_at": "2026-12-05T07:23:20+03:00",
+          "checked_at": "2026-12-05T13:23:20+03:00",
           "sha256": "f742fe1314d67d11559300b68a5c5368bdcbb389935f15375dd99a7ec10532c7",
           "bytes": 567423
         }
@@ -1521,8 +1521,8 @@
         "rank": 1,
         "title": "Голодные игры: Рассвет Жатвы",
         "certificate": "121269926",
-        "gross_rub": 533847295,
-        "viewers": 853507
+        "gross_rub": 533844095,
+        "viewers": 853503
       },
       {
         "rank": 2,
@@ -1561,14 +1561,14 @@
           "periodStart": "2026.11.26",
           "periodEnd": "2026.11.29"
         },
-        "checked_at": "2026-12-05T07:23:20+03:00",
-        "sha256": "f80808fc36307ecf8805215689ff3f3f50220b62113bad675b5323f9563c766e",
-        "bytes": 407856
+        "checked_at": "2026-12-05T13:23:20+03:00",
+        "sha256": "13427af19ec5481c73fd099e988b23c154e546a0e65b86286fff6187b83ca4c7",
+        "bytes": 407862
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2838/",
         "form": null,
-        "checked_at": "2026-12-05T07:23:20+03:00",
+        "checked_at": "2026-12-05T13:23:20+03:00",
         "sha256": "54dc14d52bb1db696d6394582e30bedaabe112e03e7aac8a7e9e70bad1b8433a",
         "bytes": 318408
       }
