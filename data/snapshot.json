@@ -54,14 +54,14 @@
             "periodStart": "2026.11.26",
             "periodEnd": "2026.11.29"
           },
-          "checked_at": "2026-12-06T07:23:21+03:00",
-          "sha256": "d5abe1c2baacd95742044a1bfb7da1bfe6f0416e728ec5747f2f7a63896e3248",
-          "bytes": 407908
+          "checked_at": "2026-12-06T13:23:24+03:00",
+          "sha256": "0ceff1cc064dab28268477fd27e9037ced380044e668fbd756e0a7472d6e5e44",
+          "bytes": 407909
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2838/",
           "form": null,
-          "checked_at": "2026-12-06T07:23:21+03:00",
+          "checked_at": "2026-12-06T13:23:24+03:00",
           "sha256": "54dc14d52bb1db696d6394582e30bedaabe112e03e7aac8a7e9e70bad1b8433a",
           "bytes": 318408
         }
@@ -80,8 +80,8 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 668796676,
-          "viewers": 1118996
+          "gross_rub": 668795086,
+          "viewers": 1118993
         },
         {
           "rank": 2,
@@ -120,14 +120,14 @@
             "periodStart": "2026.11.26",
             "periodEnd": "2026.12.02"
           },
-          "checked_at": "2026-12-06T07:23:21+03:00",
-          "sha256": "e45e6a7e07944ab6e0aac0f2ea297d1b95e556cfb8a17c78262f8c1bc8d71ae7",
-          "bytes": 417913
+          "checked_at": "2026-12-06T13:23:24+03:00",
+          "sha256": "a377d3530d39273522a86be9a7b757117a6d55f1f66372d31f333742f814cbbc",
+          "bytes": 417916
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2840/",
           "form": null,
-          "checked_at": "2026-12-06T07:23:21+03:00",
+          "checked_at": "2026-12-06T13:23:24+03:00",
           "sha256": "f742fe1314d67d11559300b68a5c5368bdcbb389935f15375dd99a7ec10532c7",
           "bytes": 567423
         }
@@ -722,7 +722,7 @@
             "value": 7.1,
             "scale": 10,
             "url": "https://www.film.ru/movies/rozhdenie-imperii",
-            "count": 81,
+            "count": 83,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-06",
@@ -1561,14 +1561,14 @@
           "periodStart": "2026.11.26",
           "periodEnd": "2026.11.29"
         },
-        "checked_at": "2026-12-06T07:23:21+03:00",
-        "sha256": "d5abe1c2baacd95742044a1bfb7da1bfe6f0416e728ec5747f2f7a63896e3248",
-        "bytes": 407908
+        "checked_at": "2026-12-06T13:23:24+03:00",
+        "sha256": "0ceff1cc064dab28268477fd27e9037ced380044e668fbd756e0a7472d6e5e44",
+        "bytes": 407909
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2838/",
         "form": null,
-        "checked_at": "2026-12-06T07:23:21+03:00",
+        "checked_at": "2026-12-06T13:23:24+03:00",
         "sha256": "54dc14d52bb1db696d6394582e30bedaabe112e03e7aac8a7e9e70bad1b8433a",
         "bytes": 318408
       }
