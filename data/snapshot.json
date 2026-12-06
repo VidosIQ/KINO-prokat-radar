@@ -14,8 +14,8 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 533982005,
-          "viewers": 853658
+          "gross_rub": 533979365,
+          "viewers": 853655
         },
         {
           "rank": 2,
@@ -54,14 +54,14 @@
             "periodStart": "2026.11.26",
             "periodEnd": "2026.11.29"
           },
-          "checked_at": "2026-12-06T13:23:24+03:00",
-          "sha256": "0ceff1cc064dab28268477fd27e9037ced380044e668fbd756e0a7472d6e5e44",
-          "bytes": 407909
+          "checked_at": "2026-12-06T19:23:21+03:00",
+          "sha256": "8c908ec3e9a99621afb26fad5ae5118a2f3d19d105700972c61bcb0f4d02be7e",
+          "bytes": 407920
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2838/",
           "form": null,
-          "checked_at": "2026-12-06T13:23:24+03:00",
+          "checked_at": "2026-12-06T19:23:21+03:00",
           "sha256": "54dc14d52bb1db696d6394582e30bedaabe112e03e7aac8a7e9e70bad1b8433a",
           "bytes": 318408
         }
@@ -80,22 +80,22 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 668795086,
-          "viewers": 1118993
+          "gross_rub": 668792446,
+          "viewers": 1118990
         },
         {
           "rank": 2,
           "title": "Рождение империи",
           "certificate": "111243426",
-          "gross_rub": 60154606,
-          "viewers": 130381
+          "gross_rub": 60153806,
+          "viewers": 130379
         },
         {
           "rank": 3,
           "title": "Дедмобиль",
           "certificate": "111130626",
-          "gross_rub": 51993353,
-          "viewers": 122875
+          "gross_rub": 51994153,
+          "viewers": 122877
         },
         {
           "rank": 4,
@@ -120,14 +120,14 @@
             "periodStart": "2026.11.26",
             "periodEnd": "2026.12.02"
           },
-          "checked_at": "2026-12-06T13:23:24+03:00",
-          "sha256": "a377d3530d39273522a86be9a7b757117a6d55f1f66372d31f333742f814cbbc",
-          "bytes": 417916
+          "checked_at": "2026-12-06T19:23:21+03:00",
+          "sha256": "f3c1e4cab64b492304a64e91034767d101f1dc295b5be6c0f33a50baa1dfef89",
+          "bytes": 417927
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2840/",
           "form": null,
-          "checked_at": "2026-12-06T13:23:24+03:00",
+          "checked_at": "2026-12-06T19:23:21+03:00",
           "sha256": "f742fe1314d67d11559300b68a5c5368bdcbb389935f15375dd99a7ec10532c7",
           "bytes": 567423
         }
@@ -722,7 +722,7 @@
             "value": 7.1,
             "scale": 10,
             "url": "https://www.film.ru/movies/rozhdenie-imperii",
-            "count": 84,
+            "count": 85,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-06",
@@ -1521,8 +1521,8 @@
         "rank": 1,
         "title": "Голодные игры: Рассвет Жатвы",
         "certificate": "121269926",
-        "gross_rub": 533982005,
-        "viewers": 853658
+        "gross_rub": 533979365,
+        "viewers": 853655
       },
       {
         "rank": 2,
@@ -1561,14 +1561,14 @@
           "periodStart": "2026.11.26",
           "periodEnd": "2026.11.29"
         },
-        "checked_at": "2026-12-06T13:23:24+03:00",
-        "sha256": "0ceff1cc064dab28268477fd27e9037ced380044e668fbd756e0a7472d6e5e44",
-        "bytes": 407909
+        "checked_at": "2026-12-06T19:23:21+03:00",
+        "sha256": "8c908ec3e9a99621afb26fad5ae5118a2f3d19d105700972c61bcb0f4d02be7e",
+        "bytes": 407920
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2838/",
         "form": null,
-        "checked_at": "2026-12-06T13:23:24+03:00",
+        "checked_at": "2026-12-06T19:23:21+03:00",
         "sha256": "54dc14d52bb1db696d6394582e30bedaabe112e03e7aac8a7e9e70bad1b8433a",
         "bytes": 318408
       }
