@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-12-05",
+  "checked_date": "2026-12-06",
   "periods": {
     "weekend": {
       "kind": "weekend",
@@ -8,7 +8,7 @@
       "end": "2026-11-29",
       "source_url": "https://www.fond-kino.ru/documents/download/2838/",
       "report_url": "https://www.fond-kino.ru/documents/download/2838/",
-      "checked_date": "2026-12-05",
+      "checked_date": "2026-12-06",
       "records": [
         {
           "rank": 1,
@@ -28,8 +28,8 @@
           "rank": 3,
           "title": "Дедмобиль",
           "certificate": "111130626",
-          "gross_rub": 42854901,
-          "viewers": 96057
+          "gross_rub": 42853101,
+          "viewers": 96055
         },
         {
           "rank": 4,
@@ -54,14 +54,14 @@
             "periodStart": "2026.11.26",
             "periodEnd": "2026.11.29"
           },
-          "checked_at": "2026-12-05T19:23:20+03:00",
-          "sha256": "1e1b9e9bbc833c0630b2bded915e5fda92b1f5ce5583f47d3108e1bcf69eae89",
-          "bytes": 407905
+          "checked_at": "2026-12-06T07:23:21+03:00",
+          "sha256": "d5abe1c2baacd95742044a1bfb7da1bfe6f0416e728ec5747f2f7a63896e3248",
+          "bytes": 407908
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2838/",
           "form": null,
-          "checked_at": "2026-12-05T19:23:20+03:00",
+          "checked_at": "2026-12-06T07:23:21+03:00",
           "sha256": "54dc14d52bb1db696d6394582e30bedaabe112e03e7aac8a7e9e70bad1b8433a",
           "bytes": 318408
         }
@@ -74,14 +74,14 @@
       "end": "2026-12-02",
       "source_url": "https://www.fond-kino.ru/documents/download/2840/",
       "report_url": "https://www.fond-kino.ru/documents/download/2840/",
-      "checked_date": "2026-12-05",
+      "checked_date": "2026-12-06",
       "records": [
         {
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 668797736,
-          "viewers": 1118998
+          "gross_rub": 668796676,
+          "viewers": 1118996
         },
         {
           "rank": 2,
@@ -94,8 +94,8 @@
           "rank": 3,
           "title": "Дедмобиль",
           "certificate": "111130626",
-          "gross_rub": 51995153,
-          "viewers": 122877
+          "gross_rub": 51993353,
+          "viewers": 122875
         },
         {
           "rank": 4,
@@ -120,14 +120,14 @@
             "periodStart": "2026.11.26",
             "periodEnd": "2026.12.02"
           },
-          "checked_at": "2026-12-05T19:23:20+03:00",
-          "sha256": "c572b2a70938674859ea3b83261bd8b9465d7ac42525c1402055b61b2121ba05",
-          "bytes": 417901
+          "checked_at": "2026-12-06T07:23:21+03:00",
+          "sha256": "e45e6a7e07944ab6e0aac0f2ea297d1b95e556cfb8a17c78262f8c1bc8d71ae7",
+          "bytes": 417913
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2840/",
           "form": null,
-          "checked_at": "2026-12-05T19:23:20+03:00",
+          "checked_at": "2026-12-06T07:23:21+03:00",
           "sha256": "f742fe1314d67d11559300b68a5c5368bdcbb389935f15375dd99a7ec10532c7",
           "bytes": 567423
         }
@@ -1515,7 +1515,7 @@
     "end": "2026-11-29",
     "source_url": "https://www.fond-kino.ru/documents/download/2838/",
     "report_url": "https://www.fond-kino.ru/documents/download/2838/",
-    "checked_date": "2026-12-05",
+    "checked_date": "2026-12-06",
     "records": [
       {
         "rank": 1,
@@ -1535,8 +1535,8 @@
         "rank": 3,
         "title": "Дедмобиль",
         "certificate": "111130626",
-        "gross_rub": 42854901,
-        "viewers": 96057
+        "gross_rub": 42853101,
+        "viewers": 96055
       },
       {
         "rank": 4,
@@ -1561,14 +1561,14 @@
           "periodStart": "2026.11.26",
           "periodEnd": "2026.11.29"
         },
-        "checked_at": "2026-12-05T19:23:20+03:00",
-        "sha256": "1e1b9e9bbc833c0630b2bded915e5fda92b1f5ce5583f47d3108e1bcf69eae89",
-        "bytes": 407905
+        "checked_at": "2026-12-06T07:23:21+03:00",
+        "sha256": "d5abe1c2baacd95742044a1bfb7da1bfe6f0416e728ec5747f2f7a63896e3248",
+        "bytes": 407908
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2838/",
         "form": null,
-        "checked_at": "2026-12-05T19:23:20+03:00",
+        "checked_at": "2026-12-06T07:23:21+03:00",
         "sha256": "54dc14d52bb1db696d6394582e30bedaabe112e03e7aac8a7e9e70bad1b8433a",
         "bytes": 318408
       }
