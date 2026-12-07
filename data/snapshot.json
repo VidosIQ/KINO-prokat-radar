@@ -3,47 +3,47 @@
   "periods": {
     "weekend": {
       "kind": "weekend",
-      "issue": 48,
-      "start": "2026-11-26",
-      "end": "2026-11-29",
-      "source_url": "https://www.fond-kino.ru/documents/download/2838/",
-      "report_url": "https://www.fond-kino.ru/documents/download/2838/",
+      "issue": 49,
+      "start": "2026-12-03",
+      "end": "2026-12-06",
+      "source_url": "https://www.fond-kino.ru/documents/download/2841/",
+      "report_url": "https://www.fond-kino.ru/documents/download/2841/",
       "checked_date": "2026-12-07",
       "records": [
         {
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 533972257,
-          "viewers": 853644
+          "gross_rub": 272721855,
+          "viewers": 432426
         },
         {
           "rank": 2,
-          "title": "Рождение империи",
-          "certificate": "111243426",
-          "gross_rub": 46327701,
-          "viewers": 90700
+          "title": "Очень сказочные дела (Прокатная версия)",
+          "certificate": "111276226",
+          "gross_rub": 76616420,
+          "viewers": 155611
         },
         {
           "rank": 3,
-          "title": "Дедмобиль",
-          "certificate": "111130626",
-          "gross_rub": 42853101,
-          "viewers": 96055
+          "title": "Мазерати",
+          "certificate": "121273826",
+          "gross_rub": 46252664,
+          "viewers": 74360
         },
         {
           "rank": 4,
-          "title": "Александр I",
-          "certificate": "113055726",
-          "gross_rub": 38186447,
-          "viewers": 82876
+          "title": "Сказочные выходные",
+          "certificate": "111273626",
+          "gross_rub": 31354412,
+          "viewers": 72868
         },
         {
           "rank": 5,
-          "title": "Колотун и волшебное королевство",
-          "certificate": "111264126",
-          "gross_rub": 23559501,
-          "viewers": 60810
+          "title": "Рождение империи",
+          "certificate": "111243426",
+          "gross_rub": 25024471,
+          "viewers": 49321
         }
       ],
       "coverage_count": 100,
@@ -51,19 +51,19 @@
         {
           "url": "https://ekinobilet.fond-kino.ru/ekb/top-films/",
           "form": {
-            "periodStart": "2026.11.26",
-            "periodEnd": "2026.11.29"
+            "periodStart": "2026.12.03",
+            "periodEnd": "2026.12.06"
           },
-          "checked_at": "2026-12-07T13:23:21+03:00",
-          "sha256": "ef488663cde637c1e55d962ee8a1cea0f73cbdbcaadea4377b2532ecb09e8cd4",
-          "bytes": 407933
+          "checked_at": "2026-12-07T19:23:26+03:00",
+          "sha256": "6ab0bc753ffbf301573871500a88907fcedb7d6aad9ee4e6753bb1266c7a0c27",
+          "bytes": 403776
         },
         {
-          "url": "https://www.fond-kino.ru/documents/download/2838/",
+          "url": "https://www.fond-kino.ru/documents/download/2841/",
           "form": null,
-          "checked_at": "2026-12-07T13:23:21+03:00",
-          "sha256": "54dc14d52bb1db696d6394582e30bedaabe112e03e7aac8a7e9e70bad1b8433a",
-          "bytes": 318408
+          "checked_at": "2026-12-07T19:23:26+03:00",
+          "sha256": "c1892be7df9fbf54c38e43f43c6bfe60bd014aa85005ff17de87a2d8c935deb4",
+          "bytes": 318349
         }
       ]
     },
@@ -80,8 +80,8 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 668783758,
-          "viewers": 1118975
+          "gross_rub": 668790418,
+          "viewers": 1118986
         },
         {
           "rank": 2,
@@ -101,8 +101,8 @@
           "rank": 4,
           "title": "Александр I",
           "certificate": "113055726",
-          "gross_rub": 51592388,
-          "viewers": 122436
+          "gross_rub": 51592688,
+          "viewers": 122437
         },
         {
           "rank": 5,
@@ -120,14 +120,14 @@
             "periodStart": "2026.11.26",
             "periodEnd": "2026.12.02"
           },
-          "checked_at": "2026-12-07T13:23:21+03:00",
-          "sha256": "d5058659599a2273f55d89bc598849325b097c1deef92926f57809e5b9b6eeba",
-          "bytes": 417936
+          "checked_at": "2026-12-07T19:23:26+03:00",
+          "sha256": "cb47fefe76cf93b70d8b5c8ea3d7dc3ca87f49ec1157b5b40223a2aa1a7ca2bd",
+          "bytes": 417976
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2840/",
           "form": null,
-          "checked_at": "2026-12-07T13:23:21+03:00",
+          "checked_at": "2026-12-07T19:23:26+03:00",
           "sha256": "f742fe1314d67d11559300b68a5c5368bdcbb389935f15375dd99a7ec10532c7",
           "bytes": 567423
         }
@@ -283,9 +283,164 @@
     "checked_date": "2026-12-07",
     "territory": "Russia",
     "latest_available_period": "2026-11-26 — 2026-11-29",
-    "last_attempt": "2026-12-07"
+    "last_attempt": "2026-12-07",
+    "refresh_error": "HTTP Error 500: Internal Server Error"
   },
   "pdf_reports": [
+    {
+      "kind": "weekend",
+      "issue": 49,
+      "start": "2026-12-03",
+      "end": "2026-12-06",
+      "source_url": "https://www.fond-kino.ru/documents/download/2841/",
+      "records": [
+        {
+          "title": "Голодные игры: Рассвет Жатвы",
+          "certificates": [
+            "121269926"
+          ],
+          "gross_rub": 272734050,
+          "viewers": 432449,
+          "total_gross_rub": 941517809,
+          "total_viewers": 1551424,
+          "source_url": "https://www.fond-kino.ru/documents/download/2841/",
+          "source_rank": 1
+        },
+        {
+          "title": "Очень сказочные дела (Прокатная версия)",
+          "certificates": [
+            "111276226"
+          ],
+          "gross_rub": 76645700,
+          "viewers": 155668,
+          "total_gross_rub": 76645700,
+          "total_viewers": 155668,
+          "source_url": "https://www.fond-kino.ru/documents/download/2841/",
+          "source_rank": 2
+        },
+        {
+          "title": "Мазерати",
+          "certificates": [
+            "121273826"
+          ],
+          "gross_rub": 46249414,
+          "viewers": 74356,
+          "total_gross_rub": 46249414,
+          "total_viewers": 74356,
+          "source_url": "https://www.fond-kino.ru/documents/download/2841/",
+          "source_rank": 3
+        },
+        {
+          "title": "Сказочные выходные",
+          "certificates": [
+            "111273626"
+          ],
+          "gross_rub": 31349003,
+          "viewers": 72858,
+          "total_gross_rub": 31349003,
+          "total_viewers": 72858,
+          "source_url": "https://www.fond-kino.ru/documents/download/2841/",
+          "source_rank": 4
+        },
+        {
+          "title": "Александр I",
+          "certificates": [
+            "113055726"
+          ],
+          "gross_rub": 20730308,
+          "viewers": 53536,
+          "total_gross_rub": 72685857,
+          "total_viewers": 176487,
+          "source_url": "https://www.fond-kino.ru/documents/download/2841/",
+          "source_rank": 5
+        },
+        {
+          "title": "Рождение империи",
+          "certificates": [
+            "111243426"
+          ],
+          "gross_rub": 25024922,
+          "viewers": 49322,
+          "total_gross_rub": 1054148217,
+          "total_viewers": 2216720,
+          "source_url": "https://www.fond-kino.ru/documents/download/2841/",
+          "source_rank": 6
+        },
+        {
+          "title": "Дедмобиль",
+          "certificates": [
+            "111130626"
+          ],
+          "gross_rub": 20309269,
+          "viewers": 44243,
+          "total_gross_rub": 156378971,
+          "total_viewers": 355959,
+          "source_url": "https://www.fond-kino.ru/documents/download/2841/",
+          "source_rank": 7
+        },
+        {
+          "title": "Ведьмин лес",
+          "certificates": [
+            "124277726"
+          ],
+          "gross_rub": 17725721,
+          "viewers": 33336,
+          "total_gross_rub": 17725721,
+          "total_viewers": 33336,
+          "source_url": "https://www.fond-kino.ru/documents/download/2841/",
+          "source_rank": 8
+        },
+        {
+          "title": "ДВОРНЯШКА",
+          "certificates": [
+            "124243626"
+          ],
+          "gross_rub": 9489523,
+          "viewers": 23635,
+          "total_gross_rub": 34660187,
+          "total_viewers": 83583,
+          "source_url": "https://www.fond-kino.ru/documents/download/2841/",
+          "source_rank": 9
+        },
+        {
+          "title": "Дива",
+          "certificates": [
+            "111248926"
+          ],
+          "gross_rub": 11780491,
+          "viewers": 23123,
+          "total_gross_rub": 11993951,
+          "total_viewers": 23470,
+          "source_url": "https://www.fond-kino.ru/documents/download/2841/",
+          "source_rank": 10
+        },
+        {
+          "title": "Вершина",
+          "certificates": [
+            "111272726"
+          ],
+          "gross_rub": 12614654,
+          "viewers": 22526,
+          "total_gross_rub": 13757760,
+          "total_viewers": 23662,
+          "source_url": "https://www.fond-kino.ru/documents/download/2841/",
+          "source_rank": 11
+        },
+        {
+          "title": "Битва моторов",
+          "certificates": [
+            "111225926"
+          ],
+          "gross_rub": 8851023,
+          "viewers": 16512,
+          "total_gross_rub": 1328560875,
+          "total_viewers": 2538218,
+          "source_url": "https://www.fond-kino.ru/documents/download/2841/",
+          "source_rank": 12
+        }
+      ],
+      "detail_minus_published_total_rub": -1
+    },
     {
       "kind": "week",
       "issue": 48,
@@ -437,162 +592,6 @@
           "total_gross_rub": 74660967,
           "total_viewers": 108876,
           "source_url": "https://www.fond-kino.ru/documents/download/2840/",
-          "source_rank": 12
-        }
-      ],
-      "detail_minus_published_total_rub": 0
-    },
-    {
-      "kind": "weekend",
-      "issue": 48,
-      "start": "2026-11-26",
-      "end": "2026-11-29",
-      "source_url": "https://www.fond-kino.ru/documents/download/2838/",
-      "records": [
-        {
-          "title": "Голодные игры: Рассвет Жатвы",
-          "certificates": [
-            "121269926"
-          ],
-          "gross_rub": 524665851,
-          "viewers": 839970,
-          "total_gross_rub": 524665851,
-          "total_viewers": 839970,
-          "source_url": "https://www.fond-kino.ru/documents/download/2838/",
-          "source_rank": 1
-        },
-        {
-          "title": "Дедмобиль",
-          "certificates": [
-            "111130626"
-          ],
-          "gross_rub": 42650222,
-          "viewers": 95683,
-          "total_gross_rub": 126659551,
-          "total_viewers": 284444,
-          "source_url": "https://www.fond-kino.ru/documents/download/2838/",
-          "source_rank": 2
-        },
-        {
-          "title": "Рождение империи",
-          "certificates": [
-            "111243426"
-          ],
-          "gross_rub": 46095232,
-          "viewers": 90382,
-          "total_gross_rub": 1015113881,
-          "total_viewers": 2127619,
-          "source_url": "https://www.fond-kino.ru/documents/download/2838/",
-          "source_rank": 3
-        },
-        {
-          "title": "Александр I",
-          "certificates": [
-            "113055726"
-          ],
-          "gross_rub": 38025563,
-          "viewers": 82588,
-          "total_gross_rub": 38388723,
-          "total_viewers": 83103,
-          "source_url": "https://www.fond-kino.ru/documents/download/2838/",
-          "source_rank": 4
-        },
-        {
-          "title": "Колотун и волшебное королевство",
-          "certificates": [
-            "111264126"
-          ],
-          "gross_rub": 23416655,
-          "viewers": 60507,
-          "total_gross_rub": 80504941,
-          "total_viewers": 200635,
-          "source_url": "https://www.fond-kino.ru/documents/download/2838/",
-          "source_rank": 5
-        },
-        {
-          "title": "ДВОРНЯШКА",
-          "certificates": [
-            "124243626"
-          ],
-          "gross_rub": 21577698,
-          "viewers": 49835,
-          "total_gross_rub": 21626138,
-          "total_viewers": 49904,
-          "source_url": "https://www.fond-kino.ru/documents/download/2838/",
-          "source_rank": 6
-        },
-        {
-          "title": "Битва моторов",
-          "certificates": [
-            "111225926"
-          ],
-          "gross_rub": 18282175,
-          "viewers": 33294,
-          "total_gross_rub": 1314924078,
-          "total_viewers": 2510102,
-          "source_url": "https://www.fond-kino.ru/documents/download/2838/",
-          "source_rank": 7
-        },
-        {
-          "title": "Рокки-это я (дубляж)",
-          "certificates": [
-            "121259526",
-            "121256526"
-          ],
-          "gross_rub": 20293099,
-          "viewers": 33066,
-          "total_gross_rub": 87306124,
-          "total_viewers": 149855,
-          "source_url": "https://www.fond-kino.ru/documents/download/2838/",
-          "source_rank": 8
-        },
-        {
-          "title": "Турбозавры. Суперфильм",
-          "certificates": [
-            "114244326"
-          ],
-          "gross_rub": 10810224,
-          "viewers": 29456,
-          "total_gross_rub": 48050431,
-          "total_viewers": 125732,
-          "source_url": "https://www.fond-kino.ru/documents/download/2838/",
-          "source_rank": 9
-        },
-        {
-          "title": "Испытание аулом 2. Ход конём",
-          "certificates": [
-            "111176626"
-          ],
-          "gross_rub": 12305324,
-          "viewers": 29148,
-          "total_gross_rub": 12569194,
-          "total_viewers": 29691,
-          "source_url": "https://www.fond-kino.ru/documents/download/2838/",
-          "source_rank": 10
-        },
-        {
-          "title": "Лиля",
-          "certificates": [
-            "111222926"
-          ],
-          "gross_rub": 14416785,
-          "viewers": 25925,
-          "total_gross_rub": 103191805,
-          "total_viewers": 206332,
-          "source_url": "https://www.fond-kino.ru/documents/download/2838/",
-          "source_rank": 11
-        },
-        {
-          "title": "УВИДЕТЬ ВСЁ ",
-          "certificates": [
-            "122262426",
-            "122262226"
-          ],
-          "gross_rub": 15345818,
-          "viewers": 20998,
-          "total_gross_rub": 69830868,
-          "total_viewers": 99700,
-          "source_url": "https://www.fond-kino.ru/documents/download/2838/",
           "source_rank": 12
         }
       ],
@@ -968,10 +967,10 @@
             "refresh_status": "saved_snapshot"
           },
           "filmru_users": {
-            "value": 7.3,
+            "value": 7.2,
             "scale": 10,
             "url": "https://www.film.ru/movies/pletyonyy-muzh",
-            "count": 56,
+            "count": 57,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-07",
@@ -981,10 +980,10 @@
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/pletyonyy-muzh>"
           },
           "kritikanstvo": {
-            "value": 70,
+            "value": 71,
             "scale": 100,
             "url": "http://www.kritikanstvo.ru/movies/pletyonyijmuzh",
-            "count": 18,
+            "count": 20,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-07",
@@ -1326,6 +1325,168 @@
             "value": null,
             "scale": 10,
             "url": "https://www.kinopoisk.ru/index.php?kp_query=%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%20I",
+            "status": "not_confirmed",
+            "count": null,
+            "checked_date": null
+          },
+          "imdb": {
+            "value": null,
+            "scale": 10,
+            "url": "https://www.imdb.com/",
+            "status": "not_confirmed",
+            "count": null,
+            "checked_date": null
+          },
+          "filmru_users": {
+            "value": null,
+            "scale": 10,
+            "url": "https://www.film.ru/",
+            "status": "not_confirmed",
+            "count": null,
+            "checked_date": null
+          },
+          "kritikanstvo": {
+            "value": null,
+            "scale": 100,
+            "url": "https://kritikanstvo.ru/",
+            "status": "not_confirmed",
+            "count": null,
+            "checked_date": null
+          },
+          "filmru_editor": {
+            "value": null,
+            "scale": 10,
+            "url": "https://www.film.ru/",
+            "status": "not_confirmed",
+            "count": null,
+            "checked_date": null
+          },
+          "megacritic": {
+            "value": null,
+            "scale": null,
+            "url": "https://megacritic.ru/",
+            "status": "not_confirmed",
+            "count": null,
+            "checked_date": null
+          }
+        }
+      },
+      {
+        "title": "Очень сказочные дела (Прокатная версия)",
+        "kinopoisk_url": "https://www.kinopoisk.ru/index.php?kp_query=%D0%9E%D1%87%D0%B5%D0%BD%D1%8C%20%D1%81%D0%BA%D0%B0%D0%B7%D0%BE%D1%87%D0%BD%D1%8B%D0%B5%20%D0%B4%D0%B5%D0%BB%D0%B0%20%28%D0%9F%D1%80%D0%BE%D0%BA%D0%B0%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%29",
+        "scores": {
+          "kinopoisk": {
+            "value": null,
+            "scale": 10,
+            "url": "https://www.kinopoisk.ru/index.php?kp_query=%D0%9E%D1%87%D0%B5%D0%BD%D1%8C%20%D1%81%D0%BA%D0%B0%D0%B7%D0%BE%D1%87%D0%BD%D1%8B%D0%B5%20%D0%B4%D0%B5%D0%BB%D0%B0%20%28%D0%9F%D1%80%D0%BE%D0%BA%D0%B0%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F%29",
+            "status": "not_confirmed",
+            "count": null,
+            "checked_date": null
+          },
+          "imdb": {
+            "value": null,
+            "scale": 10,
+            "url": "https://www.imdb.com/",
+            "status": "not_confirmed",
+            "count": null,
+            "checked_date": null
+          },
+          "filmru_users": {
+            "value": null,
+            "scale": 10,
+            "url": "https://www.film.ru/",
+            "status": "not_confirmed",
+            "count": null,
+            "checked_date": null
+          },
+          "kritikanstvo": {
+            "value": null,
+            "scale": 100,
+            "url": "https://kritikanstvo.ru/",
+            "status": "not_confirmed",
+            "count": null,
+            "checked_date": null
+          },
+          "filmru_editor": {
+            "value": null,
+            "scale": 10,
+            "url": "https://www.film.ru/",
+            "status": "not_confirmed",
+            "count": null,
+            "checked_date": null
+          },
+          "megacritic": {
+            "value": null,
+            "scale": null,
+            "url": "https://megacritic.ru/",
+            "status": "not_confirmed",
+            "count": null,
+            "checked_date": null
+          }
+        }
+      },
+      {
+        "title": "Мазерати",
+        "kinopoisk_url": "https://www.kinopoisk.ru/index.php?kp_query=%D0%9C%D0%B0%D0%B7%D0%B5%D1%80%D0%B0%D1%82%D0%B8",
+        "scores": {
+          "kinopoisk": {
+            "value": null,
+            "scale": 10,
+            "url": "https://www.kinopoisk.ru/index.php?kp_query=%D0%9C%D0%B0%D0%B7%D0%B5%D1%80%D0%B0%D1%82%D0%B8",
+            "status": "not_confirmed",
+            "count": null,
+            "checked_date": null
+          },
+          "imdb": {
+            "value": null,
+            "scale": 10,
+            "url": "https://www.imdb.com/",
+            "status": "not_confirmed",
+            "count": null,
+            "checked_date": null
+          },
+          "filmru_users": {
+            "value": null,
+            "scale": 10,
+            "url": "https://www.film.ru/",
+            "status": "not_confirmed",
+            "count": null,
+            "checked_date": null
+          },
+          "kritikanstvo": {
+            "value": null,
+            "scale": 100,
+            "url": "https://kritikanstvo.ru/",
+            "status": "not_confirmed",
+            "count": null,
+            "checked_date": null
+          },
+          "filmru_editor": {
+            "value": null,
+            "scale": 10,
+            "url": "https://www.film.ru/",
+            "status": "not_confirmed",
+            "count": null,
+            "checked_date": null
+          },
+          "megacritic": {
+            "value": null,
+            "scale": null,
+            "url": "https://megacritic.ru/",
+            "status": "not_confirmed",
+            "count": null,
+            "checked_date": null
+          }
+        }
+      },
+      {
+        "title": "Сказочные выходные",
+        "kinopoisk_url": "https://www.kinopoisk.ru/index.php?kp_query=%D0%A1%D0%BA%D0%B0%D0%B7%D0%BE%D1%87%D0%BD%D1%8B%D0%B5%20%D0%B2%D1%8B%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5",
+        "scores": {
+          "kinopoisk": {
+            "value": null,
+            "scale": 10,
+            "url": "https://www.kinopoisk.ru/index.php?kp_query=%D0%A1%D0%BA%D0%B0%D0%B7%D0%BE%D1%87%D0%BD%D1%8B%D0%B5%20%D0%B2%D1%8B%D1%85%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5",
             "status": "not_confirmed",
             "count": null,
             "checked_date": null
