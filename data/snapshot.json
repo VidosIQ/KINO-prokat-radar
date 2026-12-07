@@ -14,8 +14,8 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 533979365,
-          "viewers": 853655
+          "gross_rub": 533972257,
+          "viewers": 853644
         },
         {
           "rank": 2,
@@ -42,8 +42,8 @@
           "rank": 5,
           "title": "Колотун и волшебное королевство",
           "certificate": "111264126",
-          "gross_rub": 23558567,
-          "viewers": 60808
+          "gross_rub": 23559501,
+          "viewers": 60810
         }
       ],
       "coverage_count": 100,
@@ -54,14 +54,14 @@
             "periodStart": "2026.11.26",
             "periodEnd": "2026.11.29"
           },
-          "checked_at": "2026-12-07T07:23:22+03:00",
-          "sha256": "0e317958bc5cddc339f2da5856f85b53cf6a9b63ce65010d6371b9dcca6667e4",
-          "bytes": 407931
+          "checked_at": "2026-12-07T13:23:21+03:00",
+          "sha256": "ef488663cde637c1e55d962ee8a1cea0f73cbdbcaadea4377b2532ecb09e8cd4",
+          "bytes": 407933
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2838/",
           "form": null,
-          "checked_at": "2026-12-07T07:23:22+03:00",
+          "checked_at": "2026-12-07T13:23:21+03:00",
           "sha256": "54dc14d52bb1db696d6394582e30bedaabe112e03e7aac8a7e9e70bad1b8433a",
           "bytes": 318408
         }
@@ -80,8 +80,8 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 668791846,
-          "viewers": 1118988
+          "gross_rub": 668783758,
+          "viewers": 1118975
         },
         {
           "rank": 2,
@@ -108,7 +108,7 @@
           "rank": 5,
           "title": "Колотун и волшебное королевство",
           "certificate": "111264126",
-          "gross_rub": 27447209,
+          "gross_rub": 27447363,
           "viewers": 73780
         }
       ],
@@ -120,14 +120,14 @@
             "periodStart": "2026.11.26",
             "periodEnd": "2026.12.02"
           },
-          "checked_at": "2026-12-07T07:23:22+03:00",
-          "sha256": "98a24026cd87e5d67757abc3e874f1fd5a84a63506c051a9dbf01bb52c6b7c25",
-          "bytes": 417934
+          "checked_at": "2026-12-07T13:23:21+03:00",
+          "sha256": "d5058659599a2273f55d89bc598849325b097c1deef92926f57809e5b9b6eeba",
+          "bytes": 417936
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2840/",
           "form": null,
-          "checked_at": "2026-12-07T07:23:22+03:00",
+          "checked_at": "2026-12-07T13:23:21+03:00",
           "sha256": "f742fe1314d67d11559300b68a5c5368bdcbb389935f15375dd99a7ec10532c7",
           "bytes": 567423
         }
@@ -1521,8 +1521,8 @@
         "rank": 1,
         "title": "Голодные игры: Рассвет Жатвы",
         "certificate": "121269926",
-        "gross_rub": 533979365,
-        "viewers": 853655
+        "gross_rub": 533972257,
+        "viewers": 853644
       },
       {
         "rank": 2,
@@ -1549,8 +1549,8 @@
         "rank": 5,
         "title": "Колотун и волшебное королевство",
         "certificate": "111264126",
-        "gross_rub": 23558567,
-        "viewers": 60808
+        "gross_rub": 23559501,
+        "viewers": 60810
       }
     ],
     "coverage_count": 100,
@@ -1561,14 +1561,14 @@
           "periodStart": "2026.11.26",
           "periodEnd": "2026.11.29"
         },
-        "checked_at": "2026-12-07T07:23:22+03:00",
-        "sha256": "0e317958bc5cddc339f2da5856f85b53cf6a9b63ce65010d6371b9dcca6667e4",
-        "bytes": 407931
+        "checked_at": "2026-12-07T13:23:21+03:00",
+        "sha256": "ef488663cde637c1e55d962ee8a1cea0f73cbdbcaadea4377b2532ecb09e8cd4",
+        "bytes": 407933
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2838/",
         "form": null,
-        "checked_at": "2026-12-07T07:23:22+03:00",
+        "checked_at": "2026-12-07T13:23:21+03:00",
         "sha256": "54dc14d52bb1db696d6394582e30bedaabe112e03e7aac8a7e9e70bad1b8433a",
         "bytes": 318408
       }
