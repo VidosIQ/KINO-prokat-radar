@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-12-06",
+  "checked_date": "2026-12-07",
   "periods": {
     "weekend": {
       "kind": "weekend",
@@ -8,7 +8,7 @@
       "end": "2026-11-29",
       "source_url": "https://www.fond-kino.ru/documents/download/2838/",
       "report_url": "https://www.fond-kino.ru/documents/download/2838/",
-      "checked_date": "2026-12-06",
+      "checked_date": "2026-12-07",
       "records": [
         {
           "rank": 1,
@@ -54,14 +54,14 @@
             "periodStart": "2026.11.26",
             "periodEnd": "2026.11.29"
           },
-          "checked_at": "2026-12-06T19:23:21+03:00",
-          "sha256": "8c908ec3e9a99621afb26fad5ae5118a2f3d19d105700972c61bcb0f4d02be7e",
-          "bytes": 407920
+          "checked_at": "2026-12-07T07:23:22+03:00",
+          "sha256": "0e317958bc5cddc339f2da5856f85b53cf6a9b63ce65010d6371b9dcca6667e4",
+          "bytes": 407931
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2838/",
           "form": null,
-          "checked_at": "2026-12-06T19:23:21+03:00",
+          "checked_at": "2026-12-07T07:23:22+03:00",
           "sha256": "54dc14d52bb1db696d6394582e30bedaabe112e03e7aac8a7e9e70bad1b8433a",
           "bytes": 318408
         }
@@ -74,14 +74,14 @@
       "end": "2026-12-02",
       "source_url": "https://www.fond-kino.ru/documents/download/2840/",
       "report_url": "https://www.fond-kino.ru/documents/download/2840/",
-      "checked_date": "2026-12-06",
+      "checked_date": "2026-12-07",
       "records": [
         {
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 668792446,
-          "viewers": 1118990
+          "gross_rub": 668791846,
+          "viewers": 1118988
         },
         {
           "rank": 2,
@@ -120,14 +120,14 @@
             "periodStart": "2026.11.26",
             "periodEnd": "2026.12.02"
           },
-          "checked_at": "2026-12-06T19:23:21+03:00",
-          "sha256": "f3c1e4cab64b492304a64e91034767d101f1dc295b5be6c0f33a50baa1dfef89",
-          "bytes": 417927
+          "checked_at": "2026-12-07T07:23:22+03:00",
+          "sha256": "98a24026cd87e5d67757abc3e874f1fd5a84a63506c051a9dbf01bb52c6b7c25",
+          "bytes": 417934
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2840/",
           "form": null,
-          "checked_at": "2026-12-06T19:23:21+03:00",
+          "checked_at": "2026-12-07T07:23:22+03:00",
           "sha256": "f742fe1314d67d11559300b68a5c5368bdcbb389935f15375dd99a7ec10532c7",
           "bytes": 567423
         }
@@ -738,10 +738,10 @@
             "count": 8,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-06",
+            "checked_date": "2026-12-07",
             "evidence_file": "critics-empire.html",
             "last_attempt": "2026-12-07",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -821,10 +821,10 @@
             "count": 24,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-06",
+            "checked_date": "2026-12-07",
             "evidence_file": "critics-motors.html",
             "last_attempt": "2026-12-07",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -904,10 +904,10 @@
             "count": 0,
             "count_label": null,
             "status": "no_reviews",
-            "checked_date": "2026-12-06",
+            "checked_date": "2026-12-07",
             "evidence_file": "critics-penguin.html",
             "last_attempt": "2026-12-07",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -987,10 +987,10 @@
             "count": 18,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-06",
+            "checked_date": "2026-12-07",
             "evidence_file": "critics-wicker.html",
             "last_attempt": "2026-12-07",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -1070,10 +1070,10 @@
             "count": 11,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-06",
+            "checked_date": "2026-12-07",
             "evidence_file": "critics-psycho.html",
             "last_attempt": "2026-12-07",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -1515,7 +1515,7 @@
     "end": "2026-11-29",
     "source_url": "https://www.fond-kino.ru/documents/download/2838/",
     "report_url": "https://www.fond-kino.ru/documents/download/2838/",
-    "checked_date": "2026-12-06",
+    "checked_date": "2026-12-07",
     "records": [
       {
         "rank": 1,
@@ -1561,14 +1561,14 @@
           "periodStart": "2026.11.26",
           "periodEnd": "2026.11.29"
         },
-        "checked_at": "2026-12-06T19:23:21+03:00",
-        "sha256": "8c908ec3e9a99621afb26fad5ae5118a2f3d19d105700972c61bcb0f4d02be7e",
-        "bytes": 407920
+        "checked_at": "2026-12-07T07:23:22+03:00",
+        "sha256": "0e317958bc5cddc339f2da5856f85b53cf6a9b63ce65010d6371b9dcca6667e4",
+        "bytes": 407931
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2838/",
         "form": null,
-        "checked_at": "2026-12-06T19:23:21+03:00",
+        "checked_at": "2026-12-07T07:23:22+03:00",
         "sha256": "54dc14d52bb1db696d6394582e30bedaabe112e03e7aac8a7e9e70bad1b8433a",
         "bytes": 318408
       }
