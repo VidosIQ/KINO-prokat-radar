@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-12-08",
+  "checked_date": "2026-12-09",
   "periods": {
     "weekend": {
       "kind": "weekend",
@@ -8,7 +8,7 @@
       "end": "2026-12-06",
       "source_url": "https://www.fond-kino.ru/documents/download/2841/",
       "report_url": "https://www.fond-kino.ru/documents/download/2841/",
-      "checked_date": "2026-12-08",
+      "checked_date": "2026-12-09",
       "records": [
         {
           "rank": 1,
@@ -21,8 +21,8 @@
           "rank": 2,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 76725745,
-          "viewers": 155870
+          "gross_rub": 76718205,
+          "viewers": 155857
         },
         {
           "rank": 3,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.03",
             "periodEnd": "2026.12.06"
           },
-          "checked_at": "2026-12-08T19:23:22+03:00",
-          "sha256": "3e84d63cf148027f7f787ca55c797c049485358253f887d009172949b77e063a",
-          "bytes": 404498
+          "checked_at": "2026-12-09T07:23:21+03:00",
+          "sha256": "86549beec6626e7d8b96cbb8af9dc9d0c8b585545db58a28c5248490ddaca585",
+          "bytes": 404160
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2841/",
           "form": null,
-          "checked_at": "2026-12-08T19:23:22+03:00",
+          "checked_at": "2026-12-09T07:23:21+03:00",
           "sha256": "c1892be7df9fbf54c38e43f43c6bfe60bd014aa85005ff17de87a2d8c935deb4",
           "bytes": 318349
         }
@@ -74,7 +74,7 @@
       "end": "2026-12-02",
       "source_url": "https://www.fond-kino.ru/documents/download/2840/",
       "report_url": "https://www.fond-kino.ru/documents/download/2840/",
-      "checked_date": "2026-12-08",
+      "checked_date": "2026-12-09",
       "records": [
         {
           "rank": 1,
@@ -120,14 +120,14 @@
             "periodStart": "2026.11.26",
             "periodEnd": "2026.12.02"
           },
-          "checked_at": "2026-12-08T19:23:22+03:00",
-          "sha256": "d20e4085322a4f04566c335468206e9eb12a120c078fab335e91810e4b54f661",
+          "checked_at": "2026-12-09T07:23:21+03:00",
+          "sha256": "9a5641b0a1593204d1c877be72d4322c41acd45473b74da1bb8d2cb6deb4e90a",
           "bytes": 418346
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2840/",
           "form": null,
-          "checked_at": "2026-12-08T19:23:22+03:00",
+          "checked_at": "2026-12-09T07:23:21+03:00",
           "sha256": "f742fe1314d67d11559300b68a5c5368bdcbb389935f15375dd99a7ec10532c7",
           "bytes": 567423
         }
@@ -1063,10 +1063,10 @@
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/psihopatka>"
           },
           "kritikanstvo": {
-            "value": 72,
+            "value": 68,
             "scale": 100,
             "url": "https://kritikanstvo.ru/movies/victorianpsycho/",
-            "count": 11,
+            "count": 12,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-09",
