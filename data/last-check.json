@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-10T19:23:28+03:00",
-  "new_report": true,
+  "checked_at": "2026-12-10T22:47:33+03:00",
+  "new_report": false,
   "reports": {
     "weekend": {
       "kind": "weekend",
@@ -21,118 +21,84 @@
     {
       "url": "https://www.fond-kino.ru/pages/otraslevaa-analitika/",
       "form": null,
-      "checked_at": "2026-12-10T19:23:28+03:00",
-      "sha256": "c879482174a2e2ca215c81d060c50d143fe0b4b3940e2c37c9483f51bb0e0957",
+      "checked_at": "2026-12-10T22:47:33+03:00",
+      "sha256": "bfa2c9b6b0b0370098100a06a905325f0ccdec4bcf4cd4d9b9bb95a36091c716",
       "bytes": 17488
-    },
-    {
-      "url": "https://ekinobilet.fond-kino.ru/ekb/top-films/",
-      "form": {
-        "periodStart": "2026.12.03",
-        "periodEnd": "2026.12.06"
-      },
-      "checked_at": "2026-12-10T19:23:28+03:00",
-      "sha256": "9c38f6d00780a4e7e499cba020a7fcb07d30bb25a1d3bd61754224831f39fa25",
-      "bytes": 404268
-    },
-    {
-      "url": "https://www.fond-kino.ru/documents/download/2841/",
-      "form": null,
-      "checked_at": "2026-12-10T19:23:28+03:00",
-      "sha256": "c1892be7df9fbf54c38e43f43c6bfe60bd014aa85005ff17de87a2d8c935deb4",
-      "bytes": 318349
-    },
-    {
-      "url": "https://ekinobilet.fond-kino.ru/ekb/top-films/",
-      "form": {
-        "periodStart": "2026.11.26",
-        "periodEnd": "2026.12.02"
-      },
-      "checked_at": "2026-12-10T19:23:28+03:00",
-      "sha256": "3b021884f6f8e4d7f8a3292d63ec2947e95e1bf1a60abf5a1ccea69d00a88082",
-      "bytes": 418402
-    },
-    {
-      "url": "https://www.fond-kino.ru/documents/download/2840/",
-      "form": null,
-      "checked_at": "2026-12-10T19:23:28+03:00",
-      "sha256": "f742fe1314d67d11559300b68a5c5368bdcbb389935f15375dd99a7ec10532c7",
-      "bytes": 567423
     },
     {
       "url": "https://www.film.ru/movies/rozhdenie-imperii",
       "form": null,
-      "checked_at": "2026-12-10T19:23:28+03:00",
-      "sha256": "2a9cfd941420b70c7c891bfa6e3884f303b4aa7187ef75d984dc4c4b3454db6f",
-      "bytes": 144221
+      "checked_at": "2026-12-10T22:47:33+03:00",
+      "sha256": "ceeab71f119e200b8676c3de611293dabf937b9aaa1b37954eede0ab4f5eb6f3",
+      "bytes": 144238
     },
     {
       "url": "https://kritikanstvo.ru/movies/rozhdenieimperii/",
       "form": null,
-      "checked_at": "2026-12-10T19:23:28+03:00",
+      "checked_at": "2026-12-10T22:47:33+03:00",
       "sha256": "3394cbdad6f1dbb7dd3f29d342e41763d0f312b9ca8b39b206dafdf047edc371",
       "bytes": 64571
     },
     {
       "url": "https://www.film.ru/movies/bitva-motorov",
       "form": null,
-      "checked_at": "2026-12-10T19:23:28+03:00",
-      "sha256": "904e7c57b4619e2258aa8601dadb15f9352c28f03fe1c28c656e8484407904cc",
-      "bytes": 150429
+      "checked_at": "2026-12-10T22:47:33+03:00",
+      "sha256": "b0019fbf722e13807fbee17c35b6f17df4ee388a8a117b79c47e7e9af38988d7",
+      "bytes": 150406
     },
     {
       "url": "https://kritikanstvo.ru/movies/bitvamotorov/",
       "form": null,
-      "checked_at": "2026-12-10T19:23:28+03:00",
+      "checked_at": "2026-12-10T22:47:33+03:00",
       "sha256": "7430b18f342f6bb316b0ea876599711d308a621e1ba697093ad7846d5267da88",
       "bytes": 80913
     },
     {
       "url": "https://www.film.ru/movies/priklyucheniya-pingvinenka",
       "form": null,
-      "checked_at": "2026-12-10T19:23:28+03:00",
-      "sha256": "fc7b9810bb3cc159eacf049a85cf91a78ce2d6b1f3d647febe7d9be0effad677",
+      "checked_at": "2026-12-10T22:47:33+03:00",
+      "sha256": "b7db1d185227cb5021ddf3f1561edf968832a449e624d2c145847a8b41b82b89",
       "bytes": 118017
     },
     {
       "url": "https://kritikanstvo.ru/movies/priklyucheniyapingvinenka/",
       "form": null,
-      "checked_at": "2026-12-10T19:23:28+03:00",
+      "checked_at": "2026-12-10T22:47:33+03:00",
       "sha256": "ab193a6e00373659f45c42ada9451fd6da5c42ea2b8856ea996caa225aceddd8",
       "bytes": 52476
     },
     {
       "url": "https://www.film.ru/movies/pletyonyy-muzh",
       "form": null,
-      "checked_at": "2026-12-10T19:23:28+03:00",
-      "sha256": "a314323d01bc360ac8351731d44dcfc495782c5e698f8a4051235a9d69debde4",
-      "bytes": 156046
+      "checked_at": "2026-12-10T22:47:33+03:00",
+      "sha256": "31f5672121fb7389ae471aa684f5e2f70a32468db88d67ad2f339744a9572211",
+      "bytes": 155997
     },
     {
       "url": "http://www.kritikanstvo.ru/movies/pletyonyijmuzh",
       "form": null,
-      "checked_at": "2026-12-10T19:23:28+03:00",
+      "checked_at": "2026-12-10T22:47:33+03:00",
       "sha256": "7f928ca8a77cda6bc90d5a9b15131329efaf99c58c6941eead27fb473e771b62",
       "bytes": 79866
     },
     {
       "url": "https://www.film.ru/movies/psihopatka",
       "form": null,
-      "checked_at": "2026-12-10T19:23:28+03:00",
-      "sha256": "2dda4421f1c6334240fdc2d6e02d054802aefcd12baefb46885af3293a332d9b",
-      "bytes": 144153
+      "checked_at": "2026-12-10T22:47:33+03:00",
+      "sha256": "89f1d92359127c3e9af91baf70755178b7bbfc0db4881218810e8d4f833e27e9",
+      "bytes": 144013
     },
     {
       "url": "https://kritikanstvo.ru/movies/victorianpsycho/",
       "form": null,
-      "checked_at": "2026-12-10T19:23:28+03:00",
+      "checked_at": "2026-12-10T22:47:33+03:00",
       "sha256": "cf78508fcb330cc6637d66b6cdcd321ae759490df920feda119948eb0d345b93",
       "bytes": 67589
     },
     {
       "url": "https://www.kinometro.ru/box/show/region/ruonly/",
       "form": null,
-      "checked_at": "2026-12-10T19:23:28+03:00",
+      "checked_at": "2026-12-10T22:47:33+03:00",
       "sha256": "7416dfd73b956bbfb030d01e294ed62d82bc5152d51045b09638cf0c3f564d50",
       "bytes": 64774
     }
