@@ -14,8 +14,8 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 273629071,
-          "viewers": 433939
+          "gross_rub": 273627871,
+          "viewers": 433936
         },
         {
           "rank": 2,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.03",
             "periodEnd": "2026.12.06"
           },
-          "checked_at": "2026-12-12T07:23:21+03:00",
-          "sha256": "78193aa2d28933ae70d2cd85e42bdfdb63a523b93767e2e04286b087d2ff9dfb",
-          "bytes": 404604
+          "checked_at": "2026-12-12T13:23:21+03:00",
+          "sha256": "3d06cd5c354cd39cc32a0bd21424f9a9a9ee4f0a5ee2a58bef374711205de7ca",
+          "bytes": 404615
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2841/",
           "form": null,
-          "checked_at": "2026-12-12T07:23:21+03:00",
+          "checked_at": "2026-12-12T13:23:21+03:00",
           "sha256": "c1892be7df9fbf54c38e43f43c6bfe60bd014aa85005ff17de87a2d8c935deb4",
           "bytes": 318349
         }
@@ -80,15 +80,15 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 344044096,
-          "viewers": 574374
+          "gross_rub": 344042896,
+          "viewers": 574371
         },
         {
           "rank": 2,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 97678490,
-          "viewers": 208619
+          "gross_rub": 97677540,
+          "viewers": 208618
         },
         {
           "rank": 3,
@@ -108,8 +108,8 @@
           "rank": 5,
           "title": "Рождение империи",
           "certificate": "111243426",
-          "gross_rub": 31319334,
-          "viewers": 66529
+          "gross_rub": 31318284,
+          "viewers": 66526
         }
       ],
       "coverage_count": 100,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.03",
             "periodEnd": "2026.12.09"
           },
-          "checked_at": "2026-12-12T07:23:21+03:00",
-          "sha256": "aec67d4a73b997e2d5a583a804d7fa602dbb2a67ea8a3cf3e16f08a7feaa9223",
-          "bytes": 402864
+          "checked_at": "2026-12-12T13:23:21+03:00",
+          "sha256": "9655980265e08f006ea6d5e8d47f0016406c5d1007fff902daa7de4f93cbc92d",
+          "bytes": 402875
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2842/",
           "form": null,
-          "checked_at": "2026-12-12T07:23:21+03:00",
+          "checked_at": "2026-12-12T13:23:21+03:00",
           "sha256": "94af8ccd373630a63133a3d676e910eb9c5c3c2f967917057475f66470c1eeb0",
           "bytes": 572139
         }
@@ -284,7 +284,7 @@
     "territory": "Russia",
     "latest_available_period": "2026-11-26 — 2026-11-29",
     "last_attempt": "2026-12-08",
-    "refresh_error": "<urlopen error timed out>"
+    "refresh_error": "Kinometro period not found"
   },
   "pdf_reports": [
     {
