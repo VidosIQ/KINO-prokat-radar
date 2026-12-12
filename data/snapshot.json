@@ -14,8 +14,8 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 273627871,
-          "viewers": 433936
+          "gross_rub": 273625871,
+          "viewers": 433932
         },
         {
           "rank": 2,
@@ -35,8 +35,8 @@
           "rank": 4,
           "title": "Сказочные выходные",
           "certificate": "111273626",
-          "gross_rub": 31537117,
-          "viewers": 73298
+          "gross_rub": 31534717,
+          "viewers": 73294
         },
         {
           "rank": 5,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.03",
             "periodEnd": "2026.12.06"
           },
-          "checked_at": "2026-12-12T13:23:21+03:00",
-          "sha256": "3d06cd5c354cd39cc32a0bd21424f9a9a9ee4f0a5ee2a58bef374711205de7ca",
-          "bytes": 404615
+          "checked_at": "2026-12-12T19:23:20+03:00",
+          "sha256": "c52da5e0506d530b41154a9cc62ba499b8795b18ed08c06cc5e9b7b86c047fa2",
+          "bytes": 404623
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2841/",
           "form": null,
-          "checked_at": "2026-12-12T13:23:21+03:00",
+          "checked_at": "2026-12-12T19:23:20+03:00",
           "sha256": "c1892be7df9fbf54c38e43f43c6bfe60bd014aa85005ff17de87a2d8c935deb4",
           "bytes": 318349
         }
@@ -80,8 +80,8 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 344042896,
-          "viewers": 574371
+          "gross_rub": 344040896,
+          "viewers": 574367
         },
         {
           "rank": 2,
@@ -101,8 +101,8 @@
           "rank": 4,
           "title": "Сказочные выходные",
           "certificate": "111273626",
-          "gross_rub": 35132581,
-          "viewers": 83711
+          "gross_rub": 35130631,
+          "viewers": 83710
         },
         {
           "rank": 5,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.03",
             "periodEnd": "2026.12.09"
           },
-          "checked_at": "2026-12-12T13:23:21+03:00",
-          "sha256": "9655980265e08f006ea6d5e8d47f0016406c5d1007fff902daa7de4f93cbc92d",
-          "bytes": 402875
+          "checked_at": "2026-12-12T19:23:20+03:00",
+          "sha256": "e2c915880e967008c1bf5c941dae20930ed34cdb4ec76c6b542096bf1a4d2a4f",
+          "bytes": 402883
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2842/",
           "form": null,
-          "checked_at": "2026-12-12T13:23:21+03:00",
+          "checked_at": "2026-12-12T19:23:20+03:00",
           "sha256": "94af8ccd373630a63133a3d676e910eb9c5c3c2f967917057475f66470c1eeb0",
           "bytes": 572139
         }
@@ -978,10 +978,10 @@
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/pletyonyy-muzh>"
           },
           "kritikanstvo": {
-            "value": 71,
+            "value": 72,
             "scale": 100,
             "url": "http://www.kritikanstvo.ru/movies/pletyonyijmuzh",
-            "count": 21,
+            "count": 22,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-12",
@@ -1061,10 +1061,10 @@
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/psihopatka>"
           },
           "kritikanstvo": {
-            "value": 68,
+            "value": 70,
             "scale": 100,
             "url": "https://kritikanstvo.ru/movies/victorianpsycho/",
-            "count": 12,
+            "count": 13,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-12",
