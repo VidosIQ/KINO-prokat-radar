@@ -14,15 +14,15 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 273625871,
-          "viewers": 433932
+          "gross_rub": 273630571,
+          "viewers": 433944
         },
         {
           "rank": 2,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 76839210,
-          "viewers": 156138
+          "gross_rub": 76842010,
+          "viewers": 156145
         },
         {
           "rank": 3,
@@ -35,8 +35,8 @@
           "rank": 4,
           "title": "Сказочные выходные",
           "certificate": "111273626",
-          "gross_rub": 31534717,
-          "viewers": 73294
+          "gross_rub": 31535967,
+          "viewers": 73299
         },
         {
           "rank": 5,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.03",
             "periodEnd": "2026.12.06"
           },
-          "checked_at": "2026-12-13T07:23:19+03:00",
-          "sha256": "5b86a5d8ac04e92b3b9b62830947acc81fe79acfc8dee8df35159b2cff7c6928",
-          "bytes": 404630
+          "checked_at": "2026-12-13T13:23:20+03:00",
+          "sha256": "1047146955fd42b5e43d772546a4e253464bcc5207d00868dfb345bd7eb55459",
+          "bytes": 404634
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2841/",
           "form": null,
-          "checked_at": "2026-12-13T07:23:19+03:00",
+          "checked_at": "2026-12-13T13:23:20+03:00",
           "sha256": "c1892be7df9fbf54c38e43f43c6bfe60bd014aa85005ff17de87a2d8c935deb4",
           "bytes": 318349
         }
@@ -80,15 +80,15 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 344040896,
-          "viewers": 574367
+          "gross_rub": 344052646,
+          "viewers": 574406
         },
         {
           "rank": 2,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 97677540,
-          "viewers": 208618
+          "gross_rub": 97683760,
+          "viewers": 208641
         },
         {
           "rank": 3,
@@ -101,8 +101,8 @@
           "rank": 4,
           "title": "Сказочные выходные",
           "certificate": "111273626",
-          "gross_rub": 35130631,
-          "viewers": 83710
+          "gross_rub": 35131881,
+          "viewers": 83715
         },
         {
           "rank": 5,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.03",
             "periodEnd": "2026.12.09"
           },
-          "checked_at": "2026-12-13T07:23:19+03:00",
-          "sha256": "17710a86f037e3f5b6e7e99385a8d641df47ed4ebaefb6935fb315de8bd4a6b3",
-          "bytes": 402892
+          "checked_at": "2026-12-13T13:23:20+03:00",
+          "sha256": "f0db322dd997976c2ae4a1faa928dec23f267c9d4ae6a8b58ef647333a2a66e5",
+          "bytes": 402896
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2842/",
           "form": null,
-          "checked_at": "2026-12-13T07:23:19+03:00",
+          "checked_at": "2026-12-13T13:23:20+03:00",
           "sha256": "94af8ccd373630a63133a3d676e910eb9c5c3c2f967917057475f66470c1eeb0",
           "bytes": 572139
         }
