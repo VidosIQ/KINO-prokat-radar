@@ -28,8 +28,8 @@
           "rank": 3,
           "title": "Мазерати",
           "certificate": "121273826",
-          "gross_rub": 46425358,
-          "viewers": 74708
+          "gross_rub": 46424518,
+          "viewers": 74706
         },
         {
           "rank": 4,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.03",
             "periodEnd": "2026.12.06"
           },
-          "checked_at": "2026-12-13T13:23:20+03:00",
-          "sha256": "1047146955fd42b5e43d772546a4e253464bcc5207d00868dfb345bd7eb55459",
-          "bytes": 404634
+          "checked_at": "2026-12-13T19:23:21+03:00",
+          "sha256": "5f679eaa4099322b04b74e143450881174f9481a19b65a6ed8dcfee51b8c3961",
+          "bytes": 404639
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2841/",
           "form": null,
-          "checked_at": "2026-12-13T13:23:20+03:00",
+          "checked_at": "2026-12-13T19:23:21+03:00",
           "sha256": "c1892be7df9fbf54c38e43f43c6bfe60bd014aa85005ff17de87a2d8c935deb4",
           "bytes": 318349
         }
@@ -94,8 +94,8 @@
           "rank": 3,
           "title": "Мазерати",
           "certificate": "121273826",
-          "gross_rub": 59904138,
-          "viewers": 105090
+          "gross_rub": 59903298,
+          "viewers": 105088
         },
         {
           "rank": 4,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.03",
             "periodEnd": "2026.12.09"
           },
-          "checked_at": "2026-12-13T13:23:20+03:00",
-          "sha256": "f0db322dd997976c2ae4a1faa928dec23f267c9d4ae6a8b58ef647333a2a66e5",
-          "bytes": 402896
+          "checked_at": "2026-12-13T19:23:21+03:00",
+          "sha256": "0f5e629a0367cf13d80179c722a39250782f187bc324bed23ec6e3f6706dd491",
+          "bytes": 402913
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2842/",
           "form": null,
-          "checked_at": "2026-12-13T13:23:20+03:00",
+          "checked_at": "2026-12-13T19:23:21+03:00",
           "sha256": "94af8ccd373630a63133a3d676e910eb9c5c3c2f967917057475f66470c1eeb0",
           "bytes": 572139
         }
@@ -802,7 +802,7 @@
             "value": 8.2,
             "scale": 10,
             "url": "https://www.film.ru/movies/bitva-motorov",
-            "count": 380,
+            "count": 381,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-13",
