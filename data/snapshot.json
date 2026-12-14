@@ -54,14 +54,14 @@
             "periodStart": "2026.12.03",
             "periodEnd": "2026.12.06"
           },
-          "checked_at": "2026-12-14T07:23:28+03:00",
-          "sha256": "6dcd664d634c7c36bd607d83f8776ab15370850a2527e4285b75f8653df4bb3c",
-          "bytes": 404641
+          "checked_at": "2026-12-14T13:23:20+03:00",
+          "sha256": "d1b550614888404faaf7a28327e8246673ac7ec80e9eeb23d8f8bec8e0eb1894",
+          "bytes": 404642
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2841/",
           "form": null,
-          "checked_at": "2026-12-14T07:23:28+03:00",
+          "checked_at": "2026-12-14T13:23:20+03:00",
           "sha256": "c1892be7df9fbf54c38e43f43c6bfe60bd014aa85005ff17de87a2d8c935deb4",
           "bytes": 318349
         }
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.03",
             "periodEnd": "2026.12.09"
           },
-          "checked_at": "2026-12-14T07:23:28+03:00",
-          "sha256": "43c82f5720c0fa956a6feda857ba31a2fc9c5bc38a2302a9ef0061be294624b1",
+          "checked_at": "2026-12-14T13:23:20+03:00",
+          "sha256": "f1852f38901cf3ad29e861b1d051cd55b389a86c9b1f643aa6efc02fd2401a7e",
           "bytes": 402922
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2842/",
           "form": null,
-          "checked_at": "2026-12-14T07:23:28+03:00",
+          "checked_at": "2026-12-14T13:23:20+03:00",
           "sha256": "94af8ccd373630a63133a3d676e910eb9c5c3c2f967917057475f66470c1eeb0",
           "bytes": 572139
         }
@@ -735,10 +735,10 @@
             "count": 9,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-13",
+            "checked_date": "2026-12-14",
             "evidence_file": "critics-empire.html",
             "last_attempt": "2026-12-14",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -818,10 +818,10 @@
             "count": 24,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-13",
+            "checked_date": "2026-12-14",
             "evidence_file": "critics-motors.html",
             "last_attempt": "2026-12-14",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -901,10 +901,10 @@
             "count": 0,
             "count_label": null,
             "status": "no_reviews",
-            "checked_date": "2026-12-13",
+            "checked_date": "2026-12-14",
             "evidence_file": "critics-penguin.html",
             "last_attempt": "2026-12-14",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -965,10 +965,10 @@
             "refresh_status": "saved_snapshot"
           },
           "filmru_users": {
-            "value": 7.2,
+            "value": 7.3,
             "scale": 10,
             "url": "https://www.film.ru/movies/pletyonyy-muzh",
-            "count": 57,
+            "count": 58,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-14",
@@ -984,10 +984,10 @@
             "count": 22,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-13",
+            "checked_date": "2026-12-14",
             "evidence_file": "critics-wicker.html",
             "last_attempt": "2026-12-14",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -1067,10 +1067,10 @@
             "count": 13,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-13",
+            "checked_date": "2026-12-14",
             "evidence_file": "critics-psycho.html",
             "last_attempt": "2026-12-14",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
