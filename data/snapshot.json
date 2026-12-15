@@ -14,36 +14,36 @@
           "rank": 1,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 218784184,
-          "viewers": 429161
+          "gross_rub": 219297829,
+          "viewers": 430217
         },
         {
           "rank": 2,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 148800590,
-          "viewers": 235836
+          "gross_rub": 149173435,
+          "viewers": 236386
         },
         {
           "rank": 3,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 42659967,
-          "viewers": 87713
+          "gross_rub": 42709037,
+          "viewers": 87846
         },
         {
           "rank": 4,
           "title": "Сумерки. Сага. Рассвет: Часть 1",
           "certificate": "121222826",
-          "gross_rub": 26278395,
-          "viewers": 45340
+          "gross_rub": 26290395,
+          "viewers": 45360
         },
         {
           "rank": 5,
           "title": "Мазерати",
           "certificate": "121273826",
-          "gross_rub": 18865453,
-          "viewers": 31861
+          "gross_rub": 18913853,
+          "viewers": 31920
         }
       ],
       "coverage_count": 100,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.13"
           },
-          "checked_at": "2026-12-15T07:23:27+03:00",
-          "sha256": "6e977c25ed8825987805568f69d5213be36a248a15212c7df36faaccfe740388",
-          "bytes": 403508
+          "checked_at": "2026-12-15T13:23:21+03:00",
+          "sha256": "0f31f0280555727c0af59b620dbd6af50c65dee1d354bbd57944823311c333f2",
+          "bytes": 403509
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2843/",
           "form": null,
-          "checked_at": "2026-12-15T07:23:27+03:00",
+          "checked_at": "2026-12-15T13:23:21+03:00",
           "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
           "bytes": 317220
         }
@@ -80,29 +80,29 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 344048446,
-          "viewers": 574402
+          "gross_rub": 344113646,
+          "viewers": 574540
         },
         {
           "rank": 2,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 97684360,
-          "viewers": 208643
+          "gross_rub": 97771860,
+          "viewers": 208829
         },
         {
           "rank": 3,
           "title": "Мазерати",
           "certificate": "121273826",
-          "gross_rub": 59903298,
-          "viewers": 105088
+          "gross_rub": 59914048,
+          "viewers": 105111
         },
         {
           "rank": 4,
           "title": "Сказочные выходные",
           "certificate": "111273626",
-          "gross_rub": 35131881,
-          "viewers": 83715
+          "gross_rub": 35132281,
+          "viewers": 83717
         },
         {
           "rank": 5,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.03",
             "periodEnd": "2026.12.09"
           },
-          "checked_at": "2026-12-15T07:23:27+03:00",
-          "sha256": "bdbe70e1ff0b011a92925913c13f117a1ebf02ca79f94f8baf66867fd1220476",
-          "bytes": 402926
+          "checked_at": "2026-12-15T13:23:21+03:00",
+          "sha256": "161306a6626a6a6465d68d91ab75675e7b0cde939d694d191370d863b32ef38c",
+          "bytes": 402930
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2842/",
           "form": null,
-          "checked_at": "2026-12-15T07:23:27+03:00",
+          "checked_at": "2026-12-15T13:23:21+03:00",
           "sha256": "94af8ccd373630a63133a3d676e910eb9c5c3c2f967917057475f66470c1eeb0",
           "bytes": 572139
         }
@@ -719,7 +719,7 @@
             "value": 7.1,
             "scale": 10,
             "url": "https://www.film.ru/movies/rozhdenie-imperii",
-            "count": 91,
+            "count": 92,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-15",
@@ -968,7 +968,7 @@
             "value": 7.3,
             "scale": 10,
             "url": "https://www.film.ru/movies/pletyonyy-muzh",
-            "count": 58,
+            "count": 59,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-15",
