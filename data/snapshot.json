@@ -14,22 +14,22 @@
           "rank": 1,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 219297829,
-          "viewers": 430217
+          "gross_rub": 219287679,
+          "viewers": 430208
         },
         {
           "rank": 2,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 149173435,
-          "viewers": 236386
+          "gross_rub": 149161165,
+          "viewers": 236376
         },
         {
           "rank": 3,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 42709037,
-          "viewers": 87846
+          "gross_rub": 42702627,
+          "viewers": 87835
         },
         {
           "rank": 4,
@@ -42,8 +42,8 @@
           "rank": 5,
           "title": "Мазерати",
           "certificate": "121273826",
-          "gross_rub": 18913853,
-          "viewers": 31920
+          "gross_rub": 18907083,
+          "viewers": 31916
         }
       ],
       "coverage_count": 100,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.13"
           },
-          "checked_at": "2026-12-15T13:23:21+03:00",
-          "sha256": "0f31f0280555727c0af59b620dbd6af50c65dee1d354bbd57944823311c333f2",
-          "bytes": 403509
+          "checked_at": "2026-12-15T19:23:22+03:00",
+          "sha256": "503d1e3a240455e50ef04948473c6f169a3323fcaa5324289afbf04785eabf59",
+          "bytes": 403520
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2843/",
           "form": null,
-          "checked_at": "2026-12-15T13:23:21+03:00",
+          "checked_at": "2026-12-15T19:23:22+03:00",
           "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
           "bytes": 317220
         }
@@ -80,8 +80,8 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 344113646,
-          "viewers": 574540
+          "gross_rub": 344110986,
+          "viewers": 574537
         },
         {
           "rank": 2,
@@ -108,8 +108,8 @@
           "rank": 5,
           "title": "Рождение империи",
           "certificate": "111243426",
-          "gross_rub": 31317384,
-          "viewers": 66524
+          "gross_rub": 31316024,
+          "viewers": 66522
         }
       ],
       "coverage_count": 100,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.03",
             "periodEnd": "2026.12.09"
           },
-          "checked_at": "2026-12-15T13:23:21+03:00",
-          "sha256": "161306a6626a6a6465d68d91ab75675e7b0cde939d694d191370d863b32ef38c",
-          "bytes": 402930
+          "checked_at": "2026-12-15T19:23:22+03:00",
+          "sha256": "b4ce19e7f1a7c48fe2baa9f1a86e587581895a37e1500804b61a142b060983cd",
+          "bytes": 402931
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2842/",
           "form": null,
-          "checked_at": "2026-12-15T13:23:21+03:00",
+          "checked_at": "2026-12-15T19:23:22+03:00",
           "sha256": "94af8ccd373630a63133a3d676e910eb9c5c3c2f967917057475f66470c1eeb0",
           "bytes": 572139
         }
@@ -802,7 +802,7 @@
             "value": 8.2,
             "scale": 10,
             "url": "https://www.film.ru/movies/bitva-motorov",
-            "count": 382,
+            "count": 383,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-15",
@@ -968,7 +968,7 @@
             "value": 7.3,
             "scale": 10,
             "url": "https://www.film.ru/movies/pletyonyy-muzh",
-            "count": 59,
+            "count": 60,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-15",
@@ -978,10 +978,10 @@
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/pletyonyy-muzh>"
           },
           "kritikanstvo": {
-            "value": 72,
+            "value": 71,
             "scale": 100,
             "url": "http://www.kritikanstvo.ru/movies/pletyonyijmuzh",
-            "count": 23,
+            "count": 24,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-15",
