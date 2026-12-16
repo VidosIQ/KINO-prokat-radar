@@ -14,7 +14,7 @@
           "rank": 1,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 219287679,
+          "gross_rub": 219286199,
           "viewers": 430208
         },
         {
@@ -35,8 +35,8 @@
           "rank": 4,
           "title": "Сумерки. Сага. Рассвет: Часть 1",
           "certificate": "121222826",
-          "gross_rub": 26290395,
-          "viewers": 45360
+          "gross_rub": 26286695,
+          "viewers": 45354
         },
         {
           "rank": 5,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.13"
           },
-          "checked_at": "2026-12-16T07:23:19+03:00",
-          "sha256": "e2e250daa68474d709118545b1e40931ca95ebbf10cc0190e2773fc0752ab556",
-          "bytes": 404349
+          "checked_at": "2026-12-16T13:23:20+03:00",
+          "sha256": "97cab91ecc0781970617e9c60f9845a7cc3f2f6b4394291e5f610d761b815817",
+          "bytes": 404523
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2843/",
           "form": null,
-          "checked_at": "2026-12-16T07:23:19+03:00",
+          "checked_at": "2026-12-16T13:23:20+03:00",
           "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
           "bytes": 317220
         }
@@ -80,8 +80,8 @@
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 344110386,
-          "viewers": 574535
+          "gross_rub": 344109386,
+          "viewers": 574533
         },
         {
           "rank": 2,
@@ -101,8 +101,8 @@
           "rank": 4,
           "title": "Сказочные выходные",
           "certificate": "111273626",
-          "gross_rub": 35132281,
-          "viewers": 83717
+          "gross_rub": 35132531,
+          "viewers": 83718
         },
         {
           "rank": 5,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.03",
             "periodEnd": "2026.12.09"
           },
-          "checked_at": "2026-12-16T07:23:19+03:00",
-          "sha256": "430e326c80822d2747eec8729d22a0f1a4cd5bf8c35b3ef53ce1568f7b1027c8",
-          "bytes": 410112
+          "checked_at": "2026-12-16T13:23:20+03:00",
+          "sha256": "f7ef716b53018d014419c45ca699569f42718584f5578a213c41aad08853d240",
+          "bytes": 410115
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2842/",
           "form": null,
-          "checked_at": "2026-12-16T07:23:19+03:00",
+          "checked_at": "2026-12-16T13:23:20+03:00",
           "sha256": "94af8ccd373630a63133a3d676e910eb9c5c3c2f967917057475f66470c1eeb0",
           "bytes": 572139
         }
@@ -283,8 +283,7 @@
     "checked_date": "2026-12-16",
     "territory": "Russia",
     "latest_available_period": "2026-12-10 — 2026-12-13",
-    "last_attempt": "2026-12-16",
-    "refresh_error": "<urlopen error timed out>"
+    "last_attempt": "2026-12-16"
   },
   "pdf_reports": [
     {
@@ -1782,42 +1781,42 @@
     "end": "2026-12-13",
     "source_url": "https://www.fond-kino.ru/documents/download/2843/",
     "report_url": "https://www.fond-kino.ru/documents/download/2843/",
-    "checked_date": "2026-12-15",
+    "checked_date": "2026-12-16",
     "records": [
       {
         "rank": 1,
         "title": "Ёлки 13",
         "certificate": "111268926",
-        "gross_rub": 219287679,
+        "gross_rub": 219286199,
         "viewers": 430208
       },
       {
         "rank": 2,
         "title": "Голодные игры: Рассвет Жатвы",
         "certificate": "121269926",
-        "gross_rub": 149161165,
-        "viewers": 236376
+        "gross_rub": 149159225,
+        "viewers": 236375
       },
       {
         "rank": 3,
         "title": "Очень сказочные дела (Прокатная версия)",
         "certificate": "111276226",
-        "gross_rub": 42702627,
-        "viewers": 87835
+        "gross_rub": 42700047,
+        "viewers": 87832
       },
       {
         "rank": 4,
         "title": "Сумерки. Сага. Рассвет: Часть 1",
         "certificate": "121222826",
-        "gross_rub": 26290395,
-        "viewers": 45360
+        "gross_rub": 26286695,
+        "viewers": 45354
       },
       {
         "rank": 5,
         "title": "Мазерати",
         "certificate": "121273826",
-        "gross_rub": 18907083,
-        "viewers": 31916
+        "gross_rub": 18905163,
+        "viewers": 31915
       }
     ],
     "coverage_count": 100,
@@ -1828,14 +1827,14 @@
           "periodStart": "2026.12.10",
           "periodEnd": "2026.12.13"
         },
-        "checked_at": "2026-12-15T19:23:22+03:00",
-        "sha256": "503d1e3a240455e50ef04948473c6f169a3323fcaa5324289afbf04785eabf59",
-        "bytes": 403520
+        "checked_at": "2026-12-16T13:23:20+03:00",
+        "sha256": "97cab91ecc0781970617e9c60f9845a7cc3f2f6b4394291e5f610d761b815817",
+        "bytes": 404523
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2843/",
         "form": null,
-        "checked_at": "2026-12-15T19:23:22+03:00",
+        "checked_at": "2026-12-16T13:23:20+03:00",
         "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
         "bytes": 317220
       }
