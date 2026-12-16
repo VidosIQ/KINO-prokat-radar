@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-12-15",
+  "checked_date": "2026-12-16",
   "periods": {
     "weekend": {
       "kind": "weekend",
@@ -8,7 +8,7 @@
       "end": "2026-12-13",
       "source_url": "https://www.fond-kino.ru/documents/download/2843/",
       "report_url": "https://www.fond-kino.ru/documents/download/2843/",
-      "checked_date": "2026-12-15",
+      "checked_date": "2026-12-16",
       "records": [
         {
           "rank": 1,
@@ -21,15 +21,15 @@
           "rank": 2,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 149161165,
-          "viewers": 236376
+          "gross_rub": 149159225,
+          "viewers": 236375
         },
         {
           "rank": 3,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 42702627,
-          "viewers": 87835
+          "gross_rub": 42700047,
+          "viewers": 87832
         },
         {
           "rank": 4,
@@ -42,8 +42,8 @@
           "rank": 5,
           "title": "Мазерати",
           "certificate": "121273826",
-          "gross_rub": 18907083,
-          "viewers": 31916
+          "gross_rub": 18905163,
+          "viewers": 31915
         }
       ],
       "coverage_count": 100,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.13"
           },
-          "checked_at": "2026-12-15T19:23:22+03:00",
-          "sha256": "503d1e3a240455e50ef04948473c6f169a3323fcaa5324289afbf04785eabf59",
-          "bytes": 403520
+          "checked_at": "2026-12-16T07:23:19+03:00",
+          "sha256": "e2e250daa68474d709118545b1e40931ca95ebbf10cc0190e2773fc0752ab556",
+          "bytes": 404349
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2843/",
           "form": null,
-          "checked_at": "2026-12-15T19:23:22+03:00",
+          "checked_at": "2026-12-16T07:23:19+03:00",
           "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
           "bytes": 317220
         }
@@ -74,14 +74,14 @@
       "end": "2026-12-09",
       "source_url": "https://www.fond-kino.ru/documents/download/2842/",
       "report_url": "https://www.fond-kino.ru/documents/download/2842/",
-      "checked_date": "2026-12-15",
+      "checked_date": "2026-12-16",
       "records": [
         {
           "rank": 1,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 344110986,
-          "viewers": 574537
+          "gross_rub": 344110386,
+          "viewers": 574535
         },
         {
           "rank": 2,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.03",
             "periodEnd": "2026.12.09"
           },
-          "checked_at": "2026-12-15T19:23:22+03:00",
-          "sha256": "b4ce19e7f1a7c48fe2baa9f1a86e587581895a37e1500804b61a142b060983cd",
-          "bytes": 402931
+          "checked_at": "2026-12-16T07:23:19+03:00",
+          "sha256": "430e326c80822d2747eec8729d22a0f1a4cd5bf8c35b3ef53ce1568f7b1027c8",
+          "bytes": 410112
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2842/",
           "form": null,
-          "checked_at": "2026-12-15T19:23:22+03:00",
+          "checked_at": "2026-12-16T07:23:19+03:00",
           "sha256": "94af8ccd373630a63133a3d676e910eb9c5c3c2f967917057475f66470c1eeb0",
           "bytes": 572139
         }
@@ -283,7 +283,8 @@
     "checked_date": "2026-12-16",
     "territory": "Russia",
     "latest_available_period": "2026-12-10 — 2026-12-13",
-    "last_attempt": "2026-12-16"
+    "last_attempt": "2026-12-16",
+    "refresh_error": "<urlopen error timed out>"
   },
   "pdf_reports": [
     {
@@ -734,10 +735,10 @@
             "count": 9,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-15",
+            "checked_date": "2026-12-16",
             "evidence_file": "critics-empire.html",
             "last_attempt": "2026-12-16",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -817,10 +818,10 @@
             "count": 24,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-15",
+            "checked_date": "2026-12-16",
             "evidence_file": "critics-motors.html",
             "last_attempt": "2026-12-16",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -900,10 +901,10 @@
             "count": 0,
             "count_label": null,
             "status": "no_reviews",
-            "checked_date": "2026-12-15",
+            "checked_date": "2026-12-16",
             "evidence_file": "critics-penguin.html",
             "last_attempt": "2026-12-16",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -983,10 +984,10 @@
             "count": 24,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-15",
+            "checked_date": "2026-12-16",
             "evidence_file": "critics-wicker.html",
             "last_attempt": "2026-12-16",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -1066,10 +1067,10 @@
             "count": 13,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-15",
+            "checked_date": "2026-12-16",
             "evidence_file": "critics-psycho.html",
             "last_attempt": "2026-12-16",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
