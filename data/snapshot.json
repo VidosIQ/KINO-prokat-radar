@@ -280,10 +280,10 @@
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       }
     ],
-    "checked_date": "2026-12-16",
+    "checked_date": "2026-12-17",
     "territory": "Russia",
     "latest_available_period": "2026-12-10 — 2026-12-13",
-    "last_attempt": "2026-12-16"
+    "last_attempt": "2026-12-17"
   },
   "pdf_reports": [
     {
@@ -699,7 +699,7 @@
             "status": "confirmed",
             "checked_date": "2026-11-24",
             "evidence_file": "kp-empire-browser.txt",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "saved_snapshot"
           },
           "imdb": {
@@ -711,19 +711,19 @@
             "status": "confirmed",
             "checked_date": "2026-11-24",
             "evidence_file": "imdb-empire-browser.txt",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "saved_snapshot"
           },
           "filmru_users": {
             "value": 7.1,
             "scale": 10,
             "url": "https://www.film.ru/movies/rozhdenie-imperii",
-            "count": 93,
+            "count": 94,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-16",
+            "checked_date": "2026-12-17",
             "evidence_file": "filmru-empire.html",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/rozhdenie-imperii>"
           },
@@ -736,8 +736,8 @@
             "status": "confirmed",
             "checked_date": "2026-12-16",
             "evidence_file": "critics-empire.html",
-            "last_attempt": "2026-12-16",
-            "refresh_status": "ok",
+            "last_attempt": "2026-12-17",
+            "refresh_status": "unavailable",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -747,9 +747,9 @@
             "count": null,
             "count_label": null,
             "status": "not_available",
-            "checked_date": "2026-12-16",
+            "checked_date": "2026-12-17",
             "evidence_file": "filmru-empire.html",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/rozhdenie-imperii>"
           },
@@ -762,7 +762,7 @@
             "status": "not_confirmed",
             "checked_date": "2026-11-24",
             "evidence_file": null,
-            "last_attempt": "2026-12-16"
+            "last_attempt": "2026-12-17"
           }
         }
       },
@@ -782,7 +782,7 @@
             "status": "confirmed",
             "checked_date": "2026-11-24",
             "evidence_file": "kp-motors-browser.txt",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "saved_snapshot"
           },
           "imdb": {
@@ -794,7 +794,7 @@
             "status": "confirmed",
             "checked_date": "2026-11-24",
             "evidence_file": "imdb-motors-browser.txt",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "saved_snapshot"
           },
           "filmru_users": {
@@ -804,9 +804,9 @@
             "count": 383,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-16",
+            "checked_date": "2026-12-17",
             "evidence_file": "filmru-motors.html",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/bitva-motorov>"
           },
@@ -819,8 +819,8 @@
             "status": "confirmed",
             "checked_date": "2026-12-16",
             "evidence_file": "critics-motors.html",
-            "last_attempt": "2026-12-16",
-            "refresh_status": "ok",
+            "last_attempt": "2026-12-17",
+            "refresh_status": "unavailable",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -830,9 +830,9 @@
             "count": null,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-16",
+            "checked_date": "2026-12-17",
             "evidence_file": "filmru-motors.html",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/bitva-motorov>"
           },
@@ -845,7 +845,7 @@
             "status": "not_confirmed",
             "checked_date": "2026-11-24",
             "evidence_file": null,
-            "last_attempt": "2026-12-16"
+            "last_attempt": "2026-12-17"
           }
         }
       },
@@ -865,7 +865,7 @@
             "status": "confirmed",
             "checked_date": "2026-11-24",
             "evidence_file": "kp-penguin-browser.txt",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "saved_snapshot"
           },
           "imdb": {
@@ -877,7 +877,7 @@
             "status": "not_available",
             "checked_date": "2026-11-24",
             "evidence_file": "imdb-penguin-browser.txt",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "saved_snapshot"
           },
           "filmru_users": {
@@ -887,9 +887,9 @@
             "count": 9,
             "count_label": null,
             "status": "insufficient_votes",
-            "checked_date": "2026-12-16",
+            "checked_date": "2026-12-17",
             "evidence_file": "filmru-penguin.html",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/priklyucheniya-pingvinenka>"
           },
@@ -902,8 +902,8 @@
             "status": "no_reviews",
             "checked_date": "2026-12-16",
             "evidence_file": "critics-penguin.html",
-            "last_attempt": "2026-12-16",
-            "refresh_status": "ok",
+            "last_attempt": "2026-12-17",
+            "refresh_status": "unavailable",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -913,9 +913,9 @@
             "count": null,
             "count_label": null,
             "status": "not_available",
-            "checked_date": "2026-12-16",
+            "checked_date": "2026-12-17",
             "evidence_file": "filmru-penguin.html",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/priklyucheniya-pingvinenka>"
           },
@@ -928,7 +928,7 @@
             "status": "not_confirmed",
             "checked_date": "2026-11-24",
             "evidence_file": null,
-            "last_attempt": "2026-12-16"
+            "last_attempt": "2026-12-17"
           }
         }
       },
@@ -948,7 +948,7 @@
             "status": "confirmed",
             "checked_date": "2026-11-24",
             "evidence_file": "kp-wicker-browser.txt",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "saved_snapshot"
           },
           "imdb": {
@@ -960,7 +960,7 @@
             "status": "confirmed",
             "checked_date": "2026-11-24",
             "evidence_file": "imdb-wicker-browser.txt",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "saved_snapshot"
           },
           "filmru_users": {
@@ -970,9 +970,9 @@
             "count": 62,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-16",
+            "checked_date": "2026-12-17",
             "evidence_file": "filmru-wicker.html",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/pletyonyy-muzh>"
           },
@@ -985,8 +985,8 @@
             "status": "confirmed",
             "checked_date": "2026-12-16",
             "evidence_file": "critics-wicker.html",
-            "last_attempt": "2026-12-16",
-            "refresh_status": "ok",
+            "last_attempt": "2026-12-17",
+            "refresh_status": "unavailable",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -996,9 +996,9 @@
             "count": null,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-16",
+            "checked_date": "2026-12-17",
             "evidence_file": "filmru-wicker.html",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/pletyonyy-muzh>"
           },
@@ -1011,7 +1011,7 @@
             "status": "not_confirmed",
             "checked_date": "2026-11-24",
             "evidence_file": null,
-            "last_attempt": "2026-12-16"
+            "last_attempt": "2026-12-17"
           }
         }
       },
@@ -1031,7 +1031,7 @@
             "status": "confirmed",
             "checked_date": "2026-11-24",
             "evidence_file": "kp-psycho-browser.txt",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "saved_snapshot"
           },
           "imdb": {
@@ -1043,19 +1043,19 @@
             "status": "confirmed",
             "checked_date": "2026-11-24",
             "evidence_file": "imdb-psycho-browser.txt",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "saved_snapshot"
           },
           "filmru_users": {
             "value": 6.7,
             "scale": 10,
             "url": "https://www.film.ru/movies/psihopatka",
-            "count": 18,
+            "count": 19,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-16",
+            "checked_date": "2026-12-17",
             "evidence_file": "filmru-psycho.html",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/psihopatka>"
           },
@@ -1068,8 +1068,8 @@
             "status": "confirmed",
             "checked_date": "2026-12-16",
             "evidence_file": "critics-psycho.html",
-            "last_attempt": "2026-12-16",
-            "refresh_status": "ok",
+            "last_attempt": "2026-12-17",
+            "refresh_status": "unavailable",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -1079,9 +1079,9 @@
             "count": null,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-16",
+            "checked_date": "2026-12-17",
             "evidence_file": "filmru-psycho.html",
-            "last_attempt": "2026-12-16",
+            "last_attempt": "2026-12-17",
             "refresh_status": "ok",
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/psihopatka>"
           },
@@ -1094,7 +1094,7 @@
             "status": "not_confirmed",
             "checked_date": "2026-11-24",
             "evidence_file": null,
-            "last_attempt": "2026-12-16"
+            "last_attempt": "2026-12-17"
           }
         }
       },
