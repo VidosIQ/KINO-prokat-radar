@@ -14,22 +14,22 @@
           "rank": 1,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 220061975,
-          "viewers": 431750
+          "gross_rub": 220122172,
+          "viewers": 431887
         },
         {
           "rank": 2,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 149727719,
+          "gross_rub": 149727119,
           "viewers": 237355
         },
         {
           "rank": 3,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 42826209,
-          "viewers": 88088
+          "gross_rub": 42834559,
+          "viewers": 88110
         },
         {
           "rank": 4,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.13"
           },
-          "checked_at": "2026-12-17T13:23:20+03:00",
-          "sha256": "d67da85325b4d1be584db56093bab16e14d0512252719721d92784f258ea09a0",
-          "bytes": 404854
+          "checked_at": "2026-12-17T19:23:22+03:00",
+          "sha256": "d8777ccaf62dd868050b918cff692edab95f8ac0723f9292b785d23ab107cc2a",
+          "bytes": 404878
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2843/",
           "form": null,
-          "checked_at": "2026-12-17T13:23:20+03:00",
+          "checked_at": "2026-12-17T19:23:22+03:00",
           "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
           "bytes": 317220
         }
@@ -69,47 +69,47 @@
     },
     "week": {
       "kind": "week",
-      "issue": 49,
-      "start": "2026-12-03",
-      "end": "2026-12-09",
-      "source_url": "https://www.fond-kino.ru/documents/download/2842/",
-      "report_url": "https://www.fond-kino.ru/documents/download/2842/",
+      "issue": 50,
+      "start": "2026-12-10",
+      "end": "2026-12-16",
+      "source_url": "https://www.fond-kino.ru/documents/download/2849/",
+      "report_url": "https://www.fond-kino.ru/documents/download/2849/",
       "checked_date": "2026-12-17",
       "records": [
         {
           "rank": 1,
-          "title": "Голодные игры: Рассвет Жатвы",
-          "certificate": "121269926",
-          "gross_rub": 344113386,
-          "viewers": 574544
+          "title": "Ёлки 13",
+          "certificate": "111268926",
+          "gross_rub": 290421830,
+          "viewers": 599521
         },
         {
           "rank": 2,
-          "title": "Очень сказочные дела (Прокатная версия)",
-          "certificate": "111276226",
-          "gross_rub": 97772131,
-          "viewers": 208830
+          "title": "Голодные игры: Рассвет Жатвы",
+          "certificate": "121269926",
+          "gross_rub": 191475235,
+          "viewers": 322173
         },
         {
           "rank": 3,
-          "title": "Мазерати",
-          "certificate": "121273826",
-          "gross_rub": 59919058,
-          "viewers": 105124
+          "title": "Очень сказочные дела (Прокатная версия)",
+          "certificate": "111276226",
+          "gross_rub": 53979873,
+          "viewers": 116896
         },
         {
           "rank": 4,
-          "title": "Сказочные выходные",
-          "certificate": "111273626",
-          "gross_rub": 35134481,
-          "viewers": 83723
+          "title": "Сумерки. Сага. Рассвет: Часть 1",
+          "certificate": "121222826",
+          "gross_rub": 35777488,
+          "viewers": 67123
         },
         {
           "rank": 5,
-          "title": "Рождение империи",
-          "certificate": "111243426",
-          "gross_rub": 31316024,
-          "viewers": 66522
+          "title": "Мазерати",
+          "certificate": "121273826",
+          "gross_rub": 24591052,
+          "viewers": 43860
         }
       ],
       "coverage_count": 100,
@@ -117,19 +117,19 @@
         {
           "url": "https://ekinobilet.fond-kino.ru/ekb/top-films/",
           "form": {
-            "periodStart": "2026.12.03",
-            "periodEnd": "2026.12.09"
+            "periodStart": "2026.12.10",
+            "periodEnd": "2026.12.16"
           },
-          "checked_at": "2026-12-17T13:23:20+03:00",
-          "sha256": "2893bcb6c5d0e2a93e92ab763e3ddd3abf1a10b9d26426b348d90affb8572047",
-          "bytes": 410182
+          "checked_at": "2026-12-17T19:23:22+03:00",
+          "sha256": "6e75de48b3ad18b866b72d0db97d14d8872265d2688441d7283fc3f9fa3c2672",
+          "bytes": 405247
         },
         {
-          "url": "https://www.fond-kino.ru/documents/download/2842/",
+          "url": "https://www.fond-kino.ru/documents/download/2849/",
           "form": null,
-          "checked_at": "2026-12-17T13:23:20+03:00",
-          "sha256": "94af8ccd373630a63133a3d676e910eb9c5c3c2f967917057475f66470c1eeb0",
-          "bytes": 572139
+          "checked_at": "2026-12-17T19:23:22+03:00",
+          "sha256": "d0a16bcd6f7034ccac6fce6ce31253a76d26679a5a6635545c56c5e7b7a21f64",
+          "bytes": 569841
         }
       ]
     }
@@ -287,6 +287,160 @@
   },
   "pdf_reports": [
     {
+      "kind": "week",
+      "issue": 50,
+      "start": "2026-12-10",
+      "end": "2026-12-16",
+      "source_url": "https://www.fond-kino.ru/documents/download/2849/",
+      "records": [
+        {
+          "title": "Ёлки 13",
+          "certificates": [
+            "111268926"
+          ],
+          "gross_rub": 289668603,
+          "viewers": 597664,
+          "total_gross_rub": 292635208,
+          "total_viewers": 602285,
+          "source_url": "https://www.fond-kino.ru/documents/download/2849/",
+          "source_rank": 1
+        },
+        {
+          "title": "Голодные игры: Рассвет Жатвы",
+          "certificates": [
+            "121269926"
+          ],
+          "gross_rub": 191035559,
+          "viewers": 321186,
+          "total_gross_rub": 1204040057,
+          "total_viewers": 2014814,
+          "source_url": "https://www.fond-kino.ru/documents/download/2849/",
+          "source_rank": 2
+        },
+        {
+          "title": "Очень сказочные дела (Прокатная версия)",
+          "certificates": [
+            "111276226"
+          ],
+          "gross_rub": 53845741,
+          "viewers": 116561,
+          "total_gross_rub": 151617872,
+          "total_viewers": 325391,
+          "source_url": "https://www.fond-kino.ru/documents/download/2849/",
+          "source_rank": 3
+        },
+        {
+          "title": "Сумерки. Сага. Рассвет: Часть 1",
+          "certificates": [
+            "121222826"
+          ],
+          "gross_rub": 35643386,
+          "viewers": 66786,
+          "total_gross_rub": 39557109,
+          "total_viewers": 71161,
+          "source_url": "https://www.fond-kino.ru/documents/download/2849/",
+          "source_rank": 4
+        },
+        {
+          "title": "Кай и Герда: Путешествие к Снежной Королеве",
+          "certificates": [
+            "124235026"
+          ],
+          "gross_rub": 21502601,
+          "viewers": 54979,
+          "total_gross_rub": 21502601,
+          "total_viewers": 54979,
+          "source_url": "https://www.fond-kino.ru/documents/download/2849/",
+          "source_rank": 5
+        },
+        {
+          "title": "Сказочные выходные",
+          "certificates": [
+            "111273626"
+          ],
+          "gross_rub": 19105008,
+          "viewers": 48319,
+          "total_gross_rub": 54239490,
+          "total_viewers": 132042,
+          "source_url": "https://www.fond-kino.ru/documents/download/2849/",
+          "source_rank": 6
+        },
+        {
+          "title": "Мазерати",
+          "certificates": [
+            "121273826"
+          ],
+          "gross_rub": 24538042,
+          "viewers": 43754,
+          "total_gross_rub": 84457100,
+          "total_viewers": 148878,
+          "source_url": "https://www.fond-kino.ru/documents/download/2849/",
+          "source_rank": 7
+        },
+        {
+          "title": "Рождение империи",
+          "certificates": [
+            "111243426"
+          ],
+          "gross_rub": 16055084,
+          "viewers": 35333,
+          "total_gross_rub": 1076489054,
+          "total_viewers": 2269238,
+          "source_url": "https://www.fond-kino.ru/documents/download/2849/",
+          "source_rank": 8
+        },
+        {
+          "title": "Ведьмин лес",
+          "certificates": [
+            "124277726"
+          ],
+          "gross_rub": 15097269,
+          "viewers": 29914,
+          "total_gross_rub": 38667811,
+          "total_viewers": 77270,
+          "source_url": "https://www.fond-kino.ru/documents/download/2849/",
+          "source_rank": 9
+        },
+        {
+          "title": "Падший",
+          "certificates": [
+            "111280526"
+          ],
+          "gross_rub": 13592138,
+          "viewers": 27345,
+          "total_gross_rub": 13592138,
+          "total_viewers": 27345,
+          "source_url": "https://www.fond-kino.ru/documents/download/2849/",
+          "source_rank": 10
+        },
+        {
+          "title": "Александр I",
+          "certificates": [
+            "113055726"
+          ],
+          "gross_rub": 7599140,
+          "viewers": 20935,
+          "total_gross_rub": 87879116,
+          "total_viewers": 222039,
+          "source_url": "https://www.fond-kino.ru/documents/download/2849/",
+          "source_rank": 11
+        },
+        {
+          "title": "Чернила",
+          "certificates": [
+            "121280126"
+          ],
+          "gross_rub": 12604133,
+          "viewers": 18682,
+          "total_gross_rub": 12818937,
+          "total_viewers": 18866,
+          "source_url": "https://www.fond-kino.ru/documents/download/2849/",
+          "source_rank": 12
+        }
+      ],
+      "detail_minus_published_total_rub": 1
+    },
+    {
       "kind": "weekend",
       "issue": 50,
       "start": "2026-12-10",
@@ -435,160 +589,6 @@
           "total_gross_rub": 166459115,
           "total_viewers": 380827,
           "source_url": "https://www.fond-kino.ru/documents/download/2843/",
-          "source_rank": 12
-        }
-      ],
-      "detail_minus_published_total_rub": 1
-    },
-    {
-      "kind": "week",
-      "issue": 49,
-      "start": "2026-12-03",
-      "end": "2026-12-09",
-      "source_url": "https://www.fond-kino.ru/documents/download/2842/",
-      "records": [
-        {
-          "title": "Голодные игры: Рассвет Жатвы",
-          "certificates": [
-            "121269926"
-          ],
-          "gross_rub": 343828276,
-          "viewers": 573886,
-          "total_gross_rub": 1012663419,
-          "total_viewers": 1692911,
-          "source_url": "https://www.fond-kino.ru/documents/download/2842/",
-          "source_rank": 1
-        },
-        {
-          "title": "Очень сказочные дела (Прокатная версия)",
-          "certificates": [
-            "111276226"
-          ],
-          "gross_rub": 97674210,
-          "viewers": 208609,
-          "total_gross_rub": 97674210,
-          "total_viewers": 208609,
-          "source_url": "https://www.fond-kino.ru/documents/download/2842/",
-          "source_rank": 2
-        },
-        {
-          "title": "Мазерати",
-          "certificates": [
-            "121273826"
-          ],
-          "gross_rub": 59869899,
-          "viewers": 105007,
-          "total_gross_rub": 59869899,
-          "total_viewers": 105007,
-          "source_url": "https://www.fond-kino.ru/documents/download/2842/",
-          "source_rank": 3
-        },
-        {
-          "title": "Сказочные выходные",
-          "certificates": [
-            "111273626"
-          ],
-          "gross_rub": 35054001,
-          "viewers": 83547,
-          "total_gross_rub": 35054001,
-          "total_viewers": 83547,
-          "source_url": "https://www.fond-kino.ru/documents/download/2842/",
-          "source_rank": 4
-        },
-        {
-          "title": "Александр I",
-          "certificates": [
-            "113055726"
-          ],
-          "gross_rub": 28301288,
-          "viewers": 78089,
-          "total_gross_rub": 80258177,
-          "total_viewers": 201047,
-          "source_url": "https://www.fond-kino.ru/documents/download/2842/",
-          "source_rank": 5
-        },
-        {
-          "title": "Рождение империи",
-          "certificates": [
-            "111243426"
-          ],
-          "gross_rub": 31318885,
-          "viewers": 66528,
-          "total_gross_rub": 1060439170,
-          "total_viewers": 2233918,
-          "source_url": "https://www.fond-kino.ru/documents/download/2842/",
-          "source_rank": 6
-        },
-        {
-          "title": "Дедмобиль",
-          "certificates": [
-            "111130626"
-          ],
-          "gross_rub": 24057136,
-          "viewers": 55150,
-          "total_gross_rub": 160162759,
-          "total_viewers": 367060,
-          "source_url": "https://www.fond-kino.ru/documents/download/2842/",
-          "source_rank": 7
-        },
-        {
-          "title": "Ведьмин лес",
-          "certificates": [
-            "124277726"
-          ],
-          "gross_rub": 23515295,
-          "viewers": 47213,
-          "total_gross_rub": 23515295,
-          "total_viewers": 47213,
-          "source_url": "https://www.fond-kino.ru/documents/download/2842/",
-          "source_rank": 8
-        },
-        {
-          "title": "Вершина",
-          "certificates": [
-            "111272726"
-          ],
-          "gross_rub": 16598648,
-          "viewers": 32148,
-          "total_gross_rub": 17744754,
-          "total_viewers": 33287,
-          "source_url": "https://www.fond-kino.ru/documents/download/2842/",
-          "source_rank": 9
-        },
-        {
-          "title": "Дива",
-          "certificates": [
-            "111248926"
-          ],
-          "gross_rub": 15001676,
-          "viewers": 31720,
-          "total_gross_rub": 15215136,
-          "total_viewers": 32067,
-          "source_url": "https://www.fond-kino.ru/documents/download/2842/",
-          "source_rank": 10
-        },
-        {
-          "title": "ДВОРНЯШКА",
-          "certificates": [
-            "124243626"
-          ],
-          "gross_rub": 10702034,
-          "viewers": 27415,
-          "total_gross_rub": 35872698,
-          "total_viewers": 87363,
-          "source_url": "https://www.fond-kino.ru/documents/download/2842/",
-          "source_rank": 11
-        },
-        {
-          "title": "Битва моторов",
-          "certificates": [
-            "111225926"
-          ],
-          "gross_rub": 11233264,
-          "viewers": 22117,
-          "total_gross_rub": 1330943115,
-          "total_viewers": 2543823,
-          "source_url": "https://www.fond-kino.ru/documents/download/2842/",
           "source_rank": 12
         }
       ],
@@ -1787,22 +1787,22 @@
         "rank": 1,
         "title": "Ёлки 13",
         "certificate": "111268926",
-        "gross_rub": 220061975,
-        "viewers": 431750
+        "gross_rub": 220122172,
+        "viewers": 431887
       },
       {
         "rank": 2,
         "title": "Голодные игры: Рассвет Жатвы",
         "certificate": "121269926",
-        "gross_rub": 149727719,
+        "gross_rub": 149727119,
         "viewers": 237355
       },
       {
         "rank": 3,
         "title": "Очень сказочные дела (Прокатная версия)",
         "certificate": "111276226",
-        "gross_rub": 42826209,
-        "viewers": 88088
+        "gross_rub": 42834559,
+        "viewers": 88110
       },
       {
         "rank": 4,
@@ -1827,14 +1827,14 @@
           "periodStart": "2026.12.10",
           "periodEnd": "2026.12.13"
         },
-        "checked_at": "2026-12-17T13:23:20+03:00",
-        "sha256": "d67da85325b4d1be584db56093bab16e14d0512252719721d92784f258ea09a0",
-        "bytes": 404854
+        "checked_at": "2026-12-17T19:23:22+03:00",
+        "sha256": "d8777ccaf62dd868050b918cff692edab95f8ac0723f9292b785d23ab107cc2a",
+        "bytes": 404878
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2843/",
         "form": null,
-        "checked_at": "2026-12-17T13:23:20+03:00",
+        "checked_at": "2026-12-17T19:23:22+03:00",
         "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
         "bytes": 317220
       }
