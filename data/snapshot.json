@@ -14,22 +14,22 @@
           "rank": 1,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 220122972,
-          "viewers": 431891
+          "gross_rub": 220124372,
+          "viewers": 431895
         },
         {
           "rank": 2,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 149727119,
-          "viewers": 237355
+          "gross_rub": 149725919,
+          "viewers": 237353
         },
         {
           "rank": 3,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 42835159,
-          "viewers": 88113
+          "gross_rub": 42833259,
+          "viewers": 88108
         },
         {
           "rank": 4,
@@ -42,8 +42,8 @@
           "rank": 5,
           "title": "Мазерати",
           "certificate": "121273826",
-          "gross_rub": 18987388,
-          "viewers": 32050
+          "gross_rub": 18986888,
+          "viewers": 32049
         }
       ],
       "coverage_count": 100,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.13"
           },
-          "checked_at": "2026-12-18T13:23:29+03:00",
-          "sha256": "cc21cdeb877398586bae5d1888e6a1de0f4e56a4a75824963ba69510b1efbdca",
-          "bytes": 404904
+          "checked_at": "2026-12-18T19:23:25+03:00",
+          "sha256": "191404cc803f1975b28a84b33877943ac0bdcd9ec0827a91a9db733d9054b8a7",
+          "bytes": 404914
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2843/",
           "form": null,
-          "checked_at": "2026-12-18T13:23:29+03:00",
+          "checked_at": "2026-12-18T19:23:25+03:00",
           "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
           "bytes": 317220
         }
@@ -80,36 +80,36 @@
           "rank": 1,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 290510030,
-          "viewers": 599753
+          "gross_rub": 290510580,
+          "viewers": 599756
         },
         {
           "rank": 2,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 191614345,
-          "viewers": 322447
+          "gross_rub": 191610515,
+          "viewers": 322438
         },
         {
           "rank": 3,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 53983323,
-          "viewers": 116910
+          "gross_rub": 53981423,
+          "viewers": 116905
         },
         {
           "rank": 4,
           "title": "Сумерки. Сага. Рассвет: Часть 1",
           "certificate": "121222826",
-          "gross_rub": 35806738,
-          "viewers": 67201
+          "gross_rub": 35806248,
+          "viewers": 67200
         },
         {
           "rank": 5,
           "title": "Мазерати",
           "certificate": "121273826",
-          "gross_rub": 24622852,
-          "viewers": 43900
+          "gross_rub": 24622352,
+          "viewers": 43899
         }
       ],
       "coverage_count": 100,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.16"
           },
-          "checked_at": "2026-12-18T13:23:29+03:00",
-          "sha256": "5866132174eda3496138c3bd3ccecebe30be95b7e3c4857b84e7e9a83daa23f0",
-          "bytes": 405280
+          "checked_at": "2026-12-18T19:23:25+03:00",
+          "sha256": "b1c484da3b396b87807a30b7970cf20fabe325923d952ad998f16a55dda1a0d3",
+          "bytes": 405295
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2849/",
           "form": null,
-          "checked_at": "2026-12-18T13:23:29+03:00",
+          "checked_at": "2026-12-18T19:23:25+03:00",
           "sha256": "d0a16bcd6f7034ccac6fce6ce31253a76d26679a5a6635545c56c5e7b7a21f64",
           "bytes": 569841
         }
@@ -801,7 +801,7 @@
             "value": 8.2,
             "scale": 10,
             "url": "https://www.film.ru/movies/bitva-motorov",
-            "count": 384,
+            "count": 385,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-18",
@@ -1787,22 +1787,22 @@
         "rank": 1,
         "title": "Ёлки 13",
         "certificate": "111268926",
-        "gross_rub": 220122972,
-        "viewers": 431891
+        "gross_rub": 220124372,
+        "viewers": 431895
       },
       {
         "rank": 2,
         "title": "Голодные игры: Рассвет Жатвы",
         "certificate": "121269926",
-        "gross_rub": 149727119,
-        "viewers": 237355
+        "gross_rub": 149725919,
+        "viewers": 237353
       },
       {
         "rank": 3,
         "title": "Очень сказочные дела (Прокатная версия)",
         "certificate": "111276226",
-        "gross_rub": 42835159,
-        "viewers": 88113
+        "gross_rub": 42833259,
+        "viewers": 88108
       },
       {
         "rank": 4,
@@ -1815,8 +1815,8 @@
         "rank": 5,
         "title": "Мазерати",
         "certificate": "121273826",
-        "gross_rub": 18987388,
-        "viewers": 32050
+        "gross_rub": 18986888,
+        "viewers": 32049
       }
     ],
     "coverage_count": 100,
@@ -1827,14 +1827,14 @@
           "periodStart": "2026.12.10",
           "periodEnd": "2026.12.13"
         },
-        "checked_at": "2026-12-18T13:23:29+03:00",
-        "sha256": "cc21cdeb877398586bae5d1888e6a1de0f4e56a4a75824963ba69510b1efbdca",
-        "bytes": 404904
+        "checked_at": "2026-12-18T19:23:25+03:00",
+        "sha256": "191404cc803f1975b28a84b33877943ac0bdcd9ec0827a91a9db733d9054b8a7",
+        "bytes": 404914
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2843/",
         "form": null,
-        "checked_at": "2026-12-18T13:23:29+03:00",
+        "checked_at": "2026-12-18T19:23:25+03:00",
         "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
         "bytes": 317220
       }
