@@ -14,8 +14,8 @@
           "rank": 1,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 220122172,
-          "viewers": 431887
+          "gross_rub": 220122972,
+          "viewers": 431891
         },
         {
           "rank": 2,
@@ -28,8 +28,8 @@
           "rank": 3,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 42834559,
-          "viewers": 88110
+          "gross_rub": 42835159,
+          "viewers": 88113
         },
         {
           "rank": 4,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.13"
           },
-          "checked_at": "2026-12-18T07:23:46+03:00",
-          "sha256": "bab00b1c2c6125692952befc25ca0ecd137d77ea37d4bd1208c8f451a4319e42",
-          "bytes": 404899
+          "checked_at": "2026-12-18T13:23:29+03:00",
+          "sha256": "cc21cdeb877398586bae5d1888e6a1de0f4e56a4a75824963ba69510b1efbdca",
+          "bytes": 404904
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2843/",
           "form": null,
-          "checked_at": "2026-12-18T07:23:46+03:00",
+          "checked_at": "2026-12-18T13:23:29+03:00",
           "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
           "bytes": 317220
         }
@@ -80,36 +80,36 @@
           "rank": 1,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 290451530,
-          "viewers": 599596
+          "gross_rub": 290510030,
+          "viewers": 599753
         },
         {
           "rank": 2,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 191519635,
-          "viewers": 322284
+          "gross_rub": 191614345,
+          "viewers": 322447
         },
         {
           "rank": 3,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 53979873,
-          "viewers": 116896
+          "gross_rub": 53983323,
+          "viewers": 116910
         },
         {
           "rank": 4,
           "title": "Сумерки. Сага. Рассвет: Часть 1",
           "certificate": "121222826",
-          "gross_rub": 35792638,
-          "viewers": 67164
+          "gross_rub": 35806738,
+          "viewers": 67201
         },
         {
           "rank": 5,
           "title": "Мазерати",
           "certificate": "121273826",
-          "gross_rub": 24595452,
-          "viewers": 43871
+          "gross_rub": 24622852,
+          "viewers": 43900
         }
       ],
       "coverage_count": 100,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.16"
           },
-          "checked_at": "2026-12-18T07:23:46+03:00",
-          "sha256": "7cb477a822d70271eab339ea3224e48c5110d350b8eb9ad3b92fc50a3bc8a33b",
-          "bytes": 405274
+          "checked_at": "2026-12-18T13:23:29+03:00",
+          "sha256": "5866132174eda3496138c3bd3ccecebe30be95b7e3c4857b84e7e9a83daa23f0",
+          "bytes": 405280
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2849/",
           "form": null,
-          "checked_at": "2026-12-18T07:23:46+03:00",
+          "checked_at": "2026-12-18T13:23:29+03:00",
           "sha256": "d0a16bcd6f7034ccac6fce6ce31253a76d26679a5a6635545c56c5e7b7a21f64",
           "bytes": 569841
         }
@@ -734,10 +734,10 @@
             "count": 9,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-17",
+            "checked_date": "2026-12-18",
             "evidence_file": "critics-empire.html",
             "last_attempt": "2026-12-18",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -817,10 +817,10 @@
             "count": 24,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-17",
+            "checked_date": "2026-12-18",
             "evidence_file": "critics-motors.html",
             "last_attempt": "2026-12-18",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -900,10 +900,10 @@
             "count": 0,
             "count_label": null,
             "status": "no_reviews",
-            "checked_date": "2026-12-17",
+            "checked_date": "2026-12-18",
             "evidence_file": "critics-penguin.html",
             "last_attempt": "2026-12-18",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -983,10 +983,10 @@
             "count": 24,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-17",
+            "checked_date": "2026-12-18",
             "evidence_file": "critics-wicker.html",
             "last_attempt": "2026-12-18",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -1066,10 +1066,10 @@
             "count": 13,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-17",
+            "checked_date": "2026-12-18",
             "evidence_file": "critics-psycho.html",
             "last_attempt": "2026-12-18",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -1787,8 +1787,8 @@
         "rank": 1,
         "title": "Ёлки 13",
         "certificate": "111268926",
-        "gross_rub": 220122172,
-        "viewers": 431887
+        "gross_rub": 220122972,
+        "viewers": 431891
       },
       {
         "rank": 2,
@@ -1801,8 +1801,8 @@
         "rank": 3,
         "title": "Очень сказочные дела (Прокатная версия)",
         "certificate": "111276226",
-        "gross_rub": 42834559,
-        "viewers": 88110
+        "gross_rub": 42835159,
+        "viewers": 88113
       },
       {
         "rank": 4,
@@ -1827,14 +1827,14 @@
           "periodStart": "2026.12.10",
           "periodEnd": "2026.12.13"
         },
-        "checked_at": "2026-12-18T07:23:46+03:00",
-        "sha256": "bab00b1c2c6125692952befc25ca0ecd137d77ea37d4bd1208c8f451a4319e42",
-        "bytes": 404899
+        "checked_at": "2026-12-18T13:23:29+03:00",
+        "sha256": "cc21cdeb877398586bae5d1888e6a1de0f4e56a4a75824963ba69510b1efbdca",
+        "bytes": 404904
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2843/",
         "form": null,
-        "checked_at": "2026-12-18T07:23:46+03:00",
+        "checked_at": "2026-12-18T13:23:29+03:00",
         "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
         "bytes": 317220
       }
