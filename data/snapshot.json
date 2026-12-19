@@ -54,14 +54,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.13"
           },
-          "checked_at": "2026-12-19T07:23:23+03:00",
-          "sha256": "770e6cbb879b9558e95c8c5ce11d32cf363b6b434b9c0f22e895f8fa80dbb534",
-          "bytes": 404931
+          "checked_at": "2026-12-19T13:23:24+03:00",
+          "sha256": "64026de2f54737964648533e991444d12607fa6f7df12e8676efe85bcbbcc20d",
+          "bytes": 404934
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2843/",
           "form": null,
-          "checked_at": "2026-12-19T07:23:23+03:00",
+          "checked_at": "2026-12-19T13:23:24+03:00",
           "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
           "bytes": 317220
         }
@@ -101,8 +101,8 @@
           "rank": 4,
           "title": "Сумерки. Сага. Рассвет: Часть 1",
           "certificate": "121222826",
-          "gross_rub": 35806248,
-          "viewers": 67200
+          "gross_rub": 35805448,
+          "viewers": 67198
         },
         {
           "rank": 5,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.16"
           },
-          "checked_at": "2026-12-19T07:23:23+03:00",
-          "sha256": "48cdc586e7ed2886ca6f273ed3873a83a030163f77a457c2327f95de99c52bf6",
-          "bytes": 405313
+          "checked_at": "2026-12-19T13:23:24+03:00",
+          "sha256": "d148519937dcc7a1c387b04ef634f547c5ce53b498323bd131089beb6e762ec6",
+          "bytes": 405316
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2849/",
           "form": null,
-          "checked_at": "2026-12-19T07:23:23+03:00",
+          "checked_at": "2026-12-19T13:23:24+03:00",
           "sha256": "d0a16bcd6f7034ccac6fce6ce31253a76d26679a5a6635545c56c5e7b7a21f64",
           "bytes": 569841
         }
@@ -1827,14 +1827,14 @@
           "periodStart": "2026.12.10",
           "periodEnd": "2026.12.13"
         },
-        "checked_at": "2026-12-19T07:23:23+03:00",
-        "sha256": "770e6cbb879b9558e95c8c5ce11d32cf363b6b434b9c0f22e895f8fa80dbb534",
-        "bytes": 404931
+        "checked_at": "2026-12-19T13:23:24+03:00",
+        "sha256": "64026de2f54737964648533e991444d12607fa6f7df12e8676efe85bcbbcc20d",
+        "bytes": 404934
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2843/",
         "form": null,
-        "checked_at": "2026-12-19T07:23:23+03:00",
+        "checked_at": "2026-12-19T13:23:24+03:00",
         "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
         "bytes": 317220
       }
