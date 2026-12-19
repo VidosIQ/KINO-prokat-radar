@@ -28,8 +28,8 @@
           "rank": 3,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 42833259,
-          "viewers": 88108
+          "gross_rub": 42831739,
+          "viewers": 88105
         },
         {
           "rank": 4,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.13"
           },
-          "checked_at": "2026-12-19T13:23:24+03:00",
-          "sha256": "64026de2f54737964648533e991444d12607fa6f7df12e8676efe85bcbbcc20d",
-          "bytes": 404934
+          "checked_at": "2026-12-19T19:23:23+03:00",
+          "sha256": "f590849dff327d997777514c778dc26f949e962dba600eb85f8a5bbebc0e4dcc",
+          "bytes": 404946
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2843/",
           "form": null,
-          "checked_at": "2026-12-19T13:23:24+03:00",
+          "checked_at": "2026-12-19T19:23:23+03:00",
           "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
           "bytes": 317220
         }
@@ -94,8 +94,8 @@
           "rank": 3,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 53980373,
-          "viewers": 116902
+          "gross_rub": 53978853,
+          "viewers": 116899
         },
         {
           "rank": 4,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.16"
           },
-          "checked_at": "2026-12-19T13:23:24+03:00",
-          "sha256": "d148519937dcc7a1c387b04ef634f547c5ce53b498323bd131089beb6e762ec6",
-          "bytes": 405316
+          "checked_at": "2026-12-19T19:23:23+03:00",
+          "sha256": "e4a3828bd833afd2e475ef0f01f77235b6ca88bb3606540ccf4521f8f30d8b04",
+          "bytes": 405331
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2849/",
           "form": null,
-          "checked_at": "2026-12-19T13:23:24+03:00",
+          "checked_at": "2026-12-19T19:23:23+03:00",
           "sha256": "d0a16bcd6f7034ccac6fce6ce31253a76d26679a5a6635545c56c5e7b7a21f64",
           "bytes": 569841
         }
@@ -1050,7 +1050,7 @@
             "value": 6.7,
             "scale": 10,
             "url": "https://www.film.ru/movies/psihopatka",
-            "count": 19,
+            "count": 22,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-19",
@@ -1801,8 +1801,8 @@
         "rank": 3,
         "title": "Очень сказочные дела (Прокатная версия)",
         "certificate": "111276226",
-        "gross_rub": 42833259,
-        "viewers": 88108
+        "gross_rub": 42831739,
+        "viewers": 88105
       },
       {
         "rank": 4,
@@ -1827,14 +1827,14 @@
           "periodStart": "2026.12.10",
           "periodEnd": "2026.12.13"
         },
-        "checked_at": "2026-12-19T13:23:24+03:00",
-        "sha256": "64026de2f54737964648533e991444d12607fa6f7df12e8676efe85bcbbcc20d",
-        "bytes": 404934
+        "checked_at": "2026-12-19T19:23:23+03:00",
+        "sha256": "f590849dff327d997777514c778dc26f949e962dba600eb85f8a5bbebc0e4dcc",
+        "bytes": 404946
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2843/",
         "form": null,
-        "checked_at": "2026-12-19T13:23:24+03:00",
+        "checked_at": "2026-12-19T19:23:23+03:00",
         "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
         "bytes": 317220
       }
