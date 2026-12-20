@@ -54,14 +54,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.13"
           },
-          "checked_at": "2026-12-20T07:23:41+03:00",
-          "sha256": "6478a426e089abcd53dcff39c49f8bf2f098098b1fa4e3aeb5652816b6d0e8d5",
-          "bytes": 405000
+          "checked_at": "2026-12-20T13:23:23+03:00",
+          "sha256": "2c9aa33ac2c943be38903050aba13e0cfa974dd1ef2019451bfd9e8f4ec5a7ea",
+          "bytes": 405004
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2843/",
           "form": null,
-          "checked_at": "2026-12-20T07:23:41+03:00",
+          "checked_at": "2026-12-20T13:23:23+03:00",
           "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
           "bytes": 317220
         }
@@ -94,8 +94,8 @@
           "rank": 3,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 53978853,
-          "viewers": 116899
+          "gross_rub": 53978213,
+          "viewers": 116897
         },
         {
           "rank": 4,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.16"
           },
-          "checked_at": "2026-12-20T07:23:41+03:00",
-          "sha256": "7bcbe69c9b1d4ab24617fbef31744dfb2b1653e98f4e621e4ebc3343aa3d843c",
-          "bytes": 405386
+          "checked_at": "2026-12-20T13:23:23+03:00",
+          "sha256": "cad7b42a182fd8c2ea8ab1b21cccbe47a42e8277af106ad1e827248235e545e3",
+          "bytes": 405390
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2849/",
           "form": null,
-          "checked_at": "2026-12-20T07:23:41+03:00",
+          "checked_at": "2026-12-20T13:23:23+03:00",
           "sha256": "d0a16bcd6f7034ccac6fce6ce31253a76d26679a5a6635545c56c5e7b7a21f64",
           "bytes": 569841
         }
@@ -734,10 +734,10 @@
             "count": 9,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-19",
+            "checked_date": "2026-12-20",
             "evidence_file": "critics-empire.html",
             "last_attempt": "2026-12-20",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -817,10 +817,10 @@
             "count": 24,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-19",
+            "checked_date": "2026-12-20",
             "evidence_file": "critics-motors.html",
             "last_attempt": "2026-12-20",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -900,10 +900,10 @@
             "count": 0,
             "count_label": null,
             "status": "no_reviews",
-            "checked_date": "2026-12-19",
+            "checked_date": "2026-12-20",
             "evidence_file": "critics-penguin.html",
             "last_attempt": "2026-12-20",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -983,10 +983,10 @@
             "count": 24,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-19",
+            "checked_date": "2026-12-20",
             "evidence_file": "critics-wicker.html",
             "last_attempt": "2026-12-20",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -1066,10 +1066,10 @@
             "count": 13,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-19",
+            "checked_date": "2026-12-20",
             "evidence_file": "critics-psycho.html",
             "last_attempt": "2026-12-20",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -1827,14 +1827,14 @@
           "periodStart": "2026.12.10",
           "periodEnd": "2026.12.13"
         },
-        "checked_at": "2026-12-20T07:23:41+03:00",
-        "sha256": "6478a426e089abcd53dcff39c49f8bf2f098098b1fa4e3aeb5652816b6d0e8d5",
-        "bytes": 405000
+        "checked_at": "2026-12-20T13:23:23+03:00",
+        "sha256": "2c9aa33ac2c943be38903050aba13e0cfa974dd1ef2019451bfd9e8f4ec5a7ea",
+        "bytes": 405004
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2843/",
         "form": null,
-        "checked_at": "2026-12-20T07:23:41+03:00",
+        "checked_at": "2026-12-20T13:23:23+03:00",
         "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
         "bytes": 317220
       }
