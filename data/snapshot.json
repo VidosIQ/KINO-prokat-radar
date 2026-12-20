@@ -14,8 +14,8 @@
           "rank": 1,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 220121932,
-          "viewers": 431893
+          "gross_rub": 220122282,
+          "viewers": 431894
         },
         {
           "rank": 2,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.13"
           },
-          "checked_at": "2026-12-20T13:23:23+03:00",
-          "sha256": "2c9aa33ac2c943be38903050aba13e0cfa974dd1ef2019451bfd9e8f4ec5a7ea",
-          "bytes": 405004
+          "checked_at": "2026-12-20T19:23:25+03:00",
+          "sha256": "ebad6dd127ebb920148cb79e90d1cec549b5339c854ba83c2fb08df85132db74",
+          "bytes": 405014
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2843/",
           "form": null,
-          "checked_at": "2026-12-20T13:23:23+03:00",
+          "checked_at": "2026-12-20T19:23:25+03:00",
           "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
           "bytes": 317220
         }
@@ -80,15 +80,15 @@
           "rank": 1,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 290508140,
-          "viewers": 599754
+          "gross_rub": 290508490,
+          "viewers": 599755
         },
         {
           "rank": 2,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 191599725,
-          "viewers": 322431
+          "gross_rub": 191598335,
+          "viewers": 322428
         },
         {
           "rank": 3,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.16"
           },
-          "checked_at": "2026-12-20T13:23:23+03:00",
-          "sha256": "cad7b42a182fd8c2ea8ab1b21cccbe47a42e8277af106ad1e827248235e545e3",
-          "bytes": 405390
+          "checked_at": "2026-12-20T19:23:25+03:00",
+          "sha256": "864f40db2f566da1bef5eca0bad6eb92a273398ddf53ce62209a7e413d1248ab",
+          "bytes": 405402
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2849/",
           "form": null,
-          "checked_at": "2026-12-20T13:23:23+03:00",
+          "checked_at": "2026-12-20T19:23:25+03:00",
           "sha256": "d0a16bcd6f7034ccac6fce6ce31253a76d26679a5a6635545c56c5e7b7a21f64",
           "bytes": 569841
         }
@@ -737,7 +737,7 @@
             "checked_date": "2026-12-20",
             "evidence_file": "critics-empire.html",
             "last_attempt": "2026-12-20",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -820,7 +820,7 @@
             "checked_date": "2026-12-20",
             "evidence_file": "critics-motors.html",
             "last_attempt": "2026-12-20",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -903,7 +903,7 @@
             "checked_date": "2026-12-20",
             "evidence_file": "critics-penguin.html",
             "last_attempt": "2026-12-20",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -986,7 +986,7 @@
             "checked_date": "2026-12-20",
             "evidence_file": "critics-wicker.html",
             "last_attempt": "2026-12-20",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -1069,7 +1069,7 @@
             "checked_date": "2026-12-20",
             "evidence_file": "critics-psycho.html",
             "last_attempt": "2026-12-20",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -1787,8 +1787,8 @@
         "rank": 1,
         "title": "Ёлки 13",
         "certificate": "111268926",
-        "gross_rub": 220121932,
-        "viewers": 431893
+        "gross_rub": 220122282,
+        "viewers": 431894
       },
       {
         "rank": 2,
@@ -1827,14 +1827,14 @@
           "periodStart": "2026.12.10",
           "periodEnd": "2026.12.13"
         },
-        "checked_at": "2026-12-20T13:23:23+03:00",
-        "sha256": "2c9aa33ac2c943be38903050aba13e0cfa974dd1ef2019451bfd9e8f4ec5a7ea",
-        "bytes": 405004
+        "checked_at": "2026-12-20T19:23:25+03:00",
+        "sha256": "ebad6dd127ebb920148cb79e90d1cec549b5339c854ba83c2fb08df85132db74",
+        "bytes": 405014
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2843/",
         "form": null,
-        "checked_at": "2026-12-20T13:23:23+03:00",
+        "checked_at": "2026-12-20T19:23:25+03:00",
         "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
         "bytes": 317220
       }
