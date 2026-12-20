@@ -801,7 +801,7 @@
             "value": 8.2,
             "scale": 10,
             "url": "https://www.film.ru/movies/bitva-motorov",
-            "count": 386,
+            "count": 387,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-20",
@@ -1047,10 +1047,10 @@
             "refresh_status": "saved_snapshot"
           },
           "filmru_users": {
-            "value": 6.7,
+            "value": 6.6,
             "scale": 10,
             "url": "https://www.film.ru/movies/psihopatka",
-            "count": 22,
+            "count": 23,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-20",
