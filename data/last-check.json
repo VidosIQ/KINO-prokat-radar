@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-20T07:23:41+03:00",
-  "new_report": true,
+  "checked_at": "2026-12-20T13:12:28+03:00",
+  "new_report": false,
   "reports": {
     "week": {
       "kind": "week",
@@ -21,83 +21,49 @@
     {
       "url": "https://www.fond-kino.ru/pages/otraslevaa-analitika/",
       "form": null,
-      "checked_at": "2026-12-20T07:23:41+03:00",
-      "sha256": "8f3f106ecd627c682e83e0b18da84dc714dda1dd61d9202d990fc1e37e248fba",
+      "checked_at": "2026-12-20T13:12:28+03:00",
+      "sha256": "6ab2a5aeb1eb4515ae50aa5977ef88ba0cd49955b64848f84cf78f191352bf03",
       "bytes": 17488
-    },
-    {
-      "url": "https://ekinobilet.fond-kino.ru/ekb/top-films/",
-      "form": {
-        "periodStart": "2026.12.10",
-        "periodEnd": "2026.12.16"
-      },
-      "checked_at": "2026-12-20T07:23:41+03:00",
-      "sha256": "7bcbe69c9b1d4ab24617fbef31744dfb2b1653e98f4e621e4ebc3343aa3d843c",
-      "bytes": 405386
-    },
-    {
-      "url": "https://www.fond-kino.ru/documents/download/2849/",
-      "form": null,
-      "checked_at": "2026-12-20T07:23:41+03:00",
-      "sha256": "d0a16bcd6f7034ccac6fce6ce31253a76d26679a5a6635545c56c5e7b7a21f64",
-      "bytes": 569841
-    },
-    {
-      "url": "https://ekinobilet.fond-kino.ru/ekb/top-films/",
-      "form": {
-        "periodStart": "2026.12.10",
-        "periodEnd": "2026.12.13"
-      },
-      "checked_at": "2026-12-20T07:23:41+03:00",
-      "sha256": "6478a426e089abcd53dcff39c49f8bf2f098098b1fa4e3aeb5652816b6d0e8d5",
-      "bytes": 405000
-    },
-    {
-      "url": "https://www.fond-kino.ru/documents/download/2843/",
-      "form": null,
-      "checked_at": "2026-12-20T07:23:41+03:00",
-      "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
-      "bytes": 317220
     },
     {
       "url": "https://www.film.ru/movies/rozhdenie-imperii",
       "form": null,
-      "checked_at": "2026-12-20T07:23:41+03:00",
-      "sha256": "8cfe6c13a6352ca71b25a3b2389cb791d6320924ee84556a77583958944a7dba",
-      "bytes": 152636
+      "checked_at": "2026-12-20T13:12:28+03:00",
+      "sha256": "ddda53ef6410fc6c11f6cd5fd45ba0c0fcba54b97893bd4ed89c2ca7792d0dcd",
+      "bytes": 152427
     },
     {
       "url": "https://www.film.ru/movies/bitva-motorov",
       "form": null,
-      "checked_at": "2026-12-20T07:23:41+03:00",
-      "sha256": "aa20020f2f2f2304f5887ed612fc156f33af43934d258f7c8a5f13bdcd86858b",
-      "bytes": 164626
+      "checked_at": "2026-12-20T13:12:28+03:00",
+      "sha256": "3891602ceef186d899949adbaba894c0af27696029aca0e5df445b53cc1180ae",
+      "bytes": 164396
     },
     {
       "url": "https://www.film.ru/movies/priklyucheniya-pingvinenka",
       "form": null,
-      "checked_at": "2026-12-20T07:23:41+03:00",
-      "sha256": "d370cb8522fb1770d095d1c908582677138c494713723a5004addf068b92ca5a",
-      "bytes": 126990
+      "checked_at": "2026-12-20T13:12:28+03:00",
+      "sha256": "c0c99b91e2bee0f2e82f4362f6f861700bcf8a227afed262b03bb73fa50433c2",
+      "bytes": 126765
     },
     {
       "url": "https://www.film.ru/movies/pletyonyy-muzh",
       "form": null,
-      "checked_at": "2026-12-20T07:23:41+03:00",
-      "sha256": "42bb9987a6d45d49b1455a0d5064c9a8671617b6d524bde2edee4831300f7eb9",
-      "bytes": 172772
+      "checked_at": "2026-12-20T13:12:28+03:00",
+      "sha256": "98fe952f7850ad952d3e578c89df4fc651eae74e325937f0a6ceae494fbae1ce",
+      "bytes": 172540
     },
     {
       "url": "https://www.film.ru/movies/psihopatka",
       "form": null,
-      "checked_at": "2026-12-20T07:23:41+03:00",
-      "sha256": "ca2a07646c305e27ff936ac5ca993f59f974e4bac8e48d27a60e4453b684b407",
-      "bytes": 153274
+      "checked_at": "2026-12-20T13:12:28+03:00",
+      "sha256": "46ebd683429d20f997d06be7a6fd77da37dbc57114eb9979fd133960e0b2b138",
+      "bytes": 153007
     },
     {
       "url": "https://www.kinometro.ru/box/show/region/ruonly/",
       "form": null,
-      "checked_at": "2026-12-20T07:23:41+03:00",
+      "checked_at": "2026-12-20T13:12:28+03:00",
       "sha256": "75c82b91c7ddb23d1fa46d81562fda5eafd4f750af78941a189953bc8aa5b9e6",
       "bytes": 65426
     }
