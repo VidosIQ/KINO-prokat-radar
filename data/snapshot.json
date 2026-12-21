@@ -21,8 +21,8 @@
           "rank": 2,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 149716219,
-          "viewers": 237348
+          "gross_rub": 149714939,
+          "viewers": 237346
         },
         {
           "rank": 3,
@@ -35,8 +35,8 @@
           "rank": 4,
           "title": "Сумерки. Сага. Рассвет: Часть 1",
           "certificate": "121222826",
-          "gross_rub": 26415748,
-          "viewers": 45595
+          "gross_rub": 26414667,
+          "viewers": 45593
         },
         {
           "rank": 5,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.13"
           },
-          "checked_at": "2026-12-21T07:23:26+03:00",
-          "sha256": "26cb0a6c9f0d5210128cdc679542765408ed71fe7ed361986f9ad0776b2e9a60",
+          "checked_at": "2026-12-21T13:23:26+03:00",
+          "sha256": "850836bd58a9c186db3b7c575f0c4a50ab4fae7ed6c0abf96a60d4200865d124",
           "bytes": 405022
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2843/",
           "form": null,
-          "checked_at": "2026-12-21T07:23:26+03:00",
+          "checked_at": "2026-12-21T13:23:26+03:00",
           "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
           "bytes": 317220
         }
@@ -87,8 +87,8 @@
           "rank": 2,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 191597315,
-          "viewers": 322426
+          "gross_rub": 191596035,
+          "viewers": 322424
         },
         {
           "rank": 3,
@@ -101,8 +101,8 @@
           "rank": 4,
           "title": "Сумерки. Сага. Рассвет: Часть 1",
           "certificate": "121222826",
-          "gross_rub": 35805448,
-          "viewers": 67198
+          "gross_rub": 35804367,
+          "viewers": 67196
         },
         {
           "rank": 5,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.16"
           },
-          "checked_at": "2026-12-21T07:23:26+03:00",
-          "sha256": "d1799bfd622f8d093fe15894a2b1d8048ff93997c3e4494e82e8aaa8275a27f4",
-          "bytes": 405411
+          "checked_at": "2026-12-21T13:23:26+03:00",
+          "sha256": "ae4c33ce0ffc0d41277c98b72d6772bc06afa2ffe8fe864536d6a5b45325ee13",
+          "bytes": 405412
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2849/",
           "form": null,
-          "checked_at": "2026-12-21T07:23:26+03:00",
+          "checked_at": "2026-12-21T13:23:26+03:00",
           "sha256": "d0a16bcd6f7034ccac6fce6ce31253a76d26679a5a6635545c56c5e7b7a21f64",
           "bytes": 569841
         }
@@ -967,7 +967,7 @@
             "value": 7.2,
             "scale": 10,
             "url": "https://www.film.ru/movies/pletyonyy-muzh",
-            "count": 66,
+            "count": 67,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-21",
@@ -1794,8 +1794,8 @@
         "rank": 2,
         "title": "Голодные игры: Рассвет Жатвы",
         "certificate": "121269926",
-        "gross_rub": 149716219,
-        "viewers": 237348
+        "gross_rub": 149714939,
+        "viewers": 237346
       },
       {
         "rank": 3,
@@ -1808,8 +1808,8 @@
         "rank": 4,
         "title": "Сумерки. Сага. Рассвет: Часть 1",
         "certificate": "121222826",
-        "gross_rub": 26415748,
-        "viewers": 45595
+        "gross_rub": 26414667,
+        "viewers": 45593
       },
       {
         "rank": 5,
@@ -1827,14 +1827,14 @@
           "periodStart": "2026.12.10",
           "periodEnd": "2026.12.13"
         },
-        "checked_at": "2026-12-21T07:23:26+03:00",
-        "sha256": "26cb0a6c9f0d5210128cdc679542765408ed71fe7ed361986f9ad0776b2e9a60",
+        "checked_at": "2026-12-21T13:23:26+03:00",
+        "sha256": "850836bd58a9c186db3b7c575f0c4a50ab4fae7ed6c0abf96a60d4200865d124",
         "bytes": 405022
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2843/",
         "form": null,
-        "checked_at": "2026-12-21T07:23:26+03:00",
+        "checked_at": "2026-12-21T13:23:26+03:00",
         "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
         "bytes": 317220
       }
