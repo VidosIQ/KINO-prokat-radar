@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-12-21",
+  "checked_date": "2026-12-22",
   "periods": {
     "weekend": {
       "kind": "weekend",
@@ -8,42 +8,42 @@
       "end": "2026-12-20",
       "source_url": "https://www.fond-kino.ru/documents/download/2850/",
       "report_url": "https://www.fond-kino.ru/documents/download/2850/",
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-22",
       "records": [
         {
           "rank": 1,
           "title": "Зима в Простоквашино",
           "certificate": "111269126",
-          "gross_rub": 232096106,
-          "viewers": 528389
+          "gross_rub": 232158106,
+          "viewers": 528548
         },
         {
           "rank": 2,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 184560907,
-          "viewers": 349124
+          "gross_rub": 184562007,
+          "viewers": 349132
         },
         {
           "rank": 3,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 87396414,
-          "viewers": 136785
+          "gross_rub": 87489234,
+          "viewers": 136953
         },
         {
           "rank": 4,
           "title": "Три богатыря и Гуси-лебеди",
           "certificate": "114269326",
-          "gross_rub": 81252946,
-          "viewers": 186872
+          "gross_rub": 81256746,
+          "viewers": 186891
         },
         {
           "rank": 5,
           "title": "Три кота. Дальние страны",
           "certificate": "114272126",
-          "gross_rub": 41028556,
-          "viewers": 100488
+          "gross_rub": 41035876,
+          "viewers": 100514
         }
       ],
       "coverage_count": 100,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.20"
           },
-          "checked_at": "2026-12-21T19:23:24+03:00",
-          "sha256": "838dacabbdc33b8d34c3b419729942c21c08e234625d897fde560f2c08ad233a",
-          "bytes": 402138
+          "checked_at": "2026-12-22T07:23:22+03:00",
+          "sha256": "9e1f6932715ee341f1e4933cdc41d9c9bb6133d01bbc487e269e6241b5481efd",
+          "bytes": 402198
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2850/",
           "form": null,
-          "checked_at": "2026-12-21T19:23:24+03:00",
+          "checked_at": "2026-12-22T07:23:22+03:00",
           "sha256": "7ba518e7af46923a51c6a9387ae0a28903ee736608e94193b457cedcfce81a49",
           "bytes": 326701
         }
@@ -74,7 +74,7 @@
       "end": "2026-12-16",
       "source_url": "https://www.fond-kino.ru/documents/download/2849/",
       "report_url": "https://www.fond-kino.ru/documents/download/2849/",
-      "checked_date": "2026-12-21",
+      "checked_date": "2026-12-22",
       "records": [
         {
           "rank": 1,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.16"
           },
-          "checked_at": "2026-12-21T19:23:24+03:00",
-          "sha256": "cf6a65dd6d79fdd5b6da1fcc42f5513a1477d34787bea0c64fa3f6dd0e5c4f15",
-          "bytes": 405422
+          "checked_at": "2026-12-22T07:23:22+03:00",
+          "sha256": "4e330143abb7beefa8840267cab8de6e05328066925e8ea12e95685351d8a4a9",
+          "bytes": 405429
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2849/",
           "form": null,
-          "checked_at": "2026-12-21T19:23:24+03:00",
+          "checked_at": "2026-12-22T07:23:22+03:00",
           "sha256": "d0a16bcd6f7034ccac6fce6ce31253a76d26679a5a6635545c56c5e7b7a21f64",
           "bytes": 569841
         }
@@ -982,7 +982,7 @@
             "value": 71,
             "scale": 100,
             "url": "http://www.kritikanstvo.ru/movies/pletyonyijmuzh",
-            "count": 24,
+            "count": 25,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-22",
