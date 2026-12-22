@@ -14,36 +14,36 @@
           "rank": 1,
           "title": "Зима в Простоквашино",
           "certificate": "111269126",
-          "gross_rub": 232301206,
-          "viewers": 528921
+          "gross_rub": 232303696,
+          "viewers": 528938
         },
         {
           "rank": 2,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 184696073,
+          "gross_rub": 184695293,
           "viewers": 349374
         },
         {
           "rank": 3,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 87703564,
-          "viewers": 137233
+          "gross_rub": 87700524,
+          "viewers": 137227
         },
         {
           "rank": 4,
           "title": "Три богатыря и Гуси-лебеди",
           "certificate": "114269326",
-          "gross_rub": 81306391,
-          "viewers": 187017
+          "gross_rub": 81308291,
+          "viewers": 187025
         },
         {
           "rank": 5,
           "title": "Три кота. Дальние страны",
           "certificate": "114272126",
-          "gross_rub": 41054391,
-          "viewers": 100572
+          "gross_rub": 41054891,
+          "viewers": 100575
         }
       ],
       "coverage_count": 100,
@@ -54,16 +54,16 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.20"
           },
-          "checked_at": "2026-12-22T13:23:23+03:00",
-          "sha256": "94db1690bd622b069525cedb097f93d6729a574d5343a19b46f1f9af862d08d8",
-          "bytes": 402207
+          "checked_at": "2026-12-22T19:23:24+03:00",
+          "sha256": "ab0edeb29f316dd9b783947128d5f7f85b2230cd20d5cad5ce5be3a396207880",
+          "bytes": 402464
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2850/",
           "form": null,
-          "checked_at": "2026-12-22T13:23:23+03:00",
-          "sha256": "7ba518e7af46923a51c6a9387ae0a28903ee736608e94193b457cedcfce81a49",
-          "bytes": 326701
+          "checked_at": "2026-12-22T19:23:24+03:00",
+          "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
+          "bytes": 326941
         }
       ]
     },
@@ -80,36 +80,36 @@
           "rank": 1,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 290504470,
-          "viewers": 599753
+          "gross_rub": 290493726,
+          "viewers": 599746
         },
         {
           "rank": 2,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 191594975,
-          "viewers": 322422
+          "gross_rub": 191590827,
+          "viewers": 322421
         },
         {
           "rank": 3,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 53974693,
-          "viewers": 116889
+          "gross_rub": 53972256,
+          "viewers": 116891
         },
         {
           "rank": 4,
           "title": "Сумерки. Сага. Рассвет: Часть 1",
           "certificate": "121222826",
-          "gross_rub": 35800367,
-          "viewers": 67189
+          "gross_rub": 35800857,
+          "viewers": 67190
         },
         {
           "rank": 5,
           "title": "Мазерати",
           "certificate": "121273826",
-          "gross_rub": 24618512,
-          "viewers": 43897
+          "gross_rub": 24617332,
+          "viewers": 43895
         }
       ],
       "coverage_count": 100,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.16"
           },
-          "checked_at": "2026-12-22T13:23:23+03:00",
-          "sha256": "bead2c2d3aa4062f64f7351ce7c31651a832bd2855b6bea15aeaa8e2f846a54a",
-          "bytes": 405433
+          "checked_at": "2026-12-22T19:23:24+03:00",
+          "sha256": "7e886bb9a52c0a4c44503b0dcaa16e6ac8d64e0fbed6bf0aa2b426f57042f7e9",
+          "bytes": 405788
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2849/",
           "form": null,
-          "checked_at": "2026-12-22T13:23:23+03:00",
+          "checked_at": "2026-12-22T19:23:24+03:00",
           "sha256": "d0a16bcd6f7034ccac6fce6ce31253a76d26679a5a6635545c56c5e7b7a21f64",
           "bytes": 569841
         }
@@ -135,154 +135,154 @@
     }
   },
   "kinometro": {
-    "start": "2026-12-10",
-    "end": "2026-12-13",
-    "period": "2026-12-10 — 2026-12-13",
+    "start": "2026-12-17",
+    "end": "2026-12-20",
+    "period": "2026-12-17 — 2026-12-20",
     "records": [
       {
         "rank": 1,
-        "title": "ЕЛКИ 13",
-        "gross_rub": 218769835,
-        "viewers": 429076,
+        "title": "ЗИМА В ПРОСТОКВАШИНО",
+        "gross_rub": 232701565,
+        "viewers": 529607,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 2,
-        "title": "ГОЛОДНЫЕ ИГРЫ: РАССВЕТ ЖАТВЫ The Hunger Games: Sunrise on the Reaping",
-        "gross_rub": 149168101,
-        "viewers": 236319,
+        "title": "ЕЛКИ 13",
+        "gross_rub": 184427867,
+        "viewers": 348836,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 3,
-        "title": "СКРУДЖ 1 Ebenezer",
-        "gross_rub": 69239864,
-        "viewers": 148301,
+        "title": "ГОЛОДНЫЕ ИГРЫ: РАССВЕТ ЖАТВЫ The Hunger Games: Sunrise on the Reaping",
+        "gross_rub": 87916085,
+        "viewers": 137986,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 4,
-        "title": "ОЧЕНЬ СКАЗОЧНЫЕ ДЕЛА",
-        "gross_rub": 42711824,
-        "viewers": 87855,
+        "title": "ТРИ БОГАТЫРЯ И ГУСИ-ЛЕБЕДИ",
+        "gross_rub": 81254067,
+        "viewers": 186877,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 5,
-        "title": "СУМЕРКИ. САГА. РАССВЕТ. ЧАСТЬ 1. ПЕРЕВЫПУСК 2 The Twilight Saga: Breaking Dawn – Part 1",
-        "gross_rub": 26290396,
-        "viewers": 45360,
+        "title": "СКРУДЖ 1 Ebenezer",
+        "gross_rub": 53429984,
+        "viewers": 121583,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 6,
-        "title": "МАЗЕРАТИ Maserati: The Brothers",
-        "gross_rub": 18862254,
-        "viewers": 31853,
+        "title": "ТРИ КОТА. ДАЛЬНИЕ СТРАНЫ",
+        "gross_rub": 41014945,
+        "viewers": 100458,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 7,
-        "title": "КАЙ И ГЕРДА: ПУТЕШЕСТВИЕ К СНЕЖНОЙ КОРОЛЕВЕ 2 North",
-        "gross_rub": 18515122,
-        "viewers": 45264,
+        "title": "ОЧЕНЬ СКАЗОЧНЫЕ ДЕЛА",
+        "gross_rub": 17209389,
+        "viewers": 33558,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 8,
-        "title": "СКАЗОЧНЫЕ ВЫХОДНЫЕ",
-        "gross_rub": 16347997,
-        "viewers": 39314,
+        "title": "СУМЕРКИ. САГА. РАССВЕТ. ЧАСТЬ 1. ПЕРЕВЫПУСК 2 The Twilight Saga: Breaking Dawn – Part 1",
+        "gross_rub": 10740724,
+        "viewers": 18319,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 9,
-        "title": "РОЖДЕНИЕ ИМПЕРИИ",
-        "gross_rub": 12534809,
-        "viewers": 25540,
+        "title": "АСТРАЛ. РИТУАЛ САНТЕТ 2 Pembantaian Dukun Santet",
+        "gross_rub": 9409317,
+        "viewers": 16975,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 10,
-        "title": "ВЕДЬМИН ЛЕС Wildwood",
-        "gross_rub": 11848662,
-        "viewers": 22153,
+        "title": "МАЗЕРАТИ Maserati: The Brothers",
+        "gross_rub": 6529184,
+        "viewers": 9017,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 11,
-        "title": "ПАДШИЙ",
-        "gross_rub": 9816065,
-        "viewers": 18707,
+        "title": "ВЕДЬМИН ЛЕС Wildwood",
+        "gross_rub": 5348014,
+        "viewers": 9630,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 12,
-        "title": "ЧЕРНИЛА Ink",
-        "gross_rub": 9732278,
-        "viewers": 13007,
+        "title": "УНЕСЕННЫЕ ПРИЗРАКАМИ. 25 ЛЕТ. ПЕРЕВЫПУСК 2 Sen to Chihiro no kamikakushi",
+        "gross_rub": 5094063,
+        "viewers": 9879,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 13,
-        "title": "ДЕДМОБИЛЬ 2",
-        "gross_rub": 6286441,
-        "viewers": 13737,
+        "title": "РОЖДЕНИЕ ИМПЕРИИ",
+        "gross_rub": 4825406,
+        "viewers": 9373,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 14,
-        "title": "АЛЕКСАНДР I",
-        "gross_rub": 5699576,
-        "viewers": 14638,
+        "title": "КАК ПЕРЕЖИТЬ БРАК",
+        "gross_rub": 4072617,
+        "viewers": 6495,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 15,
-        "title": "РОДНАЯ КРОВЬ",
-        "gross_rub": 5406229,
-        "viewers": 10571,
+        "title": "ЧЕРНИЛА Ink",
+        "gross_rub": 4036494,
+        "viewers": 4419,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 16,
-        "title": "УВИДЕТЬ ВСЕ You Can See Everything",
-        "gross_rub": 5104860,
-        "viewers": 6862,
+        "title": "МАНГУСТ 2 The Mongoose",
+        "gross_rub": 3819794,
+        "viewers": 5856,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 17,
-        "title": "СОЗДАННЫЙ В БЕЗДНЕ: ТАЙНА ПРОБУЖДЕНИЯ 2 Made in Abyss: Mezameru Shinpi",
-        "gross_rub": 4954850,
-        "viewers": 9026,
+        "title": "КАЙ И ГЕРДА: ПУТЕШЕСТВИЕ К СНЕЖНОЙ КОРОЛЕВЕ 2 North",
+        "gross_rub": 3586362,
+        "viewers": 9926,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 18,
-        "title": "ВЕРШИНА",
-        "gross_rub": 4157434,
-        "viewers": 8588,
+        "title": "ПАДШИЙ",
+        "gross_rub": 3229840,
+        "viewers": 7255,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 19,
-        "title": "ЛИЛЯ",
-        "gross_rub": 3856460,
-        "viewers": 7263,
+        "title": "УВИДЕТЬ ВСЕ You Can See Everything",
+        "gross_rub": 3035865,
+        "viewers": 3962,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
         "rank": 20,
-        "title": "БИТВА МОТОРОВ",
-        "gross_rub": 3647174,
-        "viewers": 6794,
+        "title": "СКАЗОЧНЫЕ ВЫХОДНЫЕ",
+        "gross_rub": 2172217,
+        "viewers": 2668,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       }
     ],
-    "checked_date": "2026-12-21",
+    "checked_date": "2026-12-22",
     "territory": "Russia",
-    "latest_available_period": "2026-12-10 — 2026-12-13",
+    "latest_available_period": "2026-12-17 — 2026-12-20",
     "last_attempt": "2026-12-22"
   },
   "pdf_reports": [
@@ -409,8 +409,8 @@
           ],
           "gross_rub": 5051913,
           "viewers": 9732,
-          "total_gross_rub": 10477737,
-          "total_viewers": 20756,
+          "total_gross_rub": 63266384,
+          "total_viewers": 175118,
           "source_url": "https://www.fond-kino.ru/documents/download/2850/",
           "source_rank": 10
         },
@@ -1940,47 +1940,47 @@
   },
   "comparison_eais": {
     "kind": "weekend",
-    "issue": 50,
-    "start": "2026-12-10",
-    "end": "2026-12-13",
-    "source_url": "https://www.fond-kino.ru/documents/download/2843/",
-    "report_url": "https://www.fond-kino.ru/documents/download/2843/",
-    "checked_date": "2026-12-21",
+    "issue": 51,
+    "start": "2026-12-17",
+    "end": "2026-12-20",
+    "source_url": "https://www.fond-kino.ru/documents/download/2850/",
+    "report_url": "https://www.fond-kino.ru/documents/download/2850/",
+    "checked_date": "2026-12-22",
     "records": [
       {
         "rank": 1,
-        "title": "Ёлки 13",
-        "certificate": "111268926",
-        "gross_rub": 220122282,
-        "viewers": 431894
+        "title": "Зима в Простоквашино",
+        "certificate": "111269126",
+        "gross_rub": 232303696,
+        "viewers": 528938
       },
       {
         "rank": 2,
-        "title": "Голодные игры: Рассвет Жатвы",
-        "certificate": "121269926",
-        "gross_rub": 149714939,
-        "viewers": 237346
+        "title": "Ёлки 13",
+        "certificate": "111268926",
+        "gross_rub": 184695293,
+        "viewers": 349374
       },
       {
         "rank": 3,
-        "title": "Очень сказочные дела (Прокатная версия)",
-        "certificate": "111276226",
-        "gross_rub": 42831739,
-        "viewers": 88105
+        "title": "Голодные игры: Рассвет Жатвы",
+        "certificate": "121269926",
+        "gross_rub": 87700524,
+        "viewers": 137227
       },
       {
         "rank": 4,
-        "title": "Сумерки. Сага. Рассвет: Часть 1",
-        "certificate": "121222826",
-        "gross_rub": 26414667,
-        "viewers": 45593
+        "title": "Три богатыря и Гуси-лебеди",
+        "certificate": "114269326",
+        "gross_rub": 81308291,
+        "viewers": 187025
       },
       {
         "rank": 5,
-        "title": "Мазерати",
-        "certificate": "121273826",
-        "gross_rub": 18983048,
-        "viewers": 32047
+        "title": "Три кота. Дальние страны",
+        "certificate": "114272126",
+        "gross_rub": 41054891,
+        "viewers": 100575
       }
     ],
     "coverage_count": 100,
@@ -1988,19 +1988,19 @@
       {
         "url": "https://ekinobilet.fond-kino.ru/ekb/top-films/",
         "form": {
-          "periodStart": "2026.12.10",
-          "periodEnd": "2026.12.13"
+          "periodStart": "2026.12.17",
+          "periodEnd": "2026.12.20"
         },
-        "checked_at": "2026-12-21T13:23:26+03:00",
-        "sha256": "850836bd58a9c186db3b7c575f0c4a50ab4fae7ed6c0abf96a60d4200865d124",
-        "bytes": 405022
+        "checked_at": "2026-12-22T19:23:24+03:00",
+        "sha256": "ab0edeb29f316dd9b783947128d5f7f85b2230cd20d5cad5ce5be3a396207880",
+        "bytes": 402464
       },
       {
-        "url": "https://www.fond-kino.ru/documents/download/2843/",
+        "url": "https://www.fond-kino.ru/documents/download/2850/",
         "form": null,
-        "checked_at": "2026-12-21T13:23:26+03:00",
-        "sha256": "d63cc278481bb2cc06ed44c772f3c7d41d4b72f74b06cab9cbf56dca2cc10883",
-        "bytes": 317220
+        "checked_at": "2026-12-22T19:23:24+03:00",
+        "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
+        "bytes": 326941
       }
     ]
   }
