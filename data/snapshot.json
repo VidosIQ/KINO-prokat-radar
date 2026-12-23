@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-12-22",
+  "checked_date": "2026-12-23",
   "periods": {
     "weekend": {
       "kind": "weekend",
@@ -8,7 +8,7 @@
       "end": "2026-12-20",
       "source_url": "https://www.fond-kino.ru/documents/download/2850/",
       "report_url": "https://www.fond-kino.ru/documents/download/2850/",
-      "checked_date": "2026-12-22",
+      "checked_date": "2026-12-23",
       "records": [
         {
           "rank": 1,
@@ -21,15 +21,15 @@
           "rank": 2,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 184695293,
-          "viewers": 349374
+          "gross_rub": 184695793,
+          "viewers": 349376
         },
         {
           "rank": 3,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 87700524,
-          "viewers": 137227
+          "gross_rub": 87698004,
+          "viewers": 137223
         },
         {
           "rank": 4,
@@ -42,8 +42,8 @@
           "rank": 5,
           "title": "Три кота. Дальние страны",
           "certificate": "114272126",
-          "gross_rub": 41054891,
-          "viewers": 100575
+          "gross_rub": 41053541,
+          "viewers": 100572
         }
       ],
       "coverage_count": 100,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.20"
           },
-          "checked_at": "2026-12-22T19:23:24+03:00",
-          "sha256": "ab0edeb29f316dd9b783947128d5f7f85b2230cd20d5cad5ce5be3a396207880",
-          "bytes": 402464
+          "checked_at": "2026-12-23T07:23:29+03:00",
+          "sha256": "e16f74bfab44e417f0577adcc2cbaec780157d619f78ca63b4fc1f457d28d18f",
+          "bytes": 402474
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2850/",
           "form": null,
-          "checked_at": "2026-12-22T19:23:24+03:00",
+          "checked_at": "2026-12-23T07:23:29+03:00",
           "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
           "bytes": 326941
         }
@@ -74,7 +74,7 @@
       "end": "2026-12-16",
       "source_url": "https://www.fond-kino.ru/documents/download/2849/",
       "report_url": "https://www.fond-kino.ru/documents/download/2849/",
-      "checked_date": "2026-12-22",
+      "checked_date": "2026-12-23",
       "records": [
         {
           "rank": 1,
@@ -108,8 +108,8 @@
           "rank": 5,
           "title": "Мазерати",
           "certificate": "121273826",
-          "gross_rub": 24617332,
-          "viewers": 43895
+          "gross_rub": 24619372,
+          "viewers": 43901
         }
       ],
       "coverage_count": 100,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.16"
           },
-          "checked_at": "2026-12-22T19:23:24+03:00",
-          "sha256": "7e886bb9a52c0a4c44503b0dcaa16e6ac8d64e0fbed6bf0aa2b426f57042f7e9",
-          "bytes": 405788
+          "checked_at": "2026-12-23T07:23:29+03:00",
+          "sha256": "e25c6235b5e53e9ad4f007be80feb57c5c11511e5c151df0fd2a6b6da483a286",
+          "bytes": 405795
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2849/",
           "form": null,
-          "checked_at": "2026-12-22T19:23:24+03:00",
+          "checked_at": "2026-12-23T07:23:29+03:00",
           "sha256": "d0a16bcd6f7034ccac6fce6ce31253a76d26679a5a6635545c56c5e7b7a21f64",
           "bytes": 569841
         }
@@ -982,7 +982,7 @@
             "value": 71,
             "scale": 100,
             "url": "http://www.kritikanstvo.ru/movies/pletyonyijmuzh",
-            "count": 25,
+            "count": 26,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-23",
@@ -1945,7 +1945,7 @@
     "end": "2026-12-20",
     "source_url": "https://www.fond-kino.ru/documents/download/2850/",
     "report_url": "https://www.fond-kino.ru/documents/download/2850/",
-    "checked_date": "2026-12-22",
+    "checked_date": "2026-12-23",
     "records": [
       {
         "rank": 1,
@@ -1958,15 +1958,15 @@
         "rank": 2,
         "title": "Ёлки 13",
         "certificate": "111268926",
-        "gross_rub": 184695293,
-        "viewers": 349374
+        "gross_rub": 184695793,
+        "viewers": 349376
       },
       {
         "rank": 3,
         "title": "Голодные игры: Рассвет Жатвы",
         "certificate": "121269926",
-        "gross_rub": 87700524,
-        "viewers": 137227
+        "gross_rub": 87698004,
+        "viewers": 137223
       },
       {
         "rank": 4,
@@ -1979,8 +1979,8 @@
         "rank": 5,
         "title": "Три кота. Дальние страны",
         "certificate": "114272126",
-        "gross_rub": 41054891,
-        "viewers": 100575
+        "gross_rub": 41053541,
+        "viewers": 100572
       }
     ],
     "coverage_count": 100,
@@ -1991,14 +1991,14 @@
           "periodStart": "2026.12.17",
           "periodEnd": "2026.12.20"
         },
-        "checked_at": "2026-12-22T19:23:24+03:00",
-        "sha256": "ab0edeb29f316dd9b783947128d5f7f85b2230cd20d5cad5ce5be3a396207880",
-        "bytes": 402464
+        "checked_at": "2026-12-23T07:23:29+03:00",
+        "sha256": "e16f74bfab44e417f0577adcc2cbaec780157d619f78ca63b4fc1f457d28d18f",
+        "bytes": 402474
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2850/",
         "form": null,
-        "checked_at": "2026-12-22T19:23:24+03:00",
+        "checked_at": "2026-12-23T07:23:29+03:00",
         "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
         "bytes": 326941
       }
