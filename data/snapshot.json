@@ -14,15 +14,15 @@
           "rank": 1,
           "title": "Зима в Простоквашино",
           "certificate": "111269126",
-          "gross_rub": 232303696,
-          "viewers": 528938
+          "gross_rub": 232302096,
+          "viewers": 528935
         },
         {
           "rank": 2,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 184695793,
-          "viewers": 349376
+          "gross_rub": 184696993,
+          "viewers": 349380
         },
         {
           "rank": 3,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.20"
           },
-          "checked_at": "2026-12-23T07:23:29+03:00",
-          "sha256": "e16f74bfab44e417f0577adcc2cbaec780157d619f78ca63b4fc1f457d28d18f",
-          "bytes": 402474
+          "checked_at": "2026-12-23T13:23:24+03:00",
+          "sha256": "e3055049223ad982da70af437bc0b3a29ed9fb67dd4df5c5204730a6b7367295",
+          "bytes": 402518
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2850/",
           "form": null,
-          "checked_at": "2026-12-23T07:23:29+03:00",
+          "checked_at": "2026-12-23T13:23:24+03:00",
           "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
           "bytes": 326941
         }
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.16"
           },
-          "checked_at": "2026-12-23T07:23:29+03:00",
-          "sha256": "e25c6235b5e53e9ad4f007be80feb57c5c11511e5c151df0fd2a6b6da483a286",
-          "bytes": 405795
+          "checked_at": "2026-12-23T13:23:24+03:00",
+          "sha256": "df49989b939576274a90c3065b80905e009ec19b408a758ed5cf011a59207154",
+          "bytes": 405838
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2849/",
           "form": null,
-          "checked_at": "2026-12-23T07:23:29+03:00",
+          "checked_at": "2026-12-23T13:23:24+03:00",
           "sha256": "d0a16bcd6f7034ccac6fce6ce31253a76d26679a5a6635545c56c5e7b7a21f64",
           "bytes": 569841
         }
@@ -1951,15 +1951,15 @@
         "rank": 1,
         "title": "Зима в Простоквашино",
         "certificate": "111269126",
-        "gross_rub": 232303696,
-        "viewers": 528938
+        "gross_rub": 232302096,
+        "viewers": 528935
       },
       {
         "rank": 2,
         "title": "Ёлки 13",
         "certificate": "111268926",
-        "gross_rub": 184695793,
-        "viewers": 349376
+        "gross_rub": 184696993,
+        "viewers": 349380
       },
       {
         "rank": 3,
@@ -1991,14 +1991,14 @@
           "periodStart": "2026.12.17",
           "periodEnd": "2026.12.20"
         },
-        "checked_at": "2026-12-23T07:23:29+03:00",
-        "sha256": "e16f74bfab44e417f0577adcc2cbaec780157d619f78ca63b4fc1f457d28d18f",
-        "bytes": 402474
+        "checked_at": "2026-12-23T13:23:24+03:00",
+        "sha256": "e3055049223ad982da70af437bc0b3a29ed9fb67dd4df5c5204730a6b7367295",
+        "bytes": 402518
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2850/",
         "form": null,
-        "checked_at": "2026-12-23T07:23:29+03:00",
+        "checked_at": "2026-12-23T13:23:24+03:00",
         "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
         "bytes": 326941
       }
