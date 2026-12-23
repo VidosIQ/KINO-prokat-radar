@@ -14,8 +14,8 @@
           "rank": 1,
           "title": "Зима в Простоквашино",
           "certificate": "111269126",
-          "gross_rub": 232302096,
-          "viewers": 528935
+          "gross_rub": 232303216,
+          "viewers": 528939
         },
         {
           "rank": 2,
@@ -28,15 +28,15 @@
           "rank": 3,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 87698004,
-          "viewers": 137223
+          "gross_rub": 87695184,
+          "viewers": 137220
         },
         {
           "rank": 4,
           "title": "Три богатыря и Гуси-лебеди",
           "certificate": "114269326",
-          "gross_rub": 81308291,
-          "viewers": 187025
+          "gross_rub": 81309431,
+          "viewers": 187030
         },
         {
           "rank": 5,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.20"
           },
-          "checked_at": "2026-12-23T13:23:24+03:00",
-          "sha256": "e3055049223ad982da70af437bc0b3a29ed9fb67dd4df5c5204730a6b7367295",
-          "bytes": 402518
+          "checked_at": "2026-12-23T19:23:29+03:00",
+          "sha256": "0720d4a4b90dae5db6f62d351c4c893dd561307caff388721b722ba8aa3fffb7",
+          "bytes": 402531
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2850/",
           "form": null,
-          "checked_at": "2026-12-23T13:23:24+03:00",
+          "checked_at": "2026-12-23T19:23:29+03:00",
           "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
           "bytes": 326941
         }
@@ -80,7 +80,7 @@
           "rank": 1,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 290493726,
+          "gross_rub": 290493176,
           "viewers": 599746
         },
         {
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.16"
           },
-          "checked_at": "2026-12-23T13:23:24+03:00",
-          "sha256": "df49989b939576274a90c3065b80905e009ec19b408a758ed5cf011a59207154",
-          "bytes": 405838
+          "checked_at": "2026-12-23T19:23:29+03:00",
+          "sha256": "da13440723520e9bc410cffedff936933be318031c87f49cca208dbbc1a2e61b",
+          "bytes": 405843
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2849/",
           "form": null,
-          "checked_at": "2026-12-23T13:23:24+03:00",
+          "checked_at": "2026-12-23T19:23:29+03:00",
           "sha256": "d0a16bcd6f7034ccac6fce6ce31253a76d26679a5a6635545c56c5e7b7a21f64",
           "bytes": 569841
         }
@@ -739,7 +739,7 @@
             "checked_date": "2026-12-23",
             "evidence_file": "critics-empire.html",
             "last_attempt": "2026-12-23",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
           },
           "filmru_editor": {
@@ -803,7 +803,7 @@
             "value": 8.2,
             "scale": 10,
             "url": "https://www.film.ru/movies/bitva-motorov",
-            "count": 387,
+            "count": 388,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-23",
@@ -822,7 +822,7 @@
             "checked_date": "2026-12-23",
             "evidence_file": "critics-motors.html",
             "last_attempt": "2026-12-23",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
           },
           "filmru_editor": {
@@ -905,7 +905,7 @@
             "checked_date": "2026-12-23",
             "evidence_file": "critics-penguin.html",
             "last_attempt": "2026-12-23",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
           },
           "filmru_editor": {
@@ -988,7 +988,7 @@
             "checked_date": "2026-12-23",
             "evidence_file": "critics-wicker.html",
             "last_attempt": "2026-12-23",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "timed out"
           },
           "filmru_editor": {
@@ -1071,7 +1071,7 @@
             "checked_date": "2026-12-23",
             "evidence_file": "critics-psycho.html",
             "last_attempt": "2026-12-23",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
           },
           "filmru_editor": {
@@ -1951,8 +1951,8 @@
         "rank": 1,
         "title": "Зима в Простоквашино",
         "certificate": "111269126",
-        "gross_rub": 232302096,
-        "viewers": 528935
+        "gross_rub": 232303216,
+        "viewers": 528939
       },
       {
         "rank": 2,
@@ -1965,15 +1965,15 @@
         "rank": 3,
         "title": "Голодные игры: Рассвет Жатвы",
         "certificate": "121269926",
-        "gross_rub": 87698004,
-        "viewers": 137223
+        "gross_rub": 87695184,
+        "viewers": 137220
       },
       {
         "rank": 4,
         "title": "Три богатыря и Гуси-лебеди",
         "certificate": "114269326",
-        "gross_rub": 81308291,
-        "viewers": 187025
+        "gross_rub": 81309431,
+        "viewers": 187030
       },
       {
         "rank": 5,
@@ -1991,14 +1991,14 @@
           "periodStart": "2026.12.17",
           "periodEnd": "2026.12.20"
         },
-        "checked_at": "2026-12-23T13:23:24+03:00",
-        "sha256": "e3055049223ad982da70af437bc0b3a29ed9fb67dd4df5c5204730a6b7367295",
-        "bytes": 402518
+        "checked_at": "2026-12-23T19:23:29+03:00",
+        "sha256": "0720d4a4b90dae5db6f62d351c4c893dd561307caff388721b722ba8aa3fffb7",
+        "bytes": 402531
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2850/",
         "form": null,
-        "checked_at": "2026-12-23T13:23:24+03:00",
+        "checked_at": "2026-12-23T19:23:29+03:00",
         "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
         "bytes": 326941
       }
