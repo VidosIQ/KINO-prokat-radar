@@ -14,15 +14,15 @@
           "rank": 1,
           "title": "Зима в Простоквашино",
           "certificate": "111269126",
-          "gross_rub": 232303216,
-          "viewers": 528939
+          "gross_rub": 232333816,
+          "viewers": 529007
         },
         {
           "rank": 2,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 184696993,
-          "viewers": 349380
+          "gross_rub": 184712293,
+          "viewers": 349414
         },
         {
           "rank": 3,
@@ -35,8 +35,8 @@
           "rank": 4,
           "title": "Три богатыря и Гуси-лебеди",
           "certificate": "114269326",
-          "gross_rub": 81309431,
-          "viewers": 187030
+          "gross_rub": 81313031,
+          "viewers": 187038
         },
         {
           "rank": 5,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.20"
           },
-          "checked_at": "2026-12-24T07:23:29+03:00",
-          "sha256": "d259d464432aaaf5f1312c2a271728adacb0d59ff0d6209a0806aefbb4045021",
-          "bytes": 402497
+          "checked_at": "2026-12-24T13:23:24+03:00",
+          "sha256": "e5067f07e0ab3ed618342b8c2e93da01d40a0f5c02c79611f6c27db17b7ef48a",
+          "bytes": 402507
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2850/",
           "form": null,
-          "checked_at": "2026-12-24T07:23:29+03:00",
+          "checked_at": "2026-12-24T13:23:24+03:00",
           "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
           "bytes": 326941
         }
@@ -94,8 +94,8 @@
           "rank": 3,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 53972256,
-          "viewers": 116891
+          "gross_rub": 53971156,
+          "viewers": 116889
         },
         {
           "rank": 4,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.16"
           },
-          "checked_at": "2026-12-24T07:23:29+03:00",
-          "sha256": "2a518abc5b2a26852501bd93a32068085345add8f9b913e8416137af366bd7e0",
-          "bytes": 405804
+          "checked_at": "2026-12-24T13:23:24+03:00",
+          "sha256": "13baf8dc209fdff4c34acaaa7ba92f84e1560c971de6ce50b84d5eec582f629d",
+          "bytes": 405808
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2849/",
           "form": null,
-          "checked_at": "2026-12-24T07:23:29+03:00",
+          "checked_at": "2026-12-24T13:23:24+03:00",
           "sha256": "d0a16bcd6f7034ccac6fce6ce31253a76d26679a5a6635545c56c5e7b7a21f64",
           "bytes": 569841
         }
@@ -822,8 +822,8 @@
             "checked_date": "2026-12-24",
             "evidence_file": "critics-motors.html",
             "last_attempt": "2026-12-24",
-            "refresh_status": "ok",
-            "refresh_error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+            "refresh_status": "unavailable",
+            "refresh_error": "<urlopen error [Errno 104] Connection reset by peer>"
           },
           "filmru_editor": {
             "value": 7.0,
@@ -905,8 +905,8 @@
             "checked_date": "2026-12-24",
             "evidence_file": "critics-penguin.html",
             "last_attempt": "2026-12-24",
-            "refresh_status": "ok",
-            "refresh_error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+            "refresh_status": "unavailable",
+            "refresh_error": "<urlopen error [Errno 111] Connection refused>"
           },
           "filmru_editor": {
             "value": null,
@@ -988,8 +988,8 @@
             "checked_date": "2026-12-24",
             "evidence_file": "critics-wicker.html",
             "last_attempt": "2026-12-24",
-            "refresh_status": "ok",
-            "refresh_error": "timed out"
+            "refresh_status": "unavailable",
+            "refresh_error": "<urlopen error [Errno 111] Connection refused>"
           },
           "filmru_editor": {
             "value": 7.0,
@@ -1951,15 +1951,15 @@
         "rank": 1,
         "title": "Зима в Простоквашино",
         "certificate": "111269126",
-        "gross_rub": 232303216,
-        "viewers": 528939
+        "gross_rub": 232333816,
+        "viewers": 529007
       },
       {
         "rank": 2,
         "title": "Ёлки 13",
         "certificate": "111268926",
-        "gross_rub": 184696993,
-        "viewers": 349380
+        "gross_rub": 184712293,
+        "viewers": 349414
       },
       {
         "rank": 3,
@@ -1972,8 +1972,8 @@
         "rank": 4,
         "title": "Три богатыря и Гуси-лебеди",
         "certificate": "114269326",
-        "gross_rub": 81309431,
-        "viewers": 187030
+        "gross_rub": 81313031,
+        "viewers": 187038
       },
       {
         "rank": 5,
@@ -1991,14 +1991,14 @@
           "periodStart": "2026.12.17",
           "periodEnd": "2026.12.20"
         },
-        "checked_at": "2026-12-24T07:23:29+03:00",
-        "sha256": "d259d464432aaaf5f1312c2a271728adacb0d59ff0d6209a0806aefbb4045021",
-        "bytes": 402497
+        "checked_at": "2026-12-24T13:23:24+03:00",
+        "sha256": "e5067f07e0ab3ed618342b8c2e93da01d40a0f5c02c79611f6c27db17b7ef48a",
+        "bytes": 402507
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2850/",
         "form": null,
-        "checked_at": "2026-12-24T07:23:29+03:00",
+        "checked_at": "2026-12-24T13:23:24+03:00",
         "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
         "bytes": 326941
       }
