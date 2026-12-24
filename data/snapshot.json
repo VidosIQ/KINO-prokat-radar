@@ -739,8 +739,8 @@
             "checked_date": "2026-12-24",
             "evidence_file": "critics-empire.html",
             "last_attempt": "2026-12-24",
-            "refresh_status": "ok",
-            "refresh_error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+            "refresh_status": "unavailable",
+            "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
             "value": null,
@@ -823,7 +823,7 @@
             "evidence_file": "critics-motors.html",
             "last_attempt": "2026-12-24",
             "refresh_status": "unavailable",
-            "refresh_error": "<urlopen error [Errno 104] Connection reset by peer>"
+            "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
             "value": 7.0,
@@ -906,7 +906,7 @@
             "evidence_file": "critics-penguin.html",
             "last_attempt": "2026-12-24",
             "refresh_status": "unavailable",
-            "refresh_error": "<urlopen error [Errno 111] Connection refused>"
+            "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
             "value": null,
@@ -989,7 +989,7 @@
             "evidence_file": "critics-wicker.html",
             "last_attempt": "2026-12-24",
             "refresh_status": "unavailable",
-            "refresh_error": "<urlopen error [Errno 111] Connection refused>"
+            "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
             "value": 7.0,
@@ -1071,8 +1071,8 @@
             "checked_date": "2026-12-24",
             "evidence_file": "critics-psycho.html",
             "last_attempt": "2026-12-24",
-            "refresh_status": "ok",
-            "refresh_error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+            "refresh_status": "unavailable",
+            "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
             "value": 7.0,
