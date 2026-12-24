@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-12-23",
+  "checked_date": "2026-12-24",
   "periods": {
     "weekend": {
       "kind": "weekend",
@@ -8,7 +8,7 @@
       "end": "2026-12-20",
       "source_url": "https://www.fond-kino.ru/documents/download/2850/",
       "report_url": "https://www.fond-kino.ru/documents/download/2850/",
-      "checked_date": "2026-12-23",
+      "checked_date": "2026-12-24",
       "records": [
         {
           "rank": 1,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.20"
           },
-          "checked_at": "2026-12-23T19:23:29+03:00",
-          "sha256": "0720d4a4b90dae5db6f62d351c4c893dd561307caff388721b722ba8aa3fffb7",
-          "bytes": 402531
+          "checked_at": "2026-12-24T07:23:29+03:00",
+          "sha256": "d259d464432aaaf5f1312c2a271728adacb0d59ff0d6209a0806aefbb4045021",
+          "bytes": 402497
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2850/",
           "form": null,
-          "checked_at": "2026-12-23T19:23:29+03:00",
+          "checked_at": "2026-12-24T07:23:29+03:00",
           "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
           "bytes": 326941
         }
@@ -74,7 +74,7 @@
       "end": "2026-12-16",
       "source_url": "https://www.fond-kino.ru/documents/download/2849/",
       "report_url": "https://www.fond-kino.ru/documents/download/2849/",
-      "checked_date": "2026-12-23",
+      "checked_date": "2026-12-24",
       "records": [
         {
           "rank": 1,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.16"
           },
-          "checked_at": "2026-12-23T19:23:29+03:00",
-          "sha256": "da13440723520e9bc410cffedff936933be318031c87f49cca208dbbc1a2e61b",
-          "bytes": 405843
+          "checked_at": "2026-12-24T07:23:29+03:00",
+          "sha256": "2a518abc5b2a26852501bd93a32068085345add8f9b913e8416137af366bd7e0",
+          "bytes": 405804
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2849/",
           "form": null,
-          "checked_at": "2026-12-23T19:23:29+03:00",
+          "checked_at": "2026-12-24T07:23:29+03:00",
           "sha256": "d0a16bcd6f7034ccac6fce6ce31253a76d26679a5a6635545c56c5e7b7a21f64",
           "bytes": 569841
         }
@@ -1065,7 +1065,7 @@
             "value": 70,
             "scale": 100,
             "url": "https://kritikanstvo.ru/movies/victorianpsycho/",
-            "count": 13,
+            "count": 14,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-24",
@@ -1945,7 +1945,7 @@
     "end": "2026-12-20",
     "source_url": "https://www.fond-kino.ru/documents/download/2850/",
     "report_url": "https://www.fond-kino.ru/documents/download/2850/",
-    "checked_date": "2026-12-23",
+    "checked_date": "2026-12-24",
     "records": [
       {
         "rank": 1,
@@ -1991,14 +1991,14 @@
           "periodStart": "2026.12.17",
           "periodEnd": "2026.12.20"
         },
-        "checked_at": "2026-12-23T19:23:29+03:00",
-        "sha256": "0720d4a4b90dae5db6f62d351c4c893dd561307caff388721b722ba8aa3fffb7",
-        "bytes": 402531
+        "checked_at": "2026-12-24T07:23:29+03:00",
+        "sha256": "d259d464432aaaf5f1312c2a271728adacb0d59ff0d6209a0806aefbb4045021",
+        "bytes": 402497
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2850/",
         "form": null,
-        "checked_at": "2026-12-23T19:23:29+03:00",
+        "checked_at": "2026-12-24T07:23:29+03:00",
         "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
         "bytes": 326941
       }
