@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-24T14:36:52+03:00",
-  "new_report": false,
+  "checked_at": "2026-12-24T19:23:42+03:00",
+  "new_report": true,
   "reports": {
     "weekend": {
       "kind": "weekend",
@@ -21,51 +21,85 @@
     {
       "url": "https://www.fond-kino.ru/pages/otraslevaa-analitika/",
       "form": null,
-      "checked_at": "2026-12-24T14:36:52+03:00",
-      "sha256": "5a2de9cbbc3bebc40eee4eb40f3d979b4d0dc3b3248d6bbf9bb3a4b54818a8ff",
+      "checked_at": "2026-12-24T19:23:42+03:00",
+      "sha256": "2708173a3018516308a9caca63108418b07870cc05528a97ce4496d5e1f946ec",
       "bytes": 17488
+    },
+    {
+      "url": "https://ekinobilet.fond-kino.ru/ekb/top-films/",
+      "form": {
+        "periodStart": "2026.12.17",
+        "periodEnd": "2026.12.20"
+      },
+      "checked_at": "2026-12-24T19:23:42+03:00",
+      "sha256": "d2d9a4bb8e1908d28b323a2c8a224123537db0ebdc30b3dfc181017b1626d492",
+      "bytes": 402558
+    },
+    {
+      "url": "https://www.fond-kino.ru/documents/download/2850/",
+      "form": null,
+      "checked_at": "2026-12-24T19:23:42+03:00",
+      "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
+      "bytes": 326941
+    },
+    {
+      "url": "https://ekinobilet.fond-kino.ru/ekb/top-films/",
+      "form": {
+        "periodStart": "2026.12.10",
+        "periodEnd": "2026.12.16"
+      },
+      "checked_at": "2026-12-24T19:23:42+03:00",
+      "sha256": "04fcf7195bc6e6850c8471cc98e345710dc31b684d86a44f3e7bbaecfbfa506a",
+      "bytes": 405850
+    },
+    {
+      "url": "https://www.fond-kino.ru/documents/download/2849/",
+      "form": null,
+      "checked_at": "2026-12-24T19:23:42+03:00",
+      "sha256": "d0a16bcd6f7034ccac6fce6ce31253a76d26679a5a6635545c56c5e7b7a21f64",
+      "bytes": 569841
     },
     {
       "url": "https://www.film.ru/movies/rozhdenie-imperii",
       "form": null,
-      "checked_at": "2026-12-24T14:36:52+03:00",
-      "sha256": "285a646d5e6c2e2a7cbc9a650363cc2050017fa8124f0ab843c5eb901a1545b6",
-      "bytes": 152480
+      "checked_at": "2026-12-24T19:23:42+03:00",
+      "sha256": "da512b3a259cc3fd781fd8ace97c568c70c9524d726439cd84ae35e236328c04",
+      "bytes": 153081
     },
     {
       "url": "https://www.film.ru/movies/bitva-motorov",
       "form": null,
-      "checked_at": "2026-12-24T14:36:52+03:00",
-      "sha256": "eecfc667cfef372d31355da5a0700460ac8d00dfbc07212744462913dae1b5b6",
-      "bytes": 163419
+      "checked_at": "2026-12-24T19:23:42+03:00",
+      "sha256": "deab87bc9ef3bc718a7fd050be9480e21304757c6502ef8632870134311ea983",
+      "bytes": 164153
     },
     {
       "url": "https://www.film.ru/movies/priklyucheniya-pingvinenka",
       "form": null,
-      "checked_at": "2026-12-24T14:36:52+03:00",
-      "sha256": "ea807612911ae9a73d9922c4885a5658abaaf2a3580d7a685bff577df55f64c1",
-      "bytes": 126932
+      "checked_at": "2026-12-24T19:23:42+03:00",
+      "sha256": "7e06179781c8c9ca16ce37028e9766a743d7b61b7fbc5f79b3cd8a09a46319e9",
+      "bytes": 127700
     },
     {
       "url": "https://www.film.ru/movies/pletyonyy-muzh",
       "form": null,
-      "checked_at": "2026-12-24T14:36:52+03:00",
-      "sha256": "22545a2748535b081de69354e59b4cd85ad74aaf5de347f860c9f407fec40e33",
-      "bytes": 176091
+      "checked_at": "2026-12-24T19:23:42+03:00",
+      "sha256": "5854cc514860b3092ab4a2e0a51945ae7a72bc0d6f1f6ae518603cc08ecb83ec",
+      "bytes": 176775
     },
     {
       "url": "https://www.film.ru/movies/psihopatka",
       "form": null,
-      "checked_at": "2026-12-24T14:36:52+03:00",
-      "sha256": "436a7128656955a25c7bf09b79f1c699a7f0a2540d46f728551a10ecd2d10423",
-      "bytes": 153111
+      "checked_at": "2026-12-24T19:23:42+03:00",
+      "sha256": "1cfddd3bb83668d252b949eac29c776ceebba757a3a0f28805cc0c51544019cc",
+      "bytes": 153717
     },
     {
       "url": "https://www.kinometro.ru/box/show/region/ruonly/",
       "form": null,
-      "checked_at": "2026-12-24T14:36:52+03:00",
-      "sha256": "446cb5a36180e8676c3671ed2d7def7e31efce58ce98b7f4c90c8f7979722661",
-      "bytes": 66427
+      "checked_at": "2026-12-24T19:23:42+03:00",
+      "sha256": "f5bd1e1b8b969f06c9a120ec7becce88453838907fa4a02f2f3c4876cbdd07a9",
+      "bytes": 66435
     }
   ]
 }

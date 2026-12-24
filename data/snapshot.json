@@ -21,8 +21,8 @@
           "rank": 2,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 184712293,
-          "viewers": 349414
+          "gross_rub": 184660813,
+          "viewers": 349336
         },
         {
           "rank": 3,
@@ -35,8 +35,8 @@
           "rank": 4,
           "title": "Три богатыря и Гуси-лебеди",
           "certificate": "114269326",
-          "gross_rub": 81313031,
-          "viewers": 187038
+          "gross_rub": 81313341,
+          "viewers": 187039
         },
         {
           "rank": 5,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.20"
           },
-          "checked_at": "2026-12-24T13:23:24+03:00",
-          "sha256": "e5067f07e0ab3ed618342b8c2e93da01d40a0f5c02c79611f6c27db17b7ef48a",
-          "bytes": 402507
+          "checked_at": "2026-12-24T19:23:42+03:00",
+          "sha256": "d2d9a4bb8e1908d28b323a2c8a224123537db0ebdc30b3dfc181017b1626d492",
+          "bytes": 402558
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2850/",
           "form": null,
-          "checked_at": "2026-12-24T13:23:24+03:00",
+          "checked_at": "2026-12-24T19:23:42+03:00",
           "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
           "bytes": 326941
         }
@@ -80,22 +80,22 @@
           "rank": 1,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 290493176,
+          "gross_rub": 290493045,
           "viewers": 599746
         },
         {
           "rank": 2,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 191590827,
-          "viewers": 322421
+          "gross_rub": 191591627,
+          "viewers": 322425
         },
         {
           "rank": 3,
           "title": "Очень сказочные дела (Прокатная версия)",
           "certificate": "111276226",
-          "gross_rub": 53971156,
-          "viewers": 116889
+          "gross_rub": 53971956,
+          "viewers": 116893
         },
         {
           "rank": 4,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.10",
             "periodEnd": "2026.12.16"
           },
-          "checked_at": "2026-12-24T13:23:24+03:00",
-          "sha256": "13baf8dc209fdff4c34acaaa7ba92f84e1560c971de6ce50b84d5eec582f629d",
-          "bytes": 405808
+          "checked_at": "2026-12-24T19:23:42+03:00",
+          "sha256": "04fcf7195bc6e6850c8471cc98e345710dc31b684d86a44f3e7bbaecfbfa506a",
+          "bytes": 405850
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2849/",
           "form": null,
-          "checked_at": "2026-12-24T13:23:24+03:00",
+          "checked_at": "2026-12-24T19:23:42+03:00",
           "sha256": "d0a16bcd6f7034ccac6fce6ce31253a76d26679a5a6635545c56c5e7b7a21f64",
           "bytes": 569841
         }
@@ -966,10 +966,10 @@
             "refresh_status": "saved_snapshot"
           },
           "filmru_users": {
-            "value": 7.2,
+            "value": 7.3,
             "scale": 10,
             "url": "https://www.film.ru/movies/pletyonyy-muzh",
-            "count": 67,
+            "count": 68,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-24",
@@ -1958,8 +1958,8 @@
         "rank": 2,
         "title": "Ёлки 13",
         "certificate": "111268926",
-        "gross_rub": 184712293,
-        "viewers": 349414
+        "gross_rub": 184660813,
+        "viewers": 349336
       },
       {
         "rank": 3,
@@ -1972,8 +1972,8 @@
         "rank": 4,
         "title": "Три богатыря и Гуси-лебеди",
         "certificate": "114269326",
-        "gross_rub": 81313031,
-        "viewers": 187038
+        "gross_rub": 81313341,
+        "viewers": 187039
       },
       {
         "rank": 5,
@@ -1991,14 +1991,14 @@
           "periodStart": "2026.12.17",
           "periodEnd": "2026.12.20"
         },
-        "checked_at": "2026-12-24T13:23:24+03:00",
-        "sha256": "e5067f07e0ab3ed618342b8c2e93da01d40a0f5c02c79611f6c27db17b7ef48a",
-        "bytes": 402507
+        "checked_at": "2026-12-24T19:23:42+03:00",
+        "sha256": "d2d9a4bb8e1908d28b323a2c8a224123537db0ebdc30b3dfc181017b1626d492",
+        "bytes": 402558
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2850/",
         "form": null,
-        "checked_at": "2026-12-24T13:23:24+03:00",
+        "checked_at": "2026-12-24T19:23:42+03:00",
         "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
         "bytes": 326941
       }
