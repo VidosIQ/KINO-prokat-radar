@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-12-25",
+  "checked_date": "2026-12-26",
   "periods": {
     "weekend": {
       "kind": "weekend",
@@ -8,7 +8,7 @@
       "end": "2026-12-20",
       "source_url": "https://www.fond-kino.ru/documents/download/2850/",
       "report_url": "https://www.fond-kino.ru/documents/download/2850/",
-      "checked_date": "2026-12-25",
+      "checked_date": "2026-12-26",
       "records": [
         {
           "rank": 1,
@@ -35,15 +35,15 @@
           "rank": 4,
           "title": "Три богатыря и Гуси-лебеди",
           "certificate": "114269326",
-          "gross_rub": 81313341,
-          "viewers": 187039
+          "gross_rub": 81311716,
+          "viewers": 187036
         },
         {
           "rank": 5,
           "title": "Три кота. Дальние страны",
           "certificate": "114272126",
-          "gross_rub": 41053541,
-          "viewers": 100572
+          "gross_rub": 41052316,
+          "viewers": 100569
         }
       ],
       "coverage_count": 100,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.20"
           },
-          "checked_at": "2026-12-25T19:23:33+03:00",
-          "sha256": "103e2af8d82788874d6f42c072ed9c648e76e95869e40d9bd5db473887669c31",
-          "bytes": 402580
+          "checked_at": "2026-12-26T07:23:31+03:00",
+          "sha256": "304fa919ea46a56827a49b238e2d0db16176d4158771ad587cb4f62d15339955",
+          "bytes": 402589
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2850/",
           "form": null,
-          "checked_at": "2026-12-25T19:23:33+03:00",
+          "checked_at": "2026-12-26T07:23:31+03:00",
           "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
           "bytes": 326941
         }
@@ -74,7 +74,7 @@
       "end": "2026-12-23",
       "source_url": "https://www.fond-kino.ru/documents/download/2853/",
       "report_url": "https://www.fond-kino.ru/documents/download/2853/",
-      "checked_date": "2026-12-25",
+      "checked_date": "2026-12-26",
       "records": [
         {
           "rank": 1,
@@ -87,29 +87,29 @@
           "rank": 2,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 243920023,
-          "viewers": 485357
+          "gross_rub": 243915319,
+          "viewers": 485349
         },
         {
           "rank": 3,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 115900349,
-          "viewers": 195767
+          "gross_rub": 115897869,
+          "viewers": 195763
         },
         {
           "rank": 4,
           "title": "Три богатыря и Гуси-лебеди",
           "certificate": "114269326",
-          "gross_rub": 101365431,
-          "viewers": 241463
+          "gross_rub": 101363806,
+          "viewers": 241460
         },
         {
           "rank": 5,
           "title": "Три кота. Дальние страны",
           "certificate": "114272126",
-          "gross_rub": 48364455,
-          "viewers": 121650
+          "gross_rub": 48362530,
+          "viewers": 121645
         }
       ],
       "coverage_count": 100,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.23"
           },
-          "checked_at": "2026-12-25T19:23:33+03:00",
-          "sha256": "659cf3d26b52d628a0fa54153fa2164172e2bae9e8e6907a00bba1e194059c63",
-          "bytes": 402716
+          "checked_at": "2026-12-26T07:23:31+03:00",
+          "sha256": "9012ad448b718ea2ac04e56f78d805beee5db0b384e662f41f50a7450dd63f2e",
+          "bytes": 402724
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2853/",
           "form": null,
-          "checked_at": "2026-12-25T19:23:33+03:00",
+          "checked_at": "2026-12-26T07:23:31+03:00",
           "sha256": "335a664ad370cc19430d501b607a6e0e69d8003069018f578e044411db00414e",
           "bytes": 575390
         }
@@ -971,7 +971,7 @@
             "value": 7.3,
             "scale": 10,
             "url": "https://www.film.ru/movies/pletyonyy-muzh",
-            "count": 70,
+            "count": 71,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-26",
@@ -1947,7 +1947,7 @@
     "end": "2026-12-20",
     "source_url": "https://www.fond-kino.ru/documents/download/2850/",
     "report_url": "https://www.fond-kino.ru/documents/download/2850/",
-    "checked_date": "2026-12-25",
+    "checked_date": "2026-12-26",
     "records": [
       {
         "rank": 1,
@@ -1974,15 +1974,15 @@
         "rank": 4,
         "title": "Три богатыря и Гуси-лебеди",
         "certificate": "114269326",
-        "gross_rub": 81313341,
-        "viewers": 187039
+        "gross_rub": 81311716,
+        "viewers": 187036
       },
       {
         "rank": 5,
         "title": "Три кота. Дальние страны",
         "certificate": "114272126",
-        "gross_rub": 41053541,
-        "viewers": 100572
+        "gross_rub": 41052316,
+        "viewers": 100569
       }
     ],
     "coverage_count": 100,
@@ -1993,14 +1993,14 @@
           "periodStart": "2026.12.17",
           "periodEnd": "2026.12.20"
         },
-        "checked_at": "2026-12-25T19:23:33+03:00",
-        "sha256": "103e2af8d82788874d6f42c072ed9c648e76e95869e40d9bd5db473887669c31",
-        "bytes": 402580
+        "checked_at": "2026-12-26T07:23:31+03:00",
+        "sha256": "304fa919ea46a56827a49b238e2d0db16176d4158771ad587cb4f62d15339955",
+        "bytes": 402589
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2850/",
         "form": null,
-        "checked_at": "2026-12-25T19:23:33+03:00",
+        "checked_at": "2026-12-26T07:23:31+03:00",
         "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
         "bytes": 326941
       }
