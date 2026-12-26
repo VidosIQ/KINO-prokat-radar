@@ -21,15 +21,15 @@
           "rank": 2,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 184661363,
-          "viewers": 349338
+          "gross_rub": 184658723,
+          "viewers": 349335
         },
         {
           "rank": 3,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 87967732,
-          "viewers": 137333
+          "gross_rub": 87966982,
+          "viewers": 137332
         },
         {
           "rank": 4,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.20"
           },
-          "checked_at": "2026-12-26T13:23:22+03:00",
-          "sha256": "8ee4ea43196e5ea6aab1648385f219977e36c6eff0793e0c166e7585bf7d3f79",
-          "bytes": 402593
+          "checked_at": "2026-12-26T19:23:28+03:00",
+          "sha256": "9d28f2ec9d52e199ec425e008a5c59a2c2f0187ed6229dea76d7c0f188306d18",
+          "bytes": 402598
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2850/",
           "form": null,
-          "checked_at": "2026-12-26T13:23:22+03:00",
+          "checked_at": "2026-12-26T19:23:28+03:00",
           "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
           "bytes": 326941
         }
@@ -87,15 +87,15 @@
           "rank": 2,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 243915319,
-          "viewers": 485349
+          "gross_rub": 243912679,
+          "viewers": 485346
         },
         {
           "rank": 3,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 115897869,
-          "viewers": 195763
+          "gross_rub": 115897119,
+          "viewers": 195762
         },
         {
           "rank": 4,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.23"
           },
-          "checked_at": "2026-12-26T13:23:22+03:00",
-          "sha256": "38a290e37ce6d2be70e39bb021fdd7ea1f7f06d17267149ac7aaeec03871811b",
-          "bytes": 402728
+          "checked_at": "2026-12-26T19:23:28+03:00",
+          "sha256": "839210a3312802d656338beb5c97c4a4bc713846bf24bc81e79f2016b454f64c",
+          "bytes": 402733
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2853/",
           "form": null,
-          "checked_at": "2026-12-26T13:23:22+03:00",
+          "checked_at": "2026-12-26T19:23:28+03:00",
           "sha256": "335a664ad370cc19430d501b607a6e0e69d8003069018f578e044411db00414e",
           "bytes": 575390
         }
@@ -1960,15 +1960,15 @@
         "rank": 2,
         "title": "Ёлки 13",
         "certificate": "111268926",
-        "gross_rub": 184661363,
-        "viewers": 349338
+        "gross_rub": 184658723,
+        "viewers": 349335
       },
       {
         "rank": 3,
         "title": "Голодные игры: Рассвет Жатвы",
         "certificate": "121269926",
-        "gross_rub": 87967732,
-        "viewers": 137333
+        "gross_rub": 87966982,
+        "viewers": 137332
       },
       {
         "rank": 4,
@@ -1993,14 +1993,14 @@
           "periodStart": "2026.12.17",
           "periodEnd": "2026.12.20"
         },
-        "checked_at": "2026-12-26T13:23:22+03:00",
-        "sha256": "8ee4ea43196e5ea6aab1648385f219977e36c6eff0793e0c166e7585bf7d3f79",
-        "bytes": 402593
+        "checked_at": "2026-12-26T19:23:28+03:00",
+        "sha256": "9d28f2ec9d52e199ec425e008a5c59a2c2f0187ed6229dea76d7c0f188306d18",
+        "bytes": 402598
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2850/",
         "form": null,
-        "checked_at": "2026-12-26T13:23:22+03:00",
+        "checked_at": "2026-12-26T19:23:28+03:00",
         "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
         "bytes": 326941
       }
