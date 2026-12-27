@@ -14,8 +14,8 @@
           "rank": 1,
           "title": "Зима в Простоквашино",
           "certificate": "111269126",
-          "gross_rub": 232358216,
-          "viewers": 529076
+          "gross_rub": 232357916,
+          "viewers": 529075
         },
         {
           "rank": 2,
@@ -35,8 +35,8 @@
           "rank": 4,
           "title": "Три богатыря и Гуси-лебеди",
           "certificate": "114269326",
-          "gross_rub": 81311716,
-          "viewers": 187036
+          "gross_rub": 81311116,
+          "viewers": 187034
         },
         {
           "rank": 5,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.20"
           },
-          "checked_at": "2026-12-27T07:23:23+03:00",
-          "sha256": "59c548b35eaa05375e4ba0e69e63a16de8c39167fe33021f3182b6c97c97d69c",
-          "bytes": 402607
+          "checked_at": "2026-12-27T13:23:25+03:00",
+          "sha256": "b28afc2bf712a40238db9f0e88da39153d3027f4fde28d9c525c2e7ea843537c",
+          "bytes": 402606
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2850/",
           "form": null,
-          "checked_at": "2026-12-27T07:23:23+03:00",
+          "checked_at": "2026-12-27T13:23:25+03:00",
           "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
           "bytes": 326941
         }
@@ -80,8 +80,8 @@
           "rank": 1,
           "title": "Зима в Простоквашино",
           "certificate": "111269126",
-          "gross_rub": 276770265,
-          "viewers": 652940
+          "gross_rub": 276767085,
+          "viewers": 652935
         },
         {
           "rank": 2,
@@ -101,8 +101,8 @@
           "rank": 4,
           "title": "Три богатыря и Гуси-лебеди",
           "certificate": "114269326",
-          "gross_rub": 101362108,
-          "viewers": 241454
+          "gross_rub": 101361508,
+          "viewers": 241452
         },
         {
           "rank": 5,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.23"
           },
-          "checked_at": "2026-12-27T07:23:23+03:00",
-          "sha256": "6a93f30f94ecdb151ffe6c8ff3abd76c6fcb05aa9c7d8267bb4536272a2e3f98",
-          "bytes": 402742
+          "checked_at": "2026-12-27T13:23:25+03:00",
+          "sha256": "e0447a7818f919879c41f18cf23b6a77f0b43392f0c2cb7862d5cd754a199cbc",
+          "bytes": 402741
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2853/",
           "form": null,
-          "checked_at": "2026-12-27T07:23:23+03:00",
+          "checked_at": "2026-12-27T13:23:25+03:00",
           "sha256": "335a664ad370cc19430d501b607a6e0e69d8003069018f578e044411db00414e",
           "bytes": 575390
         }
@@ -1064,10 +1064,10 @@
             "refresh_error": "<urlopen error Source request exceeded 75 seconds: https://www.film.ru/movies/psihopatka>"
           },
           "kritikanstvo": {
-            "value": 70,
+            "value": 71,
             "scale": 100,
             "url": "https://kritikanstvo.ru/movies/victorianpsycho/",
-            "count": 14,
+            "count": 15,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-27",
@@ -1953,8 +1953,8 @@
         "rank": 1,
         "title": "Зима в Простоквашино",
         "certificate": "111269126",
-        "gross_rub": 232358216,
-        "viewers": 529076
+        "gross_rub": 232357916,
+        "viewers": 529075
       },
       {
         "rank": 2,
@@ -1974,8 +1974,8 @@
         "rank": 4,
         "title": "Три богатыря и Гуси-лебеди",
         "certificate": "114269326",
-        "gross_rub": 81311716,
-        "viewers": 187036
+        "gross_rub": 81311116,
+        "viewers": 187034
       },
       {
         "rank": 5,
@@ -1993,14 +1993,14 @@
           "periodStart": "2026.12.17",
           "periodEnd": "2026.12.20"
         },
-        "checked_at": "2026-12-27T07:23:23+03:00",
-        "sha256": "59c548b35eaa05375e4ba0e69e63a16de8c39167fe33021f3182b6c97c97d69c",
-        "bytes": 402607
+        "checked_at": "2026-12-27T13:23:25+03:00",
+        "sha256": "b28afc2bf712a40238db9f0e88da39153d3027f4fde28d9c525c2e7ea843537c",
+        "bytes": 402606
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2850/",
         "form": null,
-        "checked_at": "2026-12-27T07:23:23+03:00",
+        "checked_at": "2026-12-27T13:23:25+03:00",
         "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
         "bytes": 326941
       }
