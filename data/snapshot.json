@@ -54,14 +54,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.20"
           },
-          "checked_at": "2026-12-27T13:23:25+03:00",
-          "sha256": "b28afc2bf712a40238db9f0e88da39153d3027f4fde28d9c525c2e7ea843537c",
-          "bytes": 402606
+          "checked_at": "2026-12-27T19:23:24+03:00",
+          "sha256": "075c3f92ca4b3504777ac7032af2fa0126a9b5ae638e793eaa68cd802a709513",
+          "bytes": 402608
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2850/",
           "form": null,
-          "checked_at": "2026-12-27T13:23:25+03:00",
+          "checked_at": "2026-12-27T19:23:24+03:00",
           "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
           "bytes": 326941
         }
@@ -80,22 +80,22 @@
           "rank": 1,
           "title": "Зима в Простоквашино",
           "certificate": "111269126",
-          "gross_rub": 276767085,
-          "viewers": 652935
+          "gross_rub": 276766615,
+          "viewers": 652933
         },
         {
           "rank": 2,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 243912679,
-          "viewers": 485346
+          "gross_rub": 243911819,
+          "viewers": 485344
         },
         {
           "rank": 3,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 115897119,
-          "viewers": 195762
+          "gross_rub": 115896519,
+          "viewers": 195760
         },
         {
           "rank": 4,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.23"
           },
-          "checked_at": "2026-12-27T13:23:25+03:00",
-          "sha256": "e0447a7818f919879c41f18cf23b6a77f0b43392f0c2cb7862d5cd754a199cbc",
-          "bytes": 402741
+          "checked_at": "2026-12-27T19:23:24+03:00",
+          "sha256": "874330aee4b0fa609aba4688fecb03ac90eb1cc148848d9de18aec165748bd24",
+          "bytes": 402743
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2853/",
           "form": null,
-          "checked_at": "2026-12-27T13:23:25+03:00",
+          "checked_at": "2026-12-27T19:23:24+03:00",
           "sha256": "335a664ad370cc19430d501b607a6e0e69d8003069018f578e044411db00414e",
           "bytes": 575390
         }
@@ -805,7 +805,7 @@
             "value": 8.2,
             "scale": 10,
             "url": "https://www.film.ru/movies/bitva-motorov",
-            "count": 389,
+            "count": 391,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-27",
@@ -1993,14 +1993,14 @@
           "periodStart": "2026.12.17",
           "periodEnd": "2026.12.20"
         },
-        "checked_at": "2026-12-27T13:23:25+03:00",
-        "sha256": "b28afc2bf712a40238db9f0e88da39153d3027f4fde28d9c525c2e7ea843537c",
-        "bytes": 402606
+        "checked_at": "2026-12-27T19:23:24+03:00",
+        "sha256": "075c3f92ca4b3504777ac7032af2fa0126a9b5ae638e793eaa68cd802a709513",
+        "bytes": 402608
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2850/",
         "form": null,
-        "checked_at": "2026-12-27T13:23:25+03:00",
+        "checked_at": "2026-12-27T19:23:24+03:00",
         "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
         "bytes": 326941
       }
