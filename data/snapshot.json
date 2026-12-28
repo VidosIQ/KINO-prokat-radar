@@ -14,15 +14,15 @@
           "rank": 1,
           "title": "Зима в Простоквашино",
           "certificate": "111269126",
-          "gross_rub": 232357916,
-          "viewers": 529075
+          "gross_rub": 232357556,
+          "viewers": 529074
         },
         {
           "rank": 2,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 184658723,
-          "viewers": 349335
+          "gross_rub": 184657913,
+          "viewers": 349333
         },
         {
           "rank": 3,
@@ -35,8 +35,8 @@
           "rank": 4,
           "title": "Три богатыря и Гуси-лебеди",
           "certificate": "114269326",
-          "gross_rub": 81311116,
-          "viewers": 187034
+          "gross_rub": 81310856,
+          "viewers": 187033
         },
         {
           "rank": 5,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.20"
           },
-          "checked_at": "2026-12-28T07:23:43+03:00",
-          "sha256": "85006dd289684586896682e5afe029f6513698b0ba656b32643119bf13266f23",
+          "checked_at": "2026-12-28T13:23:24+03:00",
+          "sha256": "3f09c47ecbb90ad48f1e1decc28b3ca4e310024ae45fa1126f6e6ee97a27669c",
           "bytes": 402616
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2850/",
           "form": null,
-          "checked_at": "2026-12-28T07:23:43+03:00",
+          "checked_at": "2026-12-28T13:23:24+03:00",
           "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
           "bytes": 326941
         }
@@ -80,15 +80,15 @@
           "rank": 1,
           "title": "Зима в Простоквашино",
           "certificate": "111269126",
-          "gross_rub": 276766615,
-          "viewers": 652933
+          "gross_rub": 276765755,
+          "viewers": 652931
         },
         {
           "rank": 2,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 243910459,
-          "viewers": 485342
+          "gross_rub": 243909849,
+          "viewers": 485341
         },
         {
           "rank": 3,
@@ -101,8 +101,8 @@
           "rank": 4,
           "title": "Три богатыря и Гуси-лебеди",
           "certificate": "114269326",
-          "gross_rub": 101361008,
-          "viewers": 241451
+          "gross_rub": 101361228,
+          "viewers": 241453
         },
         {
           "rank": 5,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.23"
           },
-          "checked_at": "2026-12-28T07:23:43+03:00",
-          "sha256": "058c4e87c784aa7d6ca056ce553eb8653fb5811ab6116c89475c540e0bb6c84a",
+          "checked_at": "2026-12-28T13:23:24+03:00",
+          "sha256": "d7ce5f983d582c4896d73fa36d646d9468425e04dd58f08216c7d2f6b5c3a52d",
           "bytes": 402752
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2853/",
           "form": null,
-          "checked_at": "2026-12-28T07:23:43+03:00",
+          "checked_at": "2026-12-28T13:23:24+03:00",
           "sha256": "335a664ad370cc19430d501b607a6e0e69d8003069018f578e044411db00414e",
           "bytes": 575390
         }
@@ -738,10 +738,10 @@
             "count": 10,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-27",
+            "checked_date": "2026-12-28",
             "evidence_file": "critics-empire.html",
             "last_attempt": "2026-12-28",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -805,7 +805,7 @@
             "value": 8.2,
             "scale": 10,
             "url": "https://www.film.ru/movies/bitva-motorov",
-            "count": 391,
+            "count": 392,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-28",
@@ -821,10 +821,10 @@
             "count": 24,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-27",
+            "checked_date": "2026-12-28",
             "evidence_file": "critics-motors.html",
             "last_attempt": "2026-12-28",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -904,10 +904,10 @@
             "count": 0,
             "count_label": null,
             "status": "no_reviews",
-            "checked_date": "2026-12-27",
+            "checked_date": "2026-12-28",
             "evidence_file": "critics-penguin.html",
             "last_attempt": "2026-12-28",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -987,10 +987,10 @@
             "count": 26,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-27",
+            "checked_date": "2026-12-28",
             "evidence_file": "critics-wicker.html",
             "last_attempt": "2026-12-28",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -1070,10 +1070,10 @@
             "count": 15,
             "count_label": null,
             "status": "confirmed",
-            "checked_date": "2026-12-27",
+            "checked_date": "2026-12-28",
             "evidence_file": "critics-psycho.html",
             "last_attempt": "2026-12-28",
-            "refresh_status": "unavailable",
+            "refresh_status": "ok",
             "refresh_error": "The read operation timed out"
           },
           "filmru_editor": {
@@ -1953,15 +1953,15 @@
         "rank": 1,
         "title": "Зима в Простоквашино",
         "certificate": "111269126",
-        "gross_rub": 232357916,
-        "viewers": 529075
+        "gross_rub": 232357556,
+        "viewers": 529074
       },
       {
         "rank": 2,
         "title": "Ёлки 13",
         "certificate": "111268926",
-        "gross_rub": 184658723,
-        "viewers": 349335
+        "gross_rub": 184657913,
+        "viewers": 349333
       },
       {
         "rank": 3,
@@ -1974,8 +1974,8 @@
         "rank": 4,
         "title": "Три богатыря и Гуси-лебеди",
         "certificate": "114269326",
-        "gross_rub": 81311116,
-        "viewers": 187034
+        "gross_rub": 81310856,
+        "viewers": 187033
       },
       {
         "rank": 5,
@@ -1993,14 +1993,14 @@
           "periodStart": "2026.12.17",
           "periodEnd": "2026.12.20"
         },
-        "checked_at": "2026-12-28T07:23:43+03:00",
-        "sha256": "85006dd289684586896682e5afe029f6513698b0ba656b32643119bf13266f23",
+        "checked_at": "2026-12-28T13:23:24+03:00",
+        "sha256": "3f09c47ecbb90ad48f1e1decc28b3ca4e310024ae45fa1126f6e6ee97a27669c",
         "bytes": 402616
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2850/",
         "form": null,
-        "checked_at": "2026-12-28T07:23:43+03:00",
+        "checked_at": "2026-12-28T13:23:24+03:00",
         "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
         "bytes": 326941
       }
