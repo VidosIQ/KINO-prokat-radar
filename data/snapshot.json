@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-12-28",
+  "checked_date": "2026-12-29",
   "periods": {
     "weekend": {
       "kind": "weekend",
@@ -8,7 +8,7 @@
       "end": "2026-12-20",
       "source_url": "https://www.fond-kino.ru/documents/download/2850/",
       "report_url": "https://www.fond-kino.ru/documents/download/2850/",
-      "checked_date": "2026-12-28",
+      "checked_date": "2026-12-29",
       "records": [
         {
           "rank": 1,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.20"
           },
-          "checked_at": "2026-12-28T19:23:27+03:00",
-          "sha256": "1a04911fc2fe12f2362d77dada2ecaf24b2197bb332075860b10179ae1bb9e8b",
-          "bytes": 402619
+          "checked_at": "2026-12-29T07:23:23+03:00",
+          "sha256": "01b6fb244ee9f286c6294db74d6490d4d629484c16bd125ff3a284011744d8c6",
+          "bytes": 402621
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2850/",
           "form": null,
-          "checked_at": "2026-12-28T19:23:27+03:00",
+          "checked_at": "2026-12-29T07:23:23+03:00",
           "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
           "bytes": 326941
         }
@@ -74,21 +74,21 @@
       "end": "2026-12-23",
       "source_url": "https://www.fond-kino.ru/documents/download/2853/",
       "report_url": "https://www.fond-kino.ru/documents/download/2853/",
-      "checked_date": "2026-12-28",
+      "checked_date": "2026-12-29",
       "records": [
         {
           "rank": 1,
           "title": "Зима в Простоквашино",
           "certificate": "111269126",
-          "gross_rub": 276789747,
-          "viewers": 653027
+          "gross_rub": 276789447,
+          "viewers": 653026
         },
         {
           "rank": 2,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 243913869,
-          "viewers": 485352
+          "gross_rub": 243913619,
+          "viewers": 485350
         },
         {
           "rank": 3,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.23"
           },
-          "checked_at": "2026-12-28T19:23:27+03:00",
-          "sha256": "9865a3967e5f513dac8956d7628b91bc6b448fbe09145a0bf921518bb04ba408",
-          "bytes": 402756
+          "checked_at": "2026-12-29T07:23:23+03:00",
+          "sha256": "44030219d4bd78b36b127997610b343546e2bf6e90f4bd0af2373ab234183438",
+          "bytes": 402758
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2853/",
           "form": null,
-          "checked_at": "2026-12-28T19:23:27+03:00",
+          "checked_at": "2026-12-29T07:23:23+03:00",
           "sha256": "335a664ad370cc19430d501b607a6e0e69d8003069018f578e044411db00414e",
           "bytes": 575390
         }
@@ -1947,7 +1947,7 @@
     "end": "2026-12-20",
     "source_url": "https://www.fond-kino.ru/documents/download/2850/",
     "report_url": "https://www.fond-kino.ru/documents/download/2850/",
-    "checked_date": "2026-12-28",
+    "checked_date": "2026-12-29",
     "records": [
       {
         "rank": 1,
@@ -1993,14 +1993,14 @@
           "periodStart": "2026.12.17",
           "periodEnd": "2026.12.20"
         },
-        "checked_at": "2026-12-28T19:23:27+03:00",
-        "sha256": "1a04911fc2fe12f2362d77dada2ecaf24b2197bb332075860b10179ae1bb9e8b",
-        "bytes": 402619
+        "checked_at": "2026-12-29T07:23:23+03:00",
+        "sha256": "01b6fb244ee9f286c6294db74d6490d4d629484c16bd125ff3a284011744d8c6",
+        "bytes": 402621
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2850/",
         "form": null,
-        "checked_at": "2026-12-28T19:23:27+03:00",
+        "checked_at": "2026-12-29T07:23:23+03:00",
         "sha256": "22f1bba36390a79f9842473dc84480389fcfe53fc56ba60dbfca5af148f1365b",
         "bytes": 326941
       }
