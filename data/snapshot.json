@@ -14,36 +14,36 @@
           "rank": 1,
           "title": "БАСТА. Начало игры",
           "certificate": "111279226",
-          "gross_rub": 213027582,
+          "gross_rub": 213087558,
           "viewers": 380920
         },
         {
           "rank": 2,
           "title": "Зима в Простоквашино",
           "certificate": "111269126",
-          "gross_rub": 148152916,
-          "viewers": 349855
+          "gross_rub": 148205871,
+          "viewers": 350036
         },
         {
           "rank": 3,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 145239437,
-          "viewers": 279054
+          "gross_rub": 145278377,
+          "viewers": 279112
         },
         {
           "rank": 4,
           "title": "Три богатыря и Гуси-лебеди",
           "certificate": "114269326",
-          "gross_rub": 62874540,
-          "viewers": 152051
+          "gross_rub": 62877340,
+          "viewers": 152066
         },
         {
           "rank": 5,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 51131223,
-          "viewers": 80002
+          "gross_rub": 51140936,
+          "viewers": 80042
         }
       ],
       "coverage_count": 100,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.24",
             "periodEnd": "2026.12.27"
           },
-          "checked_at": "2026-12-29T13:23:36+03:00",
-          "sha256": "b179f2601677b6e26185634d17ae88afd1843c0b269f2dc103a39d7354799a66",
-          "bytes": 399027
+          "checked_at": "2026-12-29T19:23:25+03:00",
+          "sha256": "a93e1db51e786d56aa957207172ef2d6acee4b6544dc865508dc7f184c1fb7bd",
+          "bytes": 399104
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2854/",
           "form": null,
-          "checked_at": "2026-12-29T13:23:36+03:00",
+          "checked_at": "2026-12-29T19:23:25+03:00",
           "sha256": "c05b32381bb641642d555c71971d96ee1065d91d29263438836e942426a77b07",
           "bytes": 303328
         }
@@ -80,36 +80,36 @@
           "rank": 1,
           "title": "Зима в Простоквашино",
           "certificate": "111269126",
-          "gross_rub": 276788867,
-          "viewers": 653026
+          "gross_rub": 276787717,
+          "viewers": 653001
         },
         {
           "rank": 2,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 243913619,
-          "viewers": 485350
+          "gross_rub": 243896419,
+          "viewers": 485336
         },
         {
           "rank": 3,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 115894729,
-          "viewers": 195759
+          "gross_rub": 115910229,
+          "viewers": 195790
         },
         {
           "rank": 4,
           "title": "Три богатыря и Гуси-лебеди",
           "certificate": "114269326",
-          "gross_rub": 101365228,
-          "viewers": 241465
+          "gross_rub": 101371578,
+          "viewers": 241475
         },
         {
           "rank": 5,
           "title": "Три кота. Дальние страны",
           "certificate": "114272126",
-          "gross_rub": 48361710,
-          "viewers": 121647
+          "gross_rub": 48359810,
+          "viewers": 121636
         }
       ],
       "coverage_count": 100,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.23"
           },
-          "checked_at": "2026-12-29T13:23:36+03:00",
-          "sha256": "bc289c5c3474da2a84e1591a18631c066b89debd170d1d22755c156e650888d2",
-          "bytes": 402758
+          "checked_at": "2026-12-29T19:23:25+03:00",
+          "sha256": "0a8e72a020d5ef7d310834153ad9fe25df34c37187aab901d226098fdc347048",
+          "bytes": 402762
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2853/",
           "form": null,
-          "checked_at": "2026-12-29T13:23:36+03:00",
+          "checked_at": "2026-12-29T19:23:25+03:00",
           "sha256": "335a664ad370cc19430d501b607a6e0e69d8003069018f578e044411db00414e",
           "bytes": 575390
         }
