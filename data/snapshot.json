@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-12-29",
+  "checked_date": "2026-12-30",
   "periods": {
     "weekend": {
       "kind": "weekend",
@@ -8,42 +8,42 @@
       "end": "2026-12-27",
       "source_url": "https://www.fond-kino.ru/documents/download/2854/",
       "report_url": "https://www.fond-kino.ru/documents/download/2854/",
-      "checked_date": "2026-12-29",
+      "checked_date": "2026-12-30",
       "records": [
         {
           "rank": 1,
           "title": "БАСТА. Начало игры",
           "certificate": "111279226",
-          "gross_rub": 213087558,
-          "viewers": 380920
+          "gross_rub": 213110518,
+          "viewers": 381001
         },
         {
           "rank": 2,
           "title": "Зима в Простоквашино",
           "certificate": "111269126",
-          "gross_rub": 148205871,
-          "viewers": 350036
+          "gross_rub": 148250471,
+          "viewers": 350212
         },
         {
           "rank": 3,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 145278377,
-          "viewers": 279112
+          "gross_rub": 145302277,
+          "viewers": 279198
         },
         {
           "rank": 4,
           "title": "Три богатыря и Гуси-лебеди",
           "certificate": "114269326",
-          "gross_rub": 62877340,
-          "viewers": 152066
+          "gross_rub": 62921140,
+          "viewers": 152223
         },
         {
           "rank": 5,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 51140936,
-          "viewers": 80042
+          "gross_rub": 51137346,
+          "viewers": 80038
         }
       ],
       "coverage_count": 100,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.24",
             "periodEnd": "2026.12.27"
           },
-          "checked_at": "2026-12-29T19:23:25+03:00",
-          "sha256": "a93e1db51e786d56aa957207172ef2d6acee4b6544dc865508dc7f184c1fb7bd",
-          "bytes": 399104
+          "checked_at": "2026-12-30T13:23:25+03:00",
+          "sha256": "b1fcf605e2c719b3d12e6a4f0cbe845361de9c6981fec2d6002a9e3a5357ebf3",
+          "bytes": 399116
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2854/",
           "form": null,
-          "checked_at": "2026-12-29T19:23:25+03:00",
+          "checked_at": "2026-12-30T13:23:25+03:00",
           "sha256": "c05b32381bb641642d555c71971d96ee1065d91d29263438836e942426a77b07",
           "bytes": 303328
         }
@@ -74,14 +74,14 @@
       "end": "2026-12-23",
       "source_url": "https://www.fond-kino.ru/documents/download/2853/",
       "report_url": "https://www.fond-kino.ru/documents/download/2853/",
-      "checked_date": "2026-12-29",
+      "checked_date": "2026-12-30",
       "records": [
         {
           "rank": 1,
           "title": "Зима в Простоквашино",
           "certificate": "111269126",
-          "gross_rub": 276787717,
-          "viewers": 653001
+          "gross_rub": 276790367,
+          "viewers": 653011
         },
         {
           "rank": 2,
@@ -101,15 +101,15 @@
           "rank": 4,
           "title": "Три богатыря и Гуси-лебеди",
           "certificate": "114269326",
-          "gross_rub": 101371578,
-          "viewers": 241475
+          "gross_rub": 101374528,
+          "viewers": 241485
         },
         {
           "rank": 5,
           "title": "Три кота. Дальние страны",
           "certificate": "114272126",
-          "gross_rub": 48359810,
-          "viewers": 121636
+          "gross_rub": 48360910,
+          "viewers": 121640
         }
       ],
       "coverage_count": 100,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.23"
           },
-          "checked_at": "2026-12-29T19:23:25+03:00",
-          "sha256": "0a8e72a020d5ef7d310834153ad9fe25df34c37187aab901d226098fdc347048",
-          "bytes": 402762
+          "checked_at": "2026-12-30T13:23:25+03:00",
+          "sha256": "d719f519bd94cdd5f335a7c7175d8f3275f16cf0f80453bc352be096a99f97c9",
+          "bytes": 402771
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2853/",
           "form": null,
-          "checked_at": "2026-12-29T19:23:25+03:00",
+          "checked_at": "2026-12-30T13:23:25+03:00",
           "sha256": "335a664ad370cc19430d501b607a6e0e69d8003069018f578e044411db00414e",
           "bytes": 575390
         }
@@ -156,8 +156,8 @@
       {
         "rank": 3,
         "title": "ЕЛКИ 13",
-        "gross_rub": 145060982,
-        "viewers": 278811,
+        "gross_rub": 145279184,
+        "viewers": 279116,
         "source_url": "https://www.kinometro.ru/box/show/region/ruonly/"
       },
       {
@@ -2000,42 +2000,42 @@
     "end": "2026-12-27",
     "source_url": "https://www.fond-kino.ru/documents/download/2854/",
     "report_url": "https://www.fond-kino.ru/documents/download/2854/",
-    "checked_date": "2026-12-29",
+    "checked_date": "2026-12-30",
     "records": [
       {
         "rank": 1,
         "title": "БАСТА. Начало игры",
         "certificate": "111279226",
-        "gross_rub": 213087558,
-        "viewers": 380920
+        "gross_rub": 213110518,
+        "viewers": 381001
       },
       {
         "rank": 2,
         "title": "Зима в Простоквашино",
         "certificate": "111269126",
-        "gross_rub": 148205871,
-        "viewers": 350036
+        "gross_rub": 148250471,
+        "viewers": 350212
       },
       {
         "rank": 3,
         "title": "Ёлки 13",
         "certificate": "111268926",
-        "gross_rub": 145278377,
-        "viewers": 279112
+        "gross_rub": 145302277,
+        "viewers": 279198
       },
       {
         "rank": 4,
         "title": "Три богатыря и Гуси-лебеди",
         "certificate": "114269326",
-        "gross_rub": 62877340,
-        "viewers": 152066
+        "gross_rub": 62921140,
+        "viewers": 152223
       },
       {
         "rank": 5,
         "title": "Голодные игры: Рассвет Жатвы",
         "certificate": "121269926",
-        "gross_rub": 51140936,
-        "viewers": 80042
+        "gross_rub": 51137346,
+        "viewers": 80038
       }
     ],
     "coverage_count": 100,
@@ -2046,14 +2046,14 @@
           "periodStart": "2026.12.24",
           "periodEnd": "2026.12.27"
         },
-        "checked_at": "2026-12-29T19:23:25+03:00",
-        "sha256": "a93e1db51e786d56aa957207172ef2d6acee4b6544dc865508dc7f184c1fb7bd",
-        "bytes": 399104
+        "checked_at": "2026-12-30T13:23:25+03:00",
+        "sha256": "b1fcf605e2c719b3d12e6a4f0cbe845361de9c6981fec2d6002a9e3a5357ebf3",
+        "bytes": 399116
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2854/",
         "form": null,
-        "checked_at": "2026-12-29T19:23:25+03:00",
+        "checked_at": "2026-12-30T13:23:25+03:00",
         "sha256": "c05b32381bb641642d555c71971d96ee1065d91d29263438836e942426a77b07",
         "bytes": 303328
       }
