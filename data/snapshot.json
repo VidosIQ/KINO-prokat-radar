@@ -35,8 +35,8 @@
           "rank": 4,
           "title": "Три богатыря и Гуси-лебеди",
           "certificate": "114269326",
-          "gross_rub": 63025250,
-          "viewers": 152426
+          "gross_rub": 63024870,
+          "viewers": 152425
         },
         {
           "rank": 5,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.24",
             "periodEnd": "2026.12.27"
           },
-          "checked_at": "2026-12-31T07:23:26+03:00",
-          "sha256": "b81ab108744580229474c928d00b5c585d24c5213ceda9e863d8dda0cb2b0fb8",
-          "bytes": 401080
+          "checked_at": "2026-12-31T13:23:24+03:00",
+          "sha256": "b92ae8998b2c04a04af5d84adad1a7a097ebb45da198b9e961f4865d4d1c1bcc",
+          "bytes": 401083
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2854/",
           "form": null,
-          "checked_at": "2026-12-31T07:23:26+03:00",
+          "checked_at": "2026-12-31T13:23:24+03:00",
           "sha256": "c05b32381bb641642d555c71971d96ee1065d91d29263438836e942426a77b07",
           "bytes": 303328
         }
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.23"
           },
-          "checked_at": "2026-12-31T07:23:26+03:00",
-          "sha256": "291903564e1409f67d2cd648b4923361fe3e17026a622c7e2e1cb3e3ccf214df",
+          "checked_at": "2026-12-31T13:23:24+03:00",
+          "sha256": "b90e913e1df7fb650e9b3ce9176c356a8bfa050cd132ce508bf3091b173465c5",
           "bytes": 402784
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2853/",
           "form": null,
-          "checked_at": "2026-12-31T07:23:26+03:00",
+          "checked_at": "2026-12-31T13:23:24+03:00",
           "sha256": "335a664ad370cc19430d501b607a6e0e69d8003069018f578e044411db00414e",
           "bytes": 575390
         }
@@ -1053,7 +1053,7 @@
             "value": 6.6,
             "scale": 10,
             "url": "https://www.film.ru/movies/psihopatka",
-            "count": 24,
+            "count": 25,
             "count_label": null,
             "status": "confirmed",
             "checked_date": "2026-12-31",
@@ -2027,8 +2027,8 @@
         "rank": 4,
         "title": "Три богатыря и Гуси-лебеди",
         "certificate": "114269326",
-        "gross_rub": 63025250,
-        "viewers": 152426
+        "gross_rub": 63024870,
+        "viewers": 152425
       },
       {
         "rank": 5,
@@ -2046,14 +2046,14 @@
           "periodStart": "2026.12.24",
           "periodEnd": "2026.12.27"
         },
-        "checked_at": "2026-12-31T07:23:26+03:00",
-        "sha256": "b81ab108744580229474c928d00b5c585d24c5213ceda9e863d8dda0cb2b0fb8",
-        "bytes": 401080
+        "checked_at": "2026-12-31T13:23:24+03:00",
+        "sha256": "b92ae8998b2c04a04af5d84adad1a7a097ebb45da198b9e961f4865d4d1c1bcc",
+        "bytes": 401083
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2854/",
         "form": null,
-        "checked_at": "2026-12-31T07:23:26+03:00",
+        "checked_at": "2026-12-31T13:23:24+03:00",
         "sha256": "c05b32381bb641642d555c71971d96ee1065d91d29263438836e942426a77b07",
         "bytes": 303328
       }
