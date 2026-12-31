@@ -14,29 +14,29 @@
           "rank": 1,
           "title": "БАСТА. Начало игры",
           "certificate": "111279226",
-          "gross_rub": 214047908,
-          "viewers": 382678
+          "gross_rub": 214052408,
+          "viewers": 382688
         },
         {
           "rank": 2,
           "title": "Зима в Простоквашино",
           "certificate": "111269126",
-          "gross_rub": 148533073,
-          "viewers": 350850
+          "gross_rub": 148536623,
+          "viewers": 350859
         },
         {
           "rank": 3,
           "title": "Ёлки 13",
           "certificate": "111268926",
-          "gross_rub": 145823358,
-          "viewers": 280419
+          "gross_rub": 145824558,
+          "viewers": 280422
         },
         {
           "rank": 4,
           "title": "Три богатыря и Гуси-лебеди",
           "certificate": "114269326",
-          "gross_rub": 63024870,
-          "viewers": 152425
+          "gross_rub": 63028470,
+          "viewers": 152434
         },
         {
           "rank": 5,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.24",
             "periodEnd": "2026.12.27"
           },
-          "checked_at": "2026-12-31T13:23:24+03:00",
-          "sha256": "b92ae8998b2c04a04af5d84adad1a7a097ebb45da198b9e961f4865d4d1c1bcc",
-          "bytes": 401083
+          "checked_at": "2026-12-31T19:23:40+03:00",
+          "sha256": "30e85d382a95e0f62421c017fe956d19a9fcf5b0ec0c175e92ece2810e7fc02e",
+          "bytes": 401085
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2854/",
           "form": null,
-          "checked_at": "2026-12-31T13:23:24+03:00",
+          "checked_at": "2026-12-31T19:23:40+03:00",
           "sha256": "c05b32381bb641642d555c71971d96ee1065d91d29263438836e942426a77b07",
           "bytes": 303328
         }
@@ -94,8 +94,8 @@
           "rank": 3,
           "title": "Голодные игры: Рассвет Жатвы",
           "certificate": "121269926",
-          "gross_rub": 116034766,
-          "viewers": 195945
+          "gross_rub": 116034346,
+          "viewers": 195944
         },
         {
           "rank": 4,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.23"
           },
-          "checked_at": "2026-12-31T13:23:24+03:00",
-          "sha256": "b90e913e1df7fb650e9b3ce9176c356a8bfa050cd132ce508bf3091b173465c5",
-          "bytes": 402784
+          "checked_at": "2026-12-31T19:23:40+03:00",
+          "sha256": "a80281770d91ae66e5d7f4f979da95a312da93a2df59ffea75d564530c65a18f",
+          "bytes": 402783
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2853/",
           "form": null,
-          "checked_at": "2026-12-31T13:23:24+03:00",
+          "checked_at": "2026-12-31T19:23:40+03:00",
           "sha256": "335a664ad370cc19430d501b607a6e0e69d8003069018f578e044411db00414e",
           "bytes": 575390
         }
@@ -2006,29 +2006,29 @@
         "rank": 1,
         "title": "БАСТА. Начало игры",
         "certificate": "111279226",
-        "gross_rub": 214047908,
-        "viewers": 382678
+        "gross_rub": 214052408,
+        "viewers": 382688
       },
       {
         "rank": 2,
         "title": "Зима в Простоквашино",
         "certificate": "111269126",
-        "gross_rub": 148533073,
-        "viewers": 350850
+        "gross_rub": 148536623,
+        "viewers": 350859
       },
       {
         "rank": 3,
         "title": "Ёлки 13",
         "certificate": "111268926",
-        "gross_rub": 145823358,
-        "viewers": 280419
+        "gross_rub": 145824558,
+        "viewers": 280422
       },
       {
         "rank": 4,
         "title": "Три богатыря и Гуси-лебеди",
         "certificate": "114269326",
-        "gross_rub": 63024870,
-        "viewers": 152425
+        "gross_rub": 63028470,
+        "viewers": 152434
       },
       {
         "rank": 5,
@@ -2046,14 +2046,14 @@
           "periodStart": "2026.12.24",
           "periodEnd": "2026.12.27"
         },
-        "checked_at": "2026-12-31T13:23:24+03:00",
-        "sha256": "b92ae8998b2c04a04af5d84adad1a7a097ebb45da198b9e961f4865d4d1c1bcc",
-        "bytes": 401083
+        "checked_at": "2026-12-31T19:23:40+03:00",
+        "sha256": "30e85d382a95e0f62421c017fe956d19a9fcf5b0ec0c175e92ece2810e7fc02e",
+        "bytes": 401085
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2854/",
         "form": null,
-        "checked_at": "2026-12-31T13:23:24+03:00",
+        "checked_at": "2026-12-31T19:23:40+03:00",
         "sha256": "c05b32381bb641642d555c71971d96ee1065d91d29263438836e942426a77b07",
         "bytes": 303328
       }
