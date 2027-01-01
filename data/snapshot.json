@@ -54,14 +54,14 @@
             "periodStart": "2026.12.24",
             "periodEnd": "2026.12.27"
           },
-          "checked_at": "2027-01-01T07:23:21+03:00",
-          "sha256": "7a5f597efb4c6eb73f89042c6d7076ae9704f873859bd2f27d5462b53acb5295",
-          "bytes": 401096
+          "checked_at": "2027-01-01T13:23:21+03:00",
+          "sha256": "67be0f6d3d5f1b0d6cb6d5b2e9ed76e9cbb16e0facd723229196fc2cbd36d0df",
+          "bytes": 401676
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2854/",
           "form": null,
-          "checked_at": "2027-01-01T07:23:21+03:00",
+          "checked_at": "2027-01-01T13:23:21+03:00",
           "sha256": "c05b32381bb641642d555c71971d96ee1065d91d29263438836e942426a77b07",
           "bytes": 303328
         }
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.23"
           },
-          "checked_at": "2027-01-01T07:23:21+03:00",
-          "sha256": "ee3155649098f3b5c78d83a4231205211f0c3541139c1a3ada10ae1588b2de57",
-          "bytes": 402793
+          "checked_at": "2027-01-01T13:23:21+03:00",
+          "sha256": "60f147ae46237be45c33fcb0ee32c18bdeb751d8a487017f07cf947c87e198ee",
+          "bytes": 402892
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2853/",
           "form": null,
-          "checked_at": "2027-01-01T07:23:21+03:00",
+          "checked_at": "2027-01-01T13:23:21+03:00",
           "sha256": "335a664ad370cc19430d501b607a6e0e69d8003069018f578e044411db00414e",
           "bytes": 575390
         }
@@ -2046,14 +2046,14 @@
           "periodStart": "2026.12.24",
           "periodEnd": "2026.12.27"
         },
-        "checked_at": "2027-01-01T07:23:21+03:00",
-        "sha256": "7a5f597efb4c6eb73f89042c6d7076ae9704f873859bd2f27d5462b53acb5295",
-        "bytes": 401096
+        "checked_at": "2027-01-01T13:23:21+03:00",
+        "sha256": "67be0f6d3d5f1b0d6cb6d5b2e9ed76e9cbb16e0facd723229196fc2cbd36d0df",
+        "bytes": 401676
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2854/",
         "form": null,
-        "checked_at": "2027-01-01T07:23:21+03:00",
+        "checked_at": "2027-01-01T13:23:21+03:00",
         "sha256": "c05b32381bb641642d555c71971d96ee1065d91d29263438836e942426a77b07",
         "bytes": 303328
       }
