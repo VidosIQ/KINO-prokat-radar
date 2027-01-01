@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-12-31",
+  "checked_date": "2027-01-01",
   "periods": {
     "weekend": {
       "kind": "weekend",
@@ -8,7 +8,7 @@
       "end": "2026-12-27",
       "source_url": "https://www.fond-kino.ru/documents/download/2854/",
       "report_url": "https://www.fond-kino.ru/documents/download/2854/",
-      "checked_date": "2026-12-31",
+      "checked_date": "2027-01-01",
       "records": [
         {
           "rank": 1,
@@ -54,14 +54,14 @@
             "periodStart": "2026.12.24",
             "periodEnd": "2026.12.27"
           },
-          "checked_at": "2026-12-31T19:23:40+03:00",
-          "sha256": "30e85d382a95e0f62421c017fe956d19a9fcf5b0ec0c175e92ece2810e7fc02e",
-          "bytes": 401085
+          "checked_at": "2027-01-01T07:23:21+03:00",
+          "sha256": "7a5f597efb4c6eb73f89042c6d7076ae9704f873859bd2f27d5462b53acb5295",
+          "bytes": 401096
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2854/",
           "form": null,
-          "checked_at": "2026-12-31T19:23:40+03:00",
+          "checked_at": "2027-01-01T07:23:21+03:00",
           "sha256": "c05b32381bb641642d555c71971d96ee1065d91d29263438836e942426a77b07",
           "bytes": 303328
         }
@@ -74,7 +74,7 @@
       "end": "2026-12-23",
       "source_url": "https://www.fond-kino.ru/documents/download/2853/",
       "report_url": "https://www.fond-kino.ru/documents/download/2853/",
-      "checked_date": "2026-12-31",
+      "checked_date": "2027-01-01",
       "records": [
         {
           "rank": 1,
@@ -120,14 +120,14 @@
             "periodStart": "2026.12.17",
             "periodEnd": "2026.12.23"
           },
-          "checked_at": "2026-12-31T19:23:40+03:00",
-          "sha256": "a80281770d91ae66e5d7f4f979da95a312da93a2df59ffea75d564530c65a18f",
-          "bytes": 402783
+          "checked_at": "2027-01-01T07:23:21+03:00",
+          "sha256": "ee3155649098f3b5c78d83a4231205211f0c3541139c1a3ada10ae1588b2de57",
+          "bytes": 402793
         },
         {
           "url": "https://www.fond-kino.ru/documents/download/2853/",
           "form": null,
-          "checked_at": "2026-12-31T19:23:40+03:00",
+          "checked_at": "2027-01-01T07:23:21+03:00",
           "sha256": "335a664ad370cc19430d501b607a6e0e69d8003069018f578e044411db00414e",
           "bytes": 575390
         }
@@ -2000,7 +2000,7 @@
     "end": "2026-12-27",
     "source_url": "https://www.fond-kino.ru/documents/download/2854/",
     "report_url": "https://www.fond-kino.ru/documents/download/2854/",
-    "checked_date": "2026-12-31",
+    "checked_date": "2027-01-01",
     "records": [
       {
         "rank": 1,
@@ -2046,14 +2046,14 @@
           "periodStart": "2026.12.24",
           "periodEnd": "2026.12.27"
         },
-        "checked_at": "2026-12-31T19:23:40+03:00",
-        "sha256": "30e85d382a95e0f62421c017fe956d19a9fcf5b0ec0c175e92ece2810e7fc02e",
-        "bytes": 401085
+        "checked_at": "2027-01-01T07:23:21+03:00",
+        "sha256": "7a5f597efb4c6eb73f89042c6d7076ae9704f873859bd2f27d5462b53acb5295",
+        "bytes": 401096
       },
       {
         "url": "https://www.fond-kino.ru/documents/download/2854/",
         "form": null,
-        "checked_at": "2026-12-31T19:23:40+03:00",
+        "checked_at": "2027-01-01T07:23:21+03:00",
         "sha256": "c05b32381bb641642d555c71971d96ee1065d91d29263438836e942426a77b07",
         "bytes": 303328
       }
